@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "genere_le": "2026-11-30T17:13:42.808Z",
+  "genere_le": "2026-12-02T00:05:32.996Z",
   "articles": [
     {
-      "id": "a01d7a729d9470be",
-      "titre": "Budget 2027 : Avances à l'audiovisuel public : France Médias Monde - TV5 Monde - avis n° 158 tome IX",
+      "id": "eaf91540199a9034",
+      "titre": "Budget 2027 : Action extérieure de l'État : Action de la France en Europe et dans le monde - avis n° 158 tome I",
       "source": "Sénat — Derniers rapports",
       "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/rap/a26-158-9/a26-158-9.html",
-      "date": "2026-11-30",
+      "url": "https://www.senat.fr/rap/a26-158-1/a26-158-1.html",
+      "date": "2026-12-01",
       "theme": "Loi de finances",
-      "resume": "Avis n° 158 tome IX de MM. Roger KAROUTCHI et Philippe GROSVALET, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027 : Avances à l'audiovisuel public : France Médias Monde - TV5 Monde (19 novembre 2026)",
+      "resume": "Avis n° 158 tome I de MM. Jean-Luc RUELLE et Édouard COURTIAL, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027 : Action extérieure de l'État : Action de la France en Europe et dans le monde (19 novembre 2026)",
       "importance": 5,
       "public": [
         "Expertise comptable",
@@ -18,7 +18,7 @@
       ],
       "type": "texte_officiel",
       "origine": "flux",
-      "collecte_le": "2026-11-30",
+      "collecte_le": "2026-12-02",
       "score": 14,
       "pourquoi": {
         "mots": [
@@ -38,6 +38,386 @@
         "coefficient": 1,
         "bonus_source": 0,
         "bonus_fraicheur": 2,
+        "score": 12
+      }
+    },
+    {
+      "id": "ddd9897c3447e31d",
+      "titre": "Budget 2027 : Défense : Préparation et emploi des forces - avis n° 158 tome V",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/a26-158-5/a26-158-5.html",
+      "date": "2026-12-01",
+      "theme": "Loi de finances",
+      "resume": "Avis n° 158 tome V de Mme Michelle GRÉAUME et M. François BONNEAU, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027 : Défense : Préparation et emploi des forces (19 novembre 2026)",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-02",
+      "score": 14,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 12
+      }
+    },
+    {
+      "id": "508f32b2990eed8d",
+      "titre": "Budget 2027 : Médias, livre et industries culturelles - rapport spécial n° 156 annexe 19 tome III",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-156-319/l26-156-319.html",
+      "date": "2026-12-01",
+      "theme": "Loi de finances",
+      "resume": "Rapport spécial n° 156 annexe 19 tome III de M. Alain MARC, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 : Médias, livre et industries culturelles (19 novembre 2026)",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-02",
+      "score": 14,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 12
+      }
+    },
+    {
+      "id": "7756e72eddd62385",
+      "titre": "Budget 2027 : Monde combattant, mémoire et liens avec la Nation - rapport spécial n° 156 annexe 20 tome III",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-156-320/l26-156-320.html",
+      "date": "2026-12-01",
+      "theme": "Loi de finances",
+      "resume": "Rapport spécial n° 156 annexe 20 tome III de Mme Edwige DIAZ, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 : Monde combattant, mémoire et liens avec la Nation (19 novembre 2026)",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-02",
+      "score": 14,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 12
+      }
+    },
+    {
+      "id": "807e46bddb69a019",
+      "titre": "Budget 2027 : Recherche et enseignement supérieur - rapport spécial n° 156 annexe 24 tome III",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-156-324/l26-156-324.html",
+      "date": "2026-12-01",
+      "theme": "Loi de finances",
+      "resume": "Rapport spécial n° 156 annexe 24 tome III de M. Daniel FARGEOT et Mme Vanina PAOLI-GAGIN, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 : Recherche et enseignement supérieur (19 novembre 2026)",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-02",
+      "score": 14,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 12
+      }
+    },
+    {
+      "id": "a0e714e620a314ca",
+      "titre": "Budget 2027 : Sécurités : Gendarmerie nationale - avis n° 158 tome X",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/a26-158-10/a26-158-10.html",
+      "date": "2026-12-01",
+      "theme": "Loi de finances",
+      "resume": "Avis n° 158 tome X de MM. Hugues SAURY et Vincent ÉBLÉ, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027 : Sécurités : Gendarmerie nationale (19 novembre 2026)",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-02",
+      "score": 14,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 12
+      }
+    },
+    {
+      "id": "ce14854236ebe969",
+      "titre": "Pension alimentaire - texte N° 204",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-204.html",
+      "date": "2026-12-01",
+      "theme": "Fiscal et comptable",
+      "resume": "Proposition de loi relative à la charge fiscale de la pension alimentaire : texte N° 204 résultat des travaux de la commission le 1er décembre 2026",
+      "importance": 2,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-02",
+      "score": 4,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "fiscal",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 2
+      }
+    },
+    {
+      "id": "19bf3973c37a8797",
+      "titre": "Pérénniser la gestion décentralisée des fonds européens pour 2028-2034 - texte N° 191",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-191.html",
+      "date": "2026-12-01",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à assurer la pérennité d'une gestion décentralisée des fonds européens pour la période de programmation 2028-2034 : texte N° 191 de M. Renaud MUSELIER, déposé au Sénat le 24 novembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-02",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "b41becf890b97b12",
+      "titre": "Présence de distributeurs automatiques de billets dans les communes - Texte n° 207",
+      "source": "Sénat — Économie et finances, fiscalité",
+      "source_id": "senat-fiscalite",
+      "url": "https://www.senat.fr/leg/ppl26-207.html",
+      "date": "2026-12-01",
+      "theme": "Fiscal et comptable",
+      "resume": "Texte",
+      "importance": 1,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-02",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "36e15d61474f387d",
+      "titre": "Sécuriser l'action des décideurs publics - texte N° 199",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-199.html",
+      "date": "2026-12-01",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à sécuriser l'action des décideurs publics : texte N° 199 de M. Hervé MARSEILLE, déposé au Sénat le 26 novembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-02",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "a01d7a729d9470be",
+      "titre": "Budget 2027 : Avances à l'audiovisuel public : France Médias Monde - TV5 Monde - avis n° 158 tome IX",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/a26-158-9/a26-158-9.html",
+      "date": "2026-11-30",
+      "theme": "Loi de finances",
+      "resume": "Avis n° 158 tome IX de MM. Roger KAROUTCHI et Philippe GROSVALET, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027 : Avances à l'audiovisuel public : France Médias Monde - TV5 Monde (19 novembre 2026)",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-11-30",
+      "score": 13,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 1,
+        "score": 12
+      }
+    },
+    {
+      "id": "0575269931f4bd28",
+      "titre": "Budget 2027 : Culture - rapport spécial n° 156 annexe 8 tome III",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-156-38/l26-156-38.html",
+      "date": "2026-11-30",
+      "theme": "Loi de finances",
+      "resume": "Rapport spécial n° 156 annexe 8 tome III de M. Jean-Baptiste LEMOYNE et Mme Karine DANIEL, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 : Culture (19 novembre 2026)",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-02",
+      "score": 13,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 1,
         "score": 12
       }
     },
@@ -58,7 +438,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-11-30",
-      "score": 14,
+      "score": 13,
       "pourquoi": {
         "mots": [
           {
@@ -76,7 +456,85 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
+        "score": 12
+      }
+    },
+    {
+      "id": "3bd1cb8466903444",
+      "titre": "Budget 2027 : Économie - rapport spécial n° 156 annexe 12 tome III",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-156-312/l26-156-312.html",
+      "date": "2026-11-30",
+      "theme": "Loi de finances",
+      "resume": "Rapport spécial n° 156 annexe 12 tome III de M. Thomas DOSSUS et Mme Frédérique ESPAGNAC, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 : Économie (19 novembre 2026)",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-02",
+      "score": 13,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 1,
+        "score": 12
+      }
+    },
+    {
+      "id": "3106401608a9537f",
+      "titre": "Budget 2027 : Investir pour la France de 2030 - rapport spécial n° 156 annexe 17 tome III",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-156-317/l26-156-317.html",
+      "date": "2026-11-30",
+      "theme": "Loi de finances",
+      "resume": "Rapport spécial n° 156 annexe 17 tome III de Mme Nathalie GOULET et M. Alexandre OUIZILLE, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 : Investir pour la France de 2030 (19 novembre 2026)",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-02",
+      "score": 13,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 1,
         "score": 12
       }
     },
@@ -97,45 +555,6 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-11-30",
-      "score": 14,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "projet de loi de finances",
-            "poids": 6
-          },
-          {
-            "mot": "loi de finances",
-            "poids": 5
-          },
-          {
-            "mot": "budget",
-            "poids": 1
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 2,
-        "score": 12
-      }
-    },
-    {
-      "id": "9eaf7bcab56eb105",
-      "titre": "Budget 2027 : Immigration, asile et intégration - rapport spécial n° 156 annexe 16 tome III",
-      "source": "Sénat — Derniers rapports",
-      "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/rap/l26-156-316/l26-156-316.html",
-      "date": "2026-11-28",
-      "theme": "Loi de finances",
-      "resume": "Rapport spécial n° 156 annexe 16 tome III de Mme Marie-Carole CIUNTU, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 : Immigration, asile et intégration (19 novembre 2026)",
-      "importance": 5,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-11-30",
       "score": 13,
       "pourquoi": {
         "mots": [
@@ -155,6 +574,95 @@
         "coefficient": 1,
         "bonus_source": 0,
         "bonus_fraicheur": 1,
+        "score": 12
+      }
+    },
+    {
+      "id": "d3cb502a960af934",
+      "titre": "Prix de thèse 2027 en droit public : déposez votre candidature avant le 28 février !",
+      "source": "Conseil d'État — Actualités",
+      "source_id": "ce-actualites",
+      "url": "https://www.conseil-etat.fr/actualites/prix-de-these-2027-en-droit-public-deposez-votre-candidature-avant-le-28-fevrier",
+      "date": "2026-11-30",
+      "theme": "Fiscal et comptable",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": null,
+      "origine": "flux",
+      "collecte_le": "2026-12-02",
+      "score": 1,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 1,
+        "score": 0
+      }
+    },
+    {
+      "id": "e3b86d6454e7caad",
+      "titre": "Séminaire à la Cour européenne des droits de l’homme",
+      "source": "Conseil d'État — Actualités",
+      "source_id": "ce-actualites",
+      "url": "https://www.conseil-etat.fr/actualites/seminaire-a-la-cour-europeenne-des-droits-de-l-homme2",
+      "date": "2026-11-30",
+      "theme": "Fiscal et comptable",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": null,
+      "origine": "flux",
+      "collecte_le": "2026-12-02",
+      "score": 1,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 1,
+        "score": 0
+      }
+    },
+    {
+      "id": "9eaf7bcab56eb105",
+      "titre": "Budget 2027 : Immigration, asile et intégration - rapport spécial n° 156 annexe 16 tome III",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-156-316/l26-156-316.html",
+      "date": "2026-11-28",
+      "theme": "Loi de finances",
+      "resume": "Rapport spécial n° 156 annexe 16 tome III de Mme Marie-Carole CIUNTU, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 : Immigration, asile et intégration (19 novembre 2026)",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-11-30",
+      "score": 12,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
         "score": 12
       }
     },
@@ -175,7 +683,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-11-30",
-      "score": 13,
+      "score": 12,
       "pourquoi": {
         "mots": [
           {
@@ -193,7 +701,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 12
       }
     },
@@ -214,7 +722,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-11-30",
-      "score": 13,
+      "score": 12,
       "pourquoi": {
         "mots": [
           {
@@ -232,7 +740,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 12
       }
     },
@@ -253,12 +761,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-11-30",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -279,12 +787,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-11-30",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -305,7 +813,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-11-30",
-      "score": 13,
+      "score": 12,
       "pourquoi": {
         "mots": [
           {
@@ -323,7 +831,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 12
       }
     },
@@ -344,7 +852,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-11-30",
-      "score": 13,
+      "score": 12,
       "pourquoi": {
         "mots": [
           {
@@ -362,7 +870,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 12
       }
     },
@@ -383,7 +891,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-11-30",
-      "score": 13,
+      "score": 12,
       "pourquoi": {
         "mots": [
           {
@@ -401,7 +909,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 12
       }
     },
@@ -422,7 +930,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-11-27",
-      "score": 13,
+      "score": 12,
       "pourquoi": {
         "mots": [
           {
@@ -440,7 +948,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 12
       }
     },
@@ -461,7 +969,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-11-30",
-      "score": 13,
+      "score": 12,
       "pourquoi": {
         "mots": [
           {
@@ -479,7 +987,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 12
       }
     },
@@ -500,7 +1008,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-11-30",
-      "score": 13,
+      "score": 12,
       "pourquoi": {
         "mots": [
           {
@@ -518,7 +1026,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 12
       }
     },
@@ -538,12 +1046,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-11-27",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -563,12 +1071,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-11-30",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -1038,6 +1546,31 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-11-26",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "dae41935d598d5ee",
+      "titre": "N° 3536 rapport - Rapport de M. Boris Tavernier sur la proposition de loi de M. Boris Tavernier et plusieurs de ses collègues visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (3373).",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/rapports/r3536.asp",
+      "date": "2026-11-26",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-02",
       "score": 0,
       "pourquoi": {
         "mots": [],
@@ -11445,109 +11978,6 @@
         "bonus_fraicheur": 0,
         "score": 0
       }
-    },
-    {
-      "id": "a7d45607e5097516",
-      "titre": "Garantir un service public de proximité dans chaque commune - texte N° 966",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl25-966.html",
-      "date": "2026-10-02",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi visant à garantir un service public de proximité dans chaque communevisant à garantir un service public de proximité dans chaque commune : texte N° 966 de Mme Alexandra BORCHIO FONTIMP, déposé au Sénat le 28 septembre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-08",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "45fbc3ded17359f6",
-      "titre": "Indemnités de licenciement des salariés de sécurité privée - texte N° 962",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl25-962.html",
-      "date": "2026-10-02",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi visant à supprimer les indemnités de licenciement en cas de retrait de la carte professionnelle délivrée par le Conseil national des activités privées de sécurité : texte N° 962 de M. Hugues SAURY, déposé au Sénat le 23 septembre 2026",
-      "importance": 1,
-      "public": [
-        "Social / paie"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-08",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "72856cabc2347503",
-      "titre": "Permettre un rétablissement des anciennes régions - texte N° 961",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl25-961.html",
-      "date": "2026-10-02",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi visant à permettre un rétablissement des anciennes régions : texte N° 961 de M. Alain JOYANDET et plusieurs de ses collègues, déposé au Sénat le 22 septembre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-08",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "a841bbfe5824eeeb",
-      "titre": "Renforcer la lutte contre la précarité énergétique - texte N° 957",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl25-957.html",
-      "date": "2026-10-01",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi visant à renforcer la lutte contre la précarité énergétique : texte N° 957 de M. Fabien GAY et plusieurs de ses collègues, déposé au Sénat le 18 septembre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-08",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
     }
   ],
   "indicateurs": [
@@ -11559,7 +11989,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011812232",
       "date_publication": "2026-11-13",
-      "collecte_le": "2026-11-30"
+      "collecte_le": "2026-12-02"
     },
     {
       "source_id": "insee-bdm",
@@ -11569,7 +11999,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011794844",
       "date_publication": "2026-11-27",
-      "collecte_le": "2026-11-30"
+      "collecte_le": "2026-12-02"
     },
     {
       "source_id": "insee-bdm",
@@ -11579,7 +12009,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
       "date_publication": "2026-11-10",
-      "collecte_le": "2026-11-30"
+      "collecte_le": "2026-12-02"
     },
     {
       "source_id": "insee-bdm",
@@ -11589,7 +12019,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001565530",
       "date_publication": "2026-11-20",
-      "collecte_le": "2026-11-30"
+      "collecte_le": "2026-12-02"
     },
     {
       "source_id": "insee-bdm",
@@ -11599,47 +12029,47 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/010755537",
       "date_publication": "2026-11-18",
-      "collecte_le": "2026-11-30"
+      "collecte_le": "2026-12-02"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Créations d’entreprises en Ille-et-Vilaine",
-      "valeur": "192 annonces",
-      "periode": "du 23/11/2026 au 29/11/2026",
+      "valeur": "208 annonces",
+      "periode": "du 25/11/2026 au 01/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-11-29",
-      "collecte_le": "2026-11-30"
+      "date_publication": "2026-12-01",
+      "collecte_le": "2026-12-02"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Procédures collectives en Ille-et-Vilaine",
-      "valeur": "107 annonces",
-      "periode": "du 23/11/2026 au 29/11/2026",
+      "valeur": "102 annonces",
+      "periode": "du 25/11/2026 au 01/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-11-29",
-      "collecte_le": "2026-11-30"
+      "date_publication": "2026-12-01",
+      "collecte_le": "2026-12-02"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Ventes et cessions de fonds en Ille-et-Vilaine",
-      "valeur": "37 annonces",
-      "periode": "du 23/11/2026 au 29/11/2026",
+      "valeur": "30 annonces",
+      "periode": "du 25/11/2026 au 01/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-11-29",
-      "collecte_le": "2026-11-30"
+      "date_publication": "2026-12-01",
+      "collecte_le": "2026-12-02"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Radiations en Ille-et-Vilaine",
-      "valeur": "174 annonces",
-      "periode": "du 23/11/2026 au 29/11/2026",
+      "valeur": "180 annonces",
+      "periode": "du 25/11/2026 au 01/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-11-29",
-      "collecte_le": "2026-11-30"
+      "date_publication": "2026-12-01",
+      "collecte_le": "2026-12-02"
     }
   ],
   "suivi": {
@@ -11697,7 +12127,7 @@
       ],
       "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
-      "mis_a_jour_le": "2026-11-30",
+      "mis_a_jour_le": "2026-12-02",
       "mesures": {
         "libelle": "Projet de loi n° 3210 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi",
@@ -13001,7 +13431,7 @@
       ],
       "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
-      "mis_a_jour_le": "2026-11-30",
+      "mis_a_jour_le": "2026-12-02",
       "mesures": {
         "libelle": "Projet de loi n° 3211 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3211_projet-loi",
@@ -14149,6 +14579,36 @@
       "origine": "calendrier_officiel"
     },
     {
+      "id": "impots-2027-02-01-f9bd531e",
+      "date": "2027-02-01",
+      "titre": "Entreprises dont l'exercice est clos le 31 octobre 2026",
+      "detail": "Date limite de souscription de : déclaration de résultats n° 2065 et ses annexes (impôt sur les sociétés) - délai supplémentaire de 15 jours calendaires accordé aux utilisateurs des téléprocédures ; la notification n° 2065-INT pour les entités appartenant à un groupe dans le champ du Pilier 2 ; la déclaration de retenue à la source n° 2754 pour les entreprises étrangères exploitant un établissement stable en France ; la télédéclaration annuelle n° CA12 E (TVA - régime simplifié).",
+      "categorie": "fiscal",
+      "source": "impots.gouv.fr — calendrier fiscal",
+      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-02",
+      "origine": "calendrier_officiel"
+    },
+    {
+      "id": "impots-2027-02-05-d7f92016",
+      "date": "2027-02-05",
+      "titre": "Agriculteurs soumis au régime simplifié agricole et déposant une déclaration CA12A annuelle",
+      "detail": "Date limite de télétransmission du bulletin d'échéance n° 3525 bis relatif au quatrième trimestre 2026.",
+      "categorie": "fiscal",
+      "source": "impots.gouv.fr — calendrier fiscal",
+      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-02",
+      "origine": "calendrier_officiel"
+    },
+    {
+      "id": "impots-2027-02-05-4a18ccb5",
+      "date": "2027-02-05",
+      "titre": "Prélèvement à la source – DSN",
+      "detail": "Date limite pour la télédéclaration DSN de janvier 2027 et le télépaiement (entreprises de 50 salariés ou plus).",
+      "categorie": "social",
+      "source": "impots.gouv.fr — calendrier fiscal",
+      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-02",
+      "origine": "calendrier_officiel"
+    },
+    {
       "id": "urssaf-ti-trimestriel-2027-02-05",
       "date": "2027-02-05",
       "titre": "Travailleurs indépendants : paiement trimestriel des cotisations",
@@ -14169,6 +14629,106 @@
       "origine": "saisie"
     },
     {
+      "id": "impots-2027-02-10-62db2070",
+      "date": "2027-02-10",
+      "titre": "Prélèvement à la source – PASRAU",
+      "detail": "Date limite pour la télédéclaration PASRAU (revenus de remplacement) de janvier 2027 et le télépaiement (paiement mensuel).",
+      "categorie": "social",
+      "source": "impots.gouv.fr — calendrier fiscal",
+      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-02",
+      "origine": "calendrier_officiel"
+    },
+    {
+      "id": "impots-2027-02-11-0ab452aa",
+      "date": "2027-02-11",
+      "titre": "Entreprises soumises à la TVA",
+      "detail": "Date limite de dépôt de l’état récapitulatif des clients pour les opérations intracommunautaires réalisées en janvier 2027.",
+      "categorie": "fiscal",
+      "source": "impots.gouv.fr — calendrier fiscal",
+      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-02",
+      "origine": "calendrier_officiel"
+    },
+    {
+      "id": "impots-2027-02-11-f1d0e2e3",
+      "date": "2027-02-11",
+      "titre": "Entreprises soumises à la TVA",
+      "detail": "Date limite de dépôt de la DES (déclaration européenne de services) pour les opérations intracommunautaires réalisées en janvier 2027.",
+      "categorie": "fiscal",
+      "source": "impots.gouv.fr — calendrier fiscal",
+      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-02",
+      "origine": "calendrier_officiel"
+    },
+    {
+      "id": "impots-2027-02-15-bb89d07b",
+      "date": "2027-02-15",
+      "titre": "Prélèvement et retenues à la source sur les RCM",
+      "detail": "Date limite de : dépôt de la déclaration de retenue à la source sur les revenus des obligations et autres titres d'emprunt négociables relative au mois de janvier 2027 (déclaration n° 2753) ; dépôt de la déclaration relative au mois de janvier 2027 concernant les prélèvements et retenues à la source sur les revenus de capitaux mobiliers (déclaration n° 2777).",
+      "categorie": "fiscal",
+      "source": "impots.gouv.fr — calendrier fiscal",
+      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-02",
+      "origine": "calendrier_officiel"
+    },
+    {
+      "id": "impots-2027-02-15-754a0c1c",
+      "date": "2027-02-15",
+      "titre": "Sociétés soumises à l'IS",
+      "detail": "Date limite de télépaiement du solde de l'IS, de la contribution sociale sur l'IS de 3,3 % à l'aide du relevé de solde n° 2572, si votre exercice est clos le 31 octobre 2026.",
+      "categorie": "fiscal",
+      "source": "impots.gouv.fr — calendrier fiscal",
+      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-02",
+      "origine": "calendrier_officiel"
+    },
+    {
+      "id": "impots-2027-02-15-539f1707",
+      "date": "2027-02-15",
+      "titre": "Taxe due par les employeurs de main d’ œuvre étrangère",
+      "detail": "Entre les 15 et 24 février 2027 : dépôt et paiement de l’annexe 3310 A pour les redevables au régime réel normal de TVA à la date de dépôt de la déclaration de TVA figurant dans votre espace professionnel.",
+      "categorie": "fiscal",
+      "source": "impots.gouv.fr — calendrier fiscal",
+      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-02",
+      "origine": "calendrier_officiel"
+    },
+    {
+      "id": "impots-2027-02-15-11e8699a",
+      "date": "2027-02-15",
+      "titre": "Taxe sur les conventions d'assurances",
+      "detail": "La taxe due doit être télédéclarée et télépayée avec le formulaire n°2787-SD au titre des primes émises, des conventions conclues et des sommes échues au cours du mois de janvier 2027.",
+      "categorie": "fiscal",
+      "source": "impots.gouv.fr — calendrier fiscal",
+      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-02",
+      "origine": "calendrier_officiel"
+    },
+    {
+      "id": "impots-2027-02-15-b27675a7",
+      "date": "2027-02-15",
+      "titre": "Taxe sur les salaires",
+      "detail": "Date limite de télépaiement de la taxe concernant les salaires payés en janvier (redevables mensuels) à l'aide du relevé de versement provisionnel n° 2501.",
+      "categorie": "fiscal",
+      "source": "impots.gouv.fr — calendrier fiscal",
+      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-02",
+      "origine": "calendrier_officiel"
+    },
+    {
+      "id": "impots-2027-02-15-ec44611f",
+      "date": "2027-02-15",
+      "titre": "TVA régime réel normal d'imposition",
+      "detail": "Entre les 15 et 24 février 2027, dépôt et paiement de la déclaration mensuelle de TVA à la date figurant dans votre espace professionnel.",
+      "categorie": "fiscal",
+      "source": "impots.gouv.fr — calendrier fiscal",
+      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-02",
+      "origine": "calendrier_officiel"
+    },
+    {
+      "id": "impots-2027-02-15-844f252b",
+      "date": "2027-02-15",
+      "titre": "Prélèvement à la source – DSN",
+      "detail": "Date limite pour la télédéclaration DSN de janvier 2027 (entreprises de moins de 50 salariés) et le télépaiement (paiement mensuel).",
+      "categorie": "social",
+      "source": "impots.gouv.fr — calendrier fiscal",
+      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-02",
+      "origine": "calendrier_officiel"
+    },
+    {
       "id": "urssaf-ti-mensuel-20-2027-02-22",
       "date": "2027-02-22",
       "titre": "Travailleurs indépendants : prélèvement mensuel des cotisations (échéance du 20)",
@@ -14177,6 +14737,36 @@
       "source": "Urssaf",
       "url": "https://www.urssaf.fr/accueil/independant/comprendre-payer-cotisations/calendrier-paiement-cotisations.html",
       "origine": "saisie"
+    },
+    {
+      "id": "impots-2027-02-24-6604cd16",
+      "date": "2027-02-24",
+      "titre": "Taxe due par les employeurs de main d’ œuvre étrangère",
+      "detail": "Dépôt et paiement de l’annexe 3310 A pour les non redevables de la TVA.",
+      "categorie": "fiscal",
+      "source": "impots.gouv.fr — calendrier fiscal",
+      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-02",
+      "origine": "calendrier_officiel"
+    },
+    {
+      "id": "impots-2027-02-25-13a78905",
+      "date": "2027-02-25",
+      "titre": "Accise sur l’électricité, les gaz naturels et les charbons",
+      "detail": "Date limite de dépôt de la déclaration mensuelle n°2040-TIC pour les redevables de l’accise sur l’électricité en rythme mensuel.",
+      "categorie": "fiscal",
+      "source": "impots.gouv.fr — calendrier fiscal",
+      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-02",
+      "origine": "calendrier_officiel"
+    },
+    {
+      "id": "impots-2027-02-26-a6b0744f",
+      "date": "2027-02-26",
+      "titre": "TVA - franchise en base",
+      "detail": "Date limite d'option pour le paiement de la TVA à partir du 1 er février 2027 pour les entreprises bénéficiant de la franchise en base (article 293 F du CGI).",
+      "categorie": "fiscal",
+      "source": "impots.gouv.fr — calendrier fiscal",
+      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-02",
+      "origine": "calendrier_officiel"
     },
     {
       "id": "index-egalite-2027-03-01",

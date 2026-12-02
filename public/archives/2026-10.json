@@ -1,0 +1,108 @@
+{
+  "mois": "2026-10",
+  "articles": [
+    {
+      "id": "a7d45607e5097516",
+      "titre": "Garantir un service public de proximité dans chaque commune - texte N° 966",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl25-966.html",
+      "date": "2026-10-02",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à garantir un service public de proximité dans chaque communevisant à garantir un service public de proximité dans chaque commune : texte N° 966 de Mme Alexandra BORCHIO FONTIMP, déposé au Sénat le 28 septembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "45fbc3ded17359f6",
+      "titre": "Indemnités de licenciement des salariés de sécurité privée - texte N° 962",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl25-962.html",
+      "date": "2026-10-02",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à supprimer les indemnités de licenciement en cas de retrait de la carte professionnelle délivrée par le Conseil national des activités privées de sécurité : texte N° 962 de M. Hugues SAURY, déposé au Sénat le 23 septembre 2026",
+      "importance": 1,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "72856cabc2347503",
+      "titre": "Permettre un rétablissement des anciennes régions - texte N° 961",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl25-961.html",
+      "date": "2026-10-02",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à permettre un rétablissement des anciennes régions : texte N° 961 de M. Alain JOYANDET et plusieurs de ses collègues, déposé au Sénat le 22 septembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "a841bbfe5824eeeb",
+      "titre": "Renforcer la lutte contre la précarité énergétique - texte N° 957",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl25-957.html",
+      "date": "2026-10-01",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à renforcer la lutte contre la précarité énergétique : texte N° 957 de M. Fabien GAY et plusieurs de ses collègues, déposé au Sénat le 18 septembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    }
+  ]
+}
