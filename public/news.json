@@ -1,16 +1,42 @@
 {
   "version": 1,
-  "genere_le": "2026-12-02T00:05:32.996Z",
+  "genere_le": "2026-12-03T05:23:39.983Z",
   "articles": [
     {
-      "id": "eaf91540199a9034",
-      "titre": "Budget 2027 : Action extérieure de l'État : Action de la France en Europe et dans le monde - avis n° 158 tome I",
+      "id": "9c60bfa7addb2446",
+      "titre": "Nationalisation d'ArcelorMittal France - texte N° 217",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-217.html",
+      "date": "2026-12-03",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à la nationalisation d'ArcelorMittal France afin de préserver la souveraineté industrielle de la France : texte N° 217 résultat des travaux de la commission le 2 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-03",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "abb68580c20f4601",
+      "titre": "Budget 2027 : Agriculture et alimentation - avis n° 157 tome I",
       "source": "Sénat — Derniers rapports",
       "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/rap/a26-158-1/a26-158-1.html",
-      "date": "2026-12-01",
+      "url": "https://www.senat.fr/rap/a26-157-1/a26-157-1.html",
+      "date": "2026-12-02",
       "theme": "Loi de finances",
-      "resume": "Avis n° 158 tome I de MM. Jean-Luc RUELLE et Édouard COURTIAL, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027 : Action extérieure de l'État : Action de la France en Europe et dans le monde (19 novembre 2026)",
+      "resume": "Avis n° 157 tome I de MM. Laurent DUPLOMB, Franck MENONVILLE et Christian REDON-SARRAZY, fait au nom de la commission des affaires économiques, sur le projet de loi de finances pour 2027 : Agriculture et alimentation (19 novembre 2026)",
       "importance": 5,
       "public": [
         "Expertise comptable",
@@ -18,7 +44,7 @@
       ],
       "type": "texte_officiel",
       "origine": "flux",
-      "collecte_le": "2026-12-02",
+      "collecte_le": "2026-12-03",
       "score": 14,
       "pourquoi": {
         "mots": [
@@ -38,6 +64,347 @@
         "coefficient": 1,
         "bonus_source": 0,
         "bonus_fraicheur": 2,
+        "score": 12
+      }
+    },
+    {
+      "id": "8c2551383e072e92",
+      "titre": "Budget 2027 : Défense : Équipement des forces - avis n° 158 tome VII",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/a26-158-7/a26-158-7.html",
+      "date": "2026-12-02",
+      "theme": "Loi de finances",
+      "resume": "Avis n° 158 tome VII de M. Guillaume CHEVROLLIER et Mme Hélène CONWAY-MOURET, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027 : Défense : Équipement des forces (19 novembre 2026)",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-03",
+      "score": 14,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 12
+      }
+    },
+    {
+      "id": "9c72174447bfe6ed",
+      "titre": "Budget 2027 : Enseignement scolaire - avis n° 161 tome III",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/a26-161-31/a26-161-31.html",
+      "date": "2026-12-02",
+      "theme": "Loi de finances",
+      "resume": "Avis n° 161 tome III de Mme Catherine BELRHITI, fait au nom de la commission de la culture, de l'éducation, de la communication et du sport, sur le projet de loi de finances pour 2027 : Enseignement scolaire (19 novembre 2026)",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-03",
+      "score": 14,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 12
+      }
+    },
+    {
+      "id": "adec0e14612fc422",
+      "titre": "Budget 2027 : Enseignement supérieur - avis n° 161 tome V",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/a26-161-52/a26-161-52.html",
+      "date": "2026-12-02",
+      "theme": "Loi de finances",
+      "resume": "Avis n° 161 tome V de Mme Béatrice GOSSELIN, fait au nom de la commission de la culture, de l'éducation, de la communication et du sport, sur le projet de loi de finances pour 2027 : Enseignement supérieur (19 novembre 2026)",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-03",
+      "score": 14,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 12
+      }
+    },
+    {
+      "id": "97fd75a441455e21",
+      "titre": "Budget 2027 : Gendarmerie nationale et police nationale - avis n° 162 tome XII",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/a26-162-12/a26-162-12.html",
+      "date": "2026-12-02",
+      "theme": "Loi de finances",
+      "resume": "Avis n° 162 tome XII de Mmes Lauriane JOSENDE et Isabelle FLORENNES, fait au nom de la commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d'administration générale, sur le projet de loi de finances pour 2027 : Gendarmerie nationale et police nationale…",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-03",
+      "score": 14,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 12
+      }
+    },
+    {
+      "id": "ff28dccd5366749c",
+      "titre": "Budget 2027 : Sécurité routière et CAS contrôle de la circulation et du stationnement routiers - avis n° 162 tome XV",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/a26-162-15/a26-162-15.html",
+      "date": "2026-12-02",
+      "theme": "Loi de finances",
+      "resume": "Avis n° 162 tome XV de M. Cédric CHEVALIER, fait au nom de la commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d'administration générale, sur le projet de loi de finances pour 2027 : Sécurité routière et CAS contrôle de la circulation et du…",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-03",
+      "score": 14,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 12
+      }
+    },
+    {
+      "id": "f180b034470beaff",
+      "titre": "Accord France - Moldavie (sécurité sociale) - Texte de la commission n° 212",
+      "source": "Sénat — Sécurité sociale",
+      "source_id": "senat-secu",
+      "url": "https://www.senat.fr/leg/pjl26-212.html",
+      "date": "2026-12-02",
+      "theme": "Sécurité sociale",
+      "resume": "Texte",
+      "importance": 2,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-03",
+      "score": 4,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "sécurité sociale",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 2
+      }
+    },
+    {
+      "id": "f9114d04165f29e5",
+      "titre": "Interdire l'usage des gaz incapacitants pour le maintien de l'ordre public - texte N° 202",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-202.html",
+      "date": "2026-12-02",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à interdire l'usage des gaz incapacitants dans le cadre du maintien de l'ordre public : texte N° 202 de Mme Anne SOUYRIS, déposé au Sénat le 30 novembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-03",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "f3f0d2e24f56852d",
+      "titre": "N° 3545 annexe 0 - Rapport sur la proposition de loi de Mme Delphine Lingemann et plusieurs de ses collègues visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (3243).",
+      "source": "Assemblée nationale — Publications parlementaires",
+      "source_id": "an-documents",
+      "url": "https://www.assemblee-nationale.fr/17/ta-commission/r3545-a0.asp",
+      "date": "2026-12-02",
+      "theme": "Loi de finances",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-03",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "1625805f57d1120d",
+      "titre": "Prévenir les ingérences étrangères dans le financement de la vie politique - texte N° 190",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-190.html",
+      "date": "2026-12-02",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à prévenir les ingérences étrangères dans le financement de la vie politique : texte N° 190 de Mme Sophie BRIANTE GUILLEMONT, déposé au Sénat le 24 novembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-03",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "eaf91540199a9034",
+      "titre": "Budget 2027 : Action extérieure de l'État : Action de la France en Europe et dans le monde - avis n° 158 tome I",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/a26-158-1/a26-158-1.html",
+      "date": "2026-12-01",
+      "theme": "Loi de finances",
+      "resume": "Avis n° 158 tome I de MM. Jean-Luc RUELLE et Édouard COURTIAL, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027 : Action extérieure de l'État : Action de la France en Europe et dans le monde (19 novembre 2026)",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-02",
+      "score": 13,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 1,
         "score": 12
       }
     },
@@ -58,7 +425,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-02",
-      "score": 14,
+      "score": 13,
       "pourquoi": {
         "mots": [
           {
@@ -76,7 +443,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 12
       }
     },
@@ -97,7 +464,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-02",
-      "score": 14,
+      "score": 13,
       "pourquoi": {
         "mots": [
           {
@@ -115,7 +482,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 12
       }
     },
@@ -136,7 +503,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-02",
-      "score": 14,
+      "score": 13,
       "pourquoi": {
         "mots": [
           {
@@ -154,7 +521,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 12
       }
     },
@@ -175,7 +542,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-02",
-      "score": 14,
+      "score": 13,
       "pourquoi": {
         "mots": [
           {
@@ -193,7 +560,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 12
       }
     },
@@ -214,7 +581,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-02",
-      "score": 14,
+      "score": 13,
       "pourquoi": {
         "mots": [
           {
@@ -232,7 +599,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 12
       }
     },
@@ -252,7 +619,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-02",
-      "score": 4,
+      "score": 3,
       "pourquoi": {
         "mots": [
           {
@@ -262,7 +629,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 2
       }
     },
@@ -283,12 +650,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-02",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -308,12 +675,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-02",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -334,12 +701,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-02",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -11734,250 +12101,6 @@
         "bonus_fraicheur": 0,
         "score": 0
       }
-    },
-    {
-      "id": "4c69e5311adce4e5",
-      "titre": "Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Première partie de la session ordinaire 2025 - rapport d'information n° 541",
-      "source": "Sénat — Derniers rapports",
-      "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/notice-rapport/2024/r24-541-notice.html",
-      "date": "2026-10-03",
-      "theme": "Loi de finances",
-      "resume": "Rapport d'information n° 541 de M. Alain MILON, fait au nom de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe : Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Première partie de la session ordinaire 2025 (17 avril 2025)",
-      "importance": 2,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-08",
-      "score": 1,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "première partie",
-            "poids": 1
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 1
-      }
-    },
-    {
-      "id": "8465572f9f954044",
-      "titre": "Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Première partie de la session ordinaire 2026 - rapport d'information n° 333",
-      "source": "Sénat — Derniers rapports",
-      "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/notice-rapport/2025/r25-333-notice.html",
-      "date": "2026-10-03",
-      "theme": "Loi de finances",
-      "resume": "Rapport d'information n° 333 de M. Alain MILON, fait au nom de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe : Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Première partie de la session ordinaire 2026 (2 février 2026)",
-      "importance": 2,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-08",
-      "score": 1,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "première partie",
-            "poids": 1
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 1
-      }
-    },
-    {
-      "id": "54f84207325e4742",
-      "titre": "Déplacement d'une délégation de la commission des affaires européennes à Londres les 27 et 28 octobre 2025 - rapport d'information n° 247",
-      "source": "Sénat — Derniers rapports",
-      "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/notice-rapport/2025/r25-247-notice.html",
-      "date": "2026-10-03",
-      "theme": "Loi de finances",
-      "resume": "Rapport d'information n° 247 de MM. Jean-François RAPIN, Ronan LE GLEUT, Didier MARIE, Mme Catherine MORIN-DESAILLY et M. Jacques FERNIQUE, fait au nom de la commission des affaires européennes : Déplacement d'une délégation de la commission des affaires européennes à Londres les 27 et 28 octobre…",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-08",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "4decba5abdbc7e33",
-      "titre": "Les enjeux de mise en oeuvre des fonds européens pour les collectivités territoriales - rapport d'information n° 732",
-      "source": "Sénat — Derniers rapports",
-      "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/notice-rapport/2025/r25-732-notice.html",
-      "date": "2026-10-03",
-      "theme": "Loi de finances",
-      "resume": "Rapport d'information n° 732 de MM. Louis-Jean de NICOLAY et Michaël WEBER, fait au nom de la commission des affaires européennes : Les enjeux de mise en oeuvre des fonds européens pour les collectivités territoriales (10 juin 2026)",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-08",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "9803108075bbb198",
-      "titre": "Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Deuxième partie de la session ordinaire 2025 - rapport d'information n° 760",
-      "source": "Sénat — Derniers rapports",
-      "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/notice-rapport/2024/r24-760-notice.html",
-      "date": "2026-10-03",
-      "theme": "Loi de finances",
-      "resume": "Rapport d'information n° 760 de M. Alain MILON, fait au nom de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe : Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Deuxième partie de la session ordinaire 2025 (19 juin 2025)",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-08",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "6255e8ee8d88d3fc",
-      "titre": "Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Deuxième partie de la session ordinaire 2026 - rapport d'information n° 737",
-      "source": "Sénat — Derniers rapports",
-      "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/notice-rapport/2025/r25-737-notice.html",
-      "date": "2026-10-03",
-      "theme": "Loi de finances",
-      "resume": "Rapport d'information n° 737 de M. Alain MILON, fait au nom de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe : Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Deuxième partie de la session ordinaire 2026 (11 juin 2026)",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-08",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "49971f7dbab5cec1",
-      "titre": "Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Quatrième partie de la session ordinaire 2025 - rapport d'information n° 302",
-      "source": "Sénat — Derniers rapports",
-      "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/notice-rapport/2025/r25-302-notice.html",
-      "date": "2026-10-03",
-      "theme": "Loi de finances",
-      "resume": "Rapport d'information n° 302 de M. Alain MILON, fait au nom de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe : Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Quatrième partie de la session ordinaire 2025 (23 janvier 2026)",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-08",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "e354aff29c40b6be",
-      "titre": "Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Troisième partie de la session ordinaire 2025 - rapport d'information n° 327",
-      "source": "Sénat — Derniers rapports",
-      "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/notice-rapport/2025/r25-327-notice.html",
-      "date": "2026-10-03",
-      "theme": "Loi de finances",
-      "resume": "Rapport d'information n° 327 de M. Alain MILON, fait au nom de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe : Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Troisième partie de la session ordinaire 2025 (29 janvier 2026)",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-08",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "dba371796ac74a02",
-      "titre": "Vie démocratique et exercice de la citoyenneté dans les communes - texte N° 963",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl25-963.html",
-      "date": "2026-10-03",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi visant à faciliter la vie démocratique et l'exercice de la citoyenneté dans les communes : texte N° 963 de Mme Else JOSEPH, déposé au Sénat le 23 septembre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-08",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
     }
   ],
   "indicateurs": [
@@ -11989,7 +12112,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011812232",
       "date_publication": "2026-11-13",
-      "collecte_le": "2026-12-02"
+      "collecte_le": "2026-12-03"
     },
     {
       "source_id": "insee-bdm",
@@ -11999,7 +12122,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011794844",
       "date_publication": "2026-11-27",
-      "collecte_le": "2026-12-02"
+      "collecte_le": "2026-12-03"
     },
     {
       "source_id": "insee-bdm",
@@ -12009,7 +12132,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
       "date_publication": "2026-11-10",
-      "collecte_le": "2026-12-02"
+      "collecte_le": "2026-12-03"
     },
     {
       "source_id": "insee-bdm",
@@ -12019,7 +12142,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001565530",
       "date_publication": "2026-11-20",
-      "collecte_le": "2026-12-02"
+      "collecte_le": "2026-12-03"
     },
     {
       "source_id": "insee-bdm",
@@ -12029,47 +12152,47 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/010755537",
       "date_publication": "2026-11-18",
-      "collecte_le": "2026-12-02"
+      "collecte_le": "2026-12-03"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Créations d’entreprises en Ille-et-Vilaine",
-      "valeur": "208 annonces",
-      "periode": "du 25/11/2026 au 01/12/2026",
+      "valeur": "201 annonces",
+      "periode": "du 26/11/2026 au 02/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-01",
-      "collecte_le": "2026-12-02"
+      "date_publication": "2026-12-02",
+      "collecte_le": "2026-12-03"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Procédures collectives en Ille-et-Vilaine",
-      "valeur": "102 annonces",
-      "periode": "du 25/11/2026 au 01/12/2026",
+      "valeur": "89 annonces",
+      "periode": "du 26/11/2026 au 02/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-01",
-      "collecte_le": "2026-12-02"
+      "date_publication": "2026-12-02",
+      "collecte_le": "2026-12-03"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Ventes et cessions de fonds en Ille-et-Vilaine",
-      "valeur": "30 annonces",
-      "periode": "du 25/11/2026 au 01/12/2026",
+      "valeur": "21 annonces",
+      "periode": "du 26/11/2026 au 02/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-01",
-      "collecte_le": "2026-12-02"
+      "date_publication": "2026-12-02",
+      "collecte_le": "2026-12-03"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Radiations en Ille-et-Vilaine",
-      "valeur": "180 annonces",
-      "periode": "du 25/11/2026 au 01/12/2026",
+      "valeur": "140 annonces",
+      "periode": "du 26/11/2026 au 02/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-01",
-      "collecte_le": "2026-12-02"
+      "date_publication": "2026-12-02",
+      "collecte_le": "2026-12-03"
     }
   ],
   "suivi": {
@@ -12127,7 +12250,7 @@
       ],
       "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
-      "mis_a_jour_le": "2026-12-02",
+      "mis_a_jour_le": "2026-12-03",
       "mesures": {
         "libelle": "Projet de loi n° 3210 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi",
@@ -13431,7 +13554,7 @@
       ],
       "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
-      "mis_a_jour_le": "2026-12-02",
+      "mis_a_jour_le": "2026-12-03",
       "mesures": {
         "libelle": "Projet de loi n° 3211 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3211_projet-loi",
@@ -14178,16 +14301,6 @@
     }
   ],
   "echeances": [
-    {
-      "id": "impots-2026-11-25-13a78905",
-      "date": "2026-11-25",
-      "titre": "Accise sur l’électricité, les gaz naturels et les charbons",
-      "detail": "Date limite de dépôt de la déclaration mensuelle n°2040-TIC pour les redevables de l’accise sur l’électricité en rythme mensuel.",
-      "categorie": "fiscal",
-      "source": "impots.gouv.fr — calendrier fiscal",
-      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2026-11",
-      "origine": "calendrier_officiel"
-    },
     {
       "id": "impots-2026-11-30-0bccb27c",
       "date": "2026-11-30",

@@ -2,6 +2,250 @@
   "mois": "2026-10",
   "articles": [
     {
+      "id": "4c69e5311adce4e5",
+      "titre": "Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Première partie de la session ordinaire 2025 - rapport d'information n° 541",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/notice-rapport/2024/r24-541-notice.html",
+      "date": "2026-10-03",
+      "theme": "Loi de finances",
+      "resume": "Rapport d'information n° 541 de M. Alain MILON, fait au nom de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe : Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Première partie de la session ordinaire 2025 (17 avril 2025)",
+      "importance": 2,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-08",
+      "score": 1,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "première partie",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 1
+      }
+    },
+    {
+      "id": "8465572f9f954044",
+      "titre": "Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Première partie de la session ordinaire 2026 - rapport d'information n° 333",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/notice-rapport/2025/r25-333-notice.html",
+      "date": "2026-10-03",
+      "theme": "Loi de finances",
+      "resume": "Rapport d'information n° 333 de M. Alain MILON, fait au nom de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe : Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Première partie de la session ordinaire 2026 (2 février 2026)",
+      "importance": 2,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-08",
+      "score": 1,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "première partie",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 1
+      }
+    },
+    {
+      "id": "54f84207325e4742",
+      "titre": "Déplacement d'une délégation de la commission des affaires européennes à Londres les 27 et 28 octobre 2025 - rapport d'information n° 247",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/notice-rapport/2025/r25-247-notice.html",
+      "date": "2026-10-03",
+      "theme": "Loi de finances",
+      "resume": "Rapport d'information n° 247 de MM. Jean-François RAPIN, Ronan LE GLEUT, Didier MARIE, Mme Catherine MORIN-DESAILLY et M. Jacques FERNIQUE, fait au nom de la commission des affaires européennes : Déplacement d'une délégation de la commission des affaires européennes à Londres les 27 et 28 octobre…",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "4decba5abdbc7e33",
+      "titre": "Les enjeux de mise en oeuvre des fonds européens pour les collectivités territoriales - rapport d'information n° 732",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/notice-rapport/2025/r25-732-notice.html",
+      "date": "2026-10-03",
+      "theme": "Loi de finances",
+      "resume": "Rapport d'information n° 732 de MM. Louis-Jean de NICOLAY et Michaël WEBER, fait au nom de la commission des affaires européennes : Les enjeux de mise en oeuvre des fonds européens pour les collectivités territoriales (10 juin 2026)",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "9803108075bbb198",
+      "titre": "Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Deuxième partie de la session ordinaire 2025 - rapport d'information n° 760",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/notice-rapport/2024/r24-760-notice.html",
+      "date": "2026-10-03",
+      "theme": "Loi de finances",
+      "resume": "Rapport d'information n° 760 de M. Alain MILON, fait au nom de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe : Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Deuxième partie de la session ordinaire 2025 (19 juin 2025)",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "6255e8ee8d88d3fc",
+      "titre": "Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Deuxième partie de la session ordinaire 2026 - rapport d'information n° 737",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/notice-rapport/2025/r25-737-notice.html",
+      "date": "2026-10-03",
+      "theme": "Loi de finances",
+      "resume": "Rapport d'information n° 737 de M. Alain MILON, fait au nom de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe : Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Deuxième partie de la session ordinaire 2026 (11 juin 2026)",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "49971f7dbab5cec1",
+      "titre": "Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Quatrième partie de la session ordinaire 2025 - rapport d'information n° 302",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/notice-rapport/2025/r25-302-notice.html",
+      "date": "2026-10-03",
+      "theme": "Loi de finances",
+      "resume": "Rapport d'information n° 302 de M. Alain MILON, fait au nom de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe : Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Quatrième partie de la session ordinaire 2025 (23 janvier 2026)",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "e354aff29c40b6be",
+      "titre": "Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Troisième partie de la session ordinaire 2025 - rapport d'information n° 327",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/notice-rapport/2025/r25-327-notice.html",
+      "date": "2026-10-03",
+      "theme": "Loi de finances",
+      "resume": "Rapport d'information n° 327 de M. Alain MILON, fait au nom de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe : Les travaux de la délégation française à l'Assemblée parlementaire du Conseil de l'Europe - Troisième partie de la session ordinaire 2025 (29 janvier 2026)",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "dba371796ac74a02",
+      "titre": "Vie démocratique et exercice de la citoyenneté dans les communes - texte N° 963",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl25-963.html",
+      "date": "2026-10-03",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à faciliter la vie démocratique et l'exercice de la citoyenneté dans les communes : texte N° 963 de Mme Else JOSEPH, déposé au Sénat le 23 septembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
       "id": "a7d45607e5097516",
       "titre": "Garantir un service public de proximité dans chaque commune - texte N° 966",
       "source": "Sénat — Derniers textes",
