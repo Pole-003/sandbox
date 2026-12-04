@@ -1,7 +1,201 @@
 {
   "version": 1,
-  "genere_le": "2026-12-03T05:23:39.983Z",
+  "genere_le": "2026-12-04T06:10:04.682Z",
   "articles": [
+    {
+      "id": "e4bc4f316cf1318a",
+      "titre": "Budget 2027 : Les moyens des politiques publiques et dispositions spéciales (seconde partie de la loi de finances) - rapport général n° 156 tome III",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-156-3/l26-156-3.html",
+      "date": "2026-12-03",
+      "theme": "Loi de finances",
+      "resume": "Rapport général n° 156 tome III de Mme Christine LAVARDE, rapporteur général, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 : Les moyens des politiques publiques et dispositions spéciales (seconde partie de la loi de finances) (19 novembre 2026)",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-04",
+      "score": 15,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          },
+          {
+            "mot": "seconde partie",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 13
+      }
+    },
+    {
+      "id": "abea839da95e53fe",
+      "titre": "Budget 2027 : Cinéma - avis n° 161 tome IV",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/a26-161-43/a26-161-43.html",
+      "date": "2026-12-03",
+      "theme": "Loi de finances",
+      "resume": "Avis n° 161 tome IV de M. Laurent LAFON, fait au nom de la commission de la culture, de l'éducation, de la communication et du sport, sur le projet de loi de finances pour 2027 : Cinéma (19 novembre 2026)",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-04",
+      "score": 14,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 12
+      }
+    },
+    {
+      "id": "ea969acb0a5676c4",
+      "titre": "Financement de la sécurité sociale pour 2027 - rapport n° 194",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-194/l26-194.html",
+      "date": "2026-12-03",
+      "theme": "Sécurité sociale",
+      "resume": "Rapport n° 194 de MM. Olivier HENNO, rapporteur général et Thibault BAZIN, rapporteur général, fait au nom de la commission mixte paritaire, sur le projet de loi de financement de la sécurité sociale pour 2027 (26 novembre 2026)",
+      "importance": 4,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-04",
+      "score": 10,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "financement de la sécurité sociale",
+            "poids": 6
+          },
+          {
+            "mot": "sécurité sociale",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 8
+      }
+    },
+    {
+      "id": "52dfc34c741e6fe2",
+      "titre": "Diverses dispositions relatives au secteur nucléaire - texte de la commission N° 224",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/pjl26-224.html",
+      "date": "2026-12-03",
+      "theme": "Loi de finances",
+      "resume": "Projet de loi portant diverses dispositions relatives au secteur nucléaire : texte de la commission N° 224 déposé le 2 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-04",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "251b4b9c7bb00222",
+      "titre": "Favoriser le travail en journée dans les marchés publics de nettoyage - texte N° 209",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-209.html",
+      "date": "2026-12-03",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à favoriser le travail en journée et à réduire le fractionnement des horaires dans les marchés publics de nettoyage des locaux : texte N° 209 transmis au Sénat le 1er décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-04",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "e50c4a903b0b8d17",
+      "titre": "Interdire la cession d'animaux de compagnie dans les foires - texte N° 215",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-215.html",
+      "date": "2026-12-03",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi interdisant la cession d'animaux de compagnie dans les foires, salons et autres manifestations : texte N° 215 transmis au Sénat le 2 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-04",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
     {
       "id": "9c60bfa7addb2446",
       "titre": "Nationalisation d'ArcelorMittal France - texte N° 217",
@@ -29,6 +223,83 @@
       }
     },
     {
+      "id": "5a119eecf4bf19d4",
+      "titre": "Peines planchers pour les crimes et délits - texte N° 220",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-220.html",
+      "date": "2026-12-03",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à instaurer des peines planchers pour les crimes et délits commis contre les membres de la force publique et les pompiers : texte N° 220 résultat des travaux de la commission le 2 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-04",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "28d524ecd2d83881",
+      "titre": "Relance et décentralisation du logement - texte N° 228",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/pjl26-228.html",
+      "date": "2026-12-03",
+      "theme": "Loi de finances",
+      "resume": "Projet de loi visant la relance et la décentralisation du logement : texte N° 228 résultat des travaux de la commission le 3 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-04",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "69ce8cb96f30f976",
+      "titre": "Renforcer les interdictions de détenir un animal et garantir leur contrôle - texte N° 208",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-208.html",
+      "date": "2026-12-03",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national : texte N° 208 transmis au Sénat le 1er décembre 2026",
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-04",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
       "id": "abb68580c20f4601",
       "titre": "Budget 2027 : Agriculture et alimentation - avis n° 157 tome I",
       "source": "Sénat — Derniers rapports",
@@ -45,7 +316,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-03",
-      "score": 14,
+      "score": 13,
       "pourquoi": {
         "mots": [
           {
@@ -63,7 +334,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 12
       }
     },
@@ -84,7 +355,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-03",
-      "score": 14,
+      "score": 13,
       "pourquoi": {
         "mots": [
           {
@@ -102,7 +373,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 12
       }
     },
@@ -123,7 +394,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-03",
-      "score": 14,
+      "score": 13,
       "pourquoi": {
         "mots": [
           {
@@ -141,7 +412,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 12
       }
     },
@@ -162,7 +433,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-03",
-      "score": 14,
+      "score": 13,
       "pourquoi": {
         "mots": [
           {
@@ -180,7 +451,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 12
       }
     },
@@ -201,7 +472,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-03",
-      "score": 14,
+      "score": 13,
       "pourquoi": {
         "mots": [
           {
@@ -219,7 +490,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 12
       }
     },
@@ -240,7 +511,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-03",
-      "score": 14,
+      "score": 13,
       "pourquoi": {
         "mots": [
           {
@@ -258,7 +529,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 12
       }
     },
@@ -278,7 +549,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-03",
-      "score": 4,
+      "score": 3,
       "pourquoi": {
         "mots": [
           {
@@ -288,7 +559,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 2
       }
     },
@@ -309,12 +580,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-03",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -334,12 +605,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-03",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -360,12 +631,37 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-03",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
+        "score": 0
+      }
+    },
+    {
+      "id": "4d68c1287ea2175d",
+      "titre": "Texte adopté n° 383 - Proposition de loi, adoptée, par l'Assemblée nationale, interdisant la cession d'animaux de compagnie dans les foires, salons et autres manifestations",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/ta/ta0383.asp",
+      "date": "2026-12-02",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-04",
+      "score": 1,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -727,7 +1023,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-11-30",
-      "score": 13,
+      "score": 12,
       "pourquoi": {
         "mots": [
           {
@@ -745,7 +1041,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 12
       }
     },
@@ -766,7 +1062,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-02",
-      "score": 13,
+      "score": 12,
       "pourquoi": {
         "mots": [
           {
@@ -784,7 +1080,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 12
       }
     },
@@ -805,7 +1101,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-11-30",
-      "score": 13,
+      "score": 12,
       "pourquoi": {
         "mots": [
           {
@@ -823,7 +1119,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 12
       }
     },
@@ -844,7 +1140,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-02",
-      "score": 13,
+      "score": 12,
       "pourquoi": {
         "mots": [
           {
@@ -862,7 +1158,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 12
       }
     },
@@ -883,7 +1179,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-02",
-      "score": 13,
+      "score": 12,
       "pourquoi": {
         "mots": [
           {
@@ -901,7 +1197,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 12
       }
     },
@@ -922,7 +1218,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-11-30",
-      "score": 13,
+      "score": 12,
       "pourquoi": {
         "mots": [
           {
@@ -940,7 +1236,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 12
       }
     },
@@ -960,12 +1256,12 @@
       "type": null,
       "origine": "flux",
       "collecte_le": "2026-12-02",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -985,12 +1281,12 @@
       "type": null,
       "origine": "flux",
       "collecte_le": "2026-12-02",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -12112,7 +12408,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011812232",
       "date_publication": "2026-11-13",
-      "collecte_le": "2026-12-03"
+      "collecte_le": "2026-12-04"
     },
     {
       "source_id": "insee-bdm",
@@ -12122,7 +12418,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011794844",
       "date_publication": "2026-11-27",
-      "collecte_le": "2026-12-03"
+      "collecte_le": "2026-12-04"
     },
     {
       "source_id": "insee-bdm",
@@ -12132,7 +12428,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
       "date_publication": "2026-11-10",
-      "collecte_le": "2026-12-03"
+      "collecte_le": "2026-12-04"
     },
     {
       "source_id": "insee-bdm",
@@ -12142,7 +12438,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001565530",
       "date_publication": "2026-11-20",
-      "collecte_le": "2026-12-03"
+      "collecte_le": "2026-12-04"
     },
     {
       "source_id": "insee-bdm",
@@ -12152,47 +12448,47 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/010755537",
       "date_publication": "2026-11-18",
-      "collecte_le": "2026-12-03"
+      "collecte_le": "2026-12-04"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Créations d’entreprises en Ille-et-Vilaine",
-      "valeur": "201 annonces",
-      "periode": "du 26/11/2026 au 02/12/2026",
+      "valeur": "203 annonces",
+      "periode": "du 27/11/2026 au 03/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-02",
-      "collecte_le": "2026-12-03"
+      "date_publication": "2026-12-03",
+      "collecte_le": "2026-12-04"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Procédures collectives en Ille-et-Vilaine",
-      "valeur": "89 annonces",
-      "periode": "du 26/11/2026 au 02/12/2026",
+      "valeur": "110 annonces",
+      "periode": "du 27/11/2026 au 03/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-02",
-      "collecte_le": "2026-12-03"
+      "date_publication": "2026-12-03",
+      "collecte_le": "2026-12-04"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Ventes et cessions de fonds en Ille-et-Vilaine",
-      "valeur": "21 annonces",
-      "periode": "du 26/11/2026 au 02/12/2026",
+      "valeur": "15 annonces",
+      "periode": "du 27/11/2026 au 03/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-02",
-      "collecte_le": "2026-12-03"
+      "date_publication": "2026-12-03",
+      "collecte_le": "2026-12-04"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Radiations en Ille-et-Vilaine",
-      "valeur": "140 annonces",
-      "periode": "du 26/11/2026 au 02/12/2026",
+      "valeur": "130 annonces",
+      "periode": "du 27/11/2026 au 03/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-02",
-      "collecte_le": "2026-12-03"
+      "date_publication": "2026-12-03",
+      "collecte_le": "2026-12-04"
     }
   ],
   "suivi": {
@@ -12250,7 +12546,7 @@
       ],
       "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
-      "mis_a_jour_le": "2026-12-03",
+      "mis_a_jour_le": "2026-12-04",
       "mesures": {
         "libelle": "Projet de loi n° 3210 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi",
@@ -13554,7 +13850,7 @@
       ],
       "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
-      "mis_a_jour_le": "2026-12-03",
+      "mis_a_jour_le": "2026-12-04",
       "mesures": {
         "libelle": "Projet de loi n° 3211 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3211_projet-loi",
