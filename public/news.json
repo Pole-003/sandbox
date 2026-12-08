@@ -1,7 +1,240 @@
 {
   "version": 1,
-  "genere_le": "2026-12-07T17:21:48.682Z",
+  "genere_le": "2026-12-08T16:58:11.089Z",
   "articles": [
+    {
+      "id": "91fa7c6b0ac3dbef",
+      "titre": "Créer un ordre national des audioprothésistes - texte N° 226",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-226.html",
+      "date": "2026-12-08",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi créant un ordre national des audioprothésistes : texte N° 226 transmis au Sénat le 2 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "cedb28a66a4d7359",
+      "titre": "Diagnostic préimplantatoire des aneuploïdies et assistance à la procréation - texte N° 229",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-229.html",
+      "date": "2026-12-08",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation : texte N° 229 transmis au Sénat le 3 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "f1f3d02333954446",
+      "titre": "Fraudes en matière artistique - texte N° 240",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-240.html",
+      "date": "2026-12-08",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique : texte N° 240 transmis au Sénat le 4 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "bccb9973ffc06b13",
+      "titre": "N° 3549 rapport - Rapport de Mme Louise Morel sur la proposition de loi de Mme Louise Morel et plusieurs de ses collègues visant à instaurer une négociation obligatoire sur la situation des parents isolés (3376).",
+      "source": "Assemblée nationale — Commission des affaires sociales",
+      "source_id": "an-commission-affaires-sociales",
+      "url": "https://www.assemblee-nationale.fr/17/rapports/r3549.asp",
+      "date": "2026-12-08",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "7d6e9220d87b9a62",
+      "titre": "Panier diversifié de denrées alimentaires favorables à la santé à prix coûtant - texte N° 238",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-238.html",
+      "date": "2026-12-08",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant : texte N° 238 transmis au Sénat le 3 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "7989724a9d3de2b7",
+      "titre": "Protection des enfants - texte de la commission N° 234",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/pjl26-234.html",
+      "date": "2026-12-08",
+      "theme": "Loi de finances",
+      "resume": "Projet de loi relatif à la protection des enfants : texte de la commission N° 234 déposé le 3 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "ca07f8c8aa3af6f7",
+      "titre": "Réparation des préjudices résultant de la traite et de l'esclavage - texte N° 232",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-232.html",
+      "date": "2026-12-08",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à la réparation des préjudices résultant de la traite et de l'esclavage : texte N° 232 transmis au Sénat le 3 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "771a9edf74ffa276",
+      "titre": "Retrait-gonflement de l'argile - texte N° 235",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-235.html",
+      "date": "2026-12-08",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l'argile : texte N° 235 transmis au Sénat le 3 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "124340b70b4dcbe1",
+      "titre": "Diverses dispositions relatives au secteur nucléaire - rapport n° 223",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-223/l26-223.html",
+      "date": "2026-12-07",
+      "theme": "Loi de finances",
+      "resume": "Rapport n° 223 de M. Daniel GREMILLET, fait au nom de la commission des affaires économiques, sur le projet de loi portant diverses dispositions relatives au secteur nucléaire (2 décembre 2026)",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
     {
       "id": "5a9d5bea86795b4a",
       "titre": "Texte adopté n° 384 - Proposition de loi, adoptée, par l'Assemblée nationale, créant un ordre national des audioprothésistes",
@@ -104,6 +337,246 @@
       }
     },
     {
+      "id": "4e08ce54e956b981",
+      "titre": "Budget 2027 : Défense : Environnement et prospective de la politique de défense - avis n° 158 tome IV",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/a26-158-4/a26-158-4.html",
+      "date": "2026-12-04",
+      "theme": "Loi de finances",
+      "resume": "Avis n° 158 tome IV de Mme Valérie BAZIN-MALGRAS et M. Patrice JOLY, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027 : Défense : Environnement et prospective de la politique de défense (19 novembre 2026)",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 12,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 12
+      }
+    },
+    {
+      "id": "93f256f1f6ce9349",
+      "titre": "Budget 2027 : Défense : Soutien de la politique de la défense - avis n° 158 tome VI",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/a26-158-6/a26-158-6.html",
+      "date": "2026-12-04",
+      "theme": "Loi de finances",
+      "resume": "Avis n° 158 tome VI de MM. Pierre MÉDEVIELLE et Frank GILETTI, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027 : Défense : Soutien de la politique de la défense (19 novembre 2026)",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 12,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 12
+      }
+    },
+    {
+      "id": "afa1ffde38c9ae27",
+      "titre": "Juste part fiscale des énergies renouvelables pour les communes - texte N° 181",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-181.html",
+      "date": "2026-12-04",
+      "theme": "Fiscal et comptable",
+      "resume": "Proposition de loi visant à garantir aux communes une juste part de la fiscalité des installations éoliennes et photovoltaïques : texte N° 181 de M. Joshua HOCHART et plusieurs de ses collègues, déposé au Sénat le 18 novembre 2026",
+      "importance": 2,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 2,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "fiscal",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 2
+      }
+    },
+    {
+      "id": "dddceb8ad82c75ea",
+      "titre": "Pension alimentaire - rapport n° 203",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-203/l26-203.html",
+      "date": "2026-12-04",
+      "theme": "Fiscal et comptable",
+      "resume": "Rapport n° 203 de Mme Christine LAVARDE, fait au nom de la commission des finances, sur la proposition de loi relative à la charge fiscale de la pension alimentaire (1er décembre 2026)",
+      "importance": 2,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 2,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "fiscal",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 2
+      }
+    },
+    {
+      "id": "9bf73f798e236c76",
+      "titre": "Création d'une commission d'enquête sur les cyberattaques - rapport n° 221",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-221/l26-221.html",
+      "date": "2026-12-04",
+      "theme": "Loi de finances",
+      "resume": "Rapport n° 221 de Mme Muriel JOURDA, fait au nom de la commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d'administration générale, sur la proposition de résolution tendant à la création d'une commission d'enquête sur les cyberattaques et les fuites de…",
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "9b5ce3ce2b91eaa9",
+      "titre": "Création d'une commission d'enquête sur les mécanismes du décrochage rural - rapport n° 222",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-222/l26-222.html",
+      "date": "2026-12-04",
+      "theme": "Loi de finances",
+      "resume": "Rapport n° 222 de Mme Muriel JOURDA, fait au nom de la commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d'administration générale, sur la proposition de résolution tendant à la création d'une commission d'enquête sur les mécanismes du décrochage rural…",
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "a0f27e1551f5e86c",
+      "titre": "Environnement numérique responsable pour les enfants (EU Kids act) : Protection des mineurs en ligne : pour une régulation européenne complète et ambitieuse - rapport d'information n° 231",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/notice-rapport/2026/r26-231-notice.html",
+      "date": "2026-12-04",
+      "theme": "Loi de finances",
+      "resume": "Rapport d'information n° 231 de Mme Catherine MORIN-DESAILLY et M. Pierre OUZOULIAS, fait au nom de la commission des affaires européennes, sur la proposition de résolution sur la proposition de règlement du Parlement européen et du Conseil relatif à un environnement numérique responsable et digne…",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "c625b244762c8296",
+      "titre": "Faciliter et accélérer la reconstruction après un sinistre de grande ampleur - texte N° 237",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-237.html",
+      "date": "2026-12-04",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à faciliter et à accélérer la reconstruction des habitations, des bâtiments professionnels et des équipements publics à la suite d'un sinistre de grande ampleur : texte N° 237 de Mme Edwige DIAZ et plusieurs de ses collègues, déposé au Sénat le 3 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
       "id": "474ceb5ac7eb3917",
       "titre": "N° 3128 - Proposition de loi de M. Damien Girard visant à renforcer le droit de retrait en période de canicule et à instaurer un congé climatique",
       "source": "Assemblée nationale — Commission des affaires sociales",
@@ -119,12 +592,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-07",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -144,12 +617,64 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-07",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "8d9cdd8524c0ff0a",
+      "titre": "Nationalisation d'ArcelorMittal France - rapport n° 216",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-216/l26-216.html",
+      "date": "2026-12-04",
+      "theme": "Loi de finances",
+      "resume": "Rapport n° 216 de M. Arnaud BAZIN, fait au nom de la commission des finances, sur la proposition de loi visant à la nationalisation d'ArcelorMittal France afin de préserver la souveraineté industrielle de la France (2 décembre 2026)",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "ebb4e1d4f49ca9a4",
+      "titre": "Pension alimentaire pour les familles monoparentales - texte N° 201",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-201.html",
+      "date": "2026-12-04",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d'hébergement : texte N° 201 transmis au Sénat le 30 novembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -348,6 +873,32 @@
       }
     },
     {
+      "id": "3198cb63c2a844f1",
+      "titre": "N° 3559 rapport - Rapport de M. Éric Martineau sur la proposition de loi de M. Éric Martineau visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (3412).",
+      "source": "Assemblée nationale — Commission des finances",
+      "source_id": "an-commission-finances",
+      "url": "https://www.assemblee-nationale.fr/17/rapports/r3559.asp",
+      "date": "2026-12-03",
+      "theme": "Loi de finances",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
       "id": "9c60bfa7addb2446",
       "titre": "Nationalisation d'ArcelorMittal France - texte N° 217",
       "source": "Sénat — Derniers textes",
@@ -397,7 +948,14 @@
         "bonus_source": 0,
         "bonus_fraicheur": 0,
         "score": 0
-      }
+      },
+      "autres_sources": [
+        {
+          "source": "Sénat — Derniers rapports",
+          "url": "https://www.senat.fr/rap/l26-219/l26-219.html",
+          "titre": "Peines planchers pour les crimes et délits - rapport n° 219"
+        }
+      ]
     },
     {
       "id": "28d524ecd2d83881",
@@ -682,6 +1240,40 @@
         "bonus_source": 0,
         "bonus_fraicheur": 0,
         "score": 12
+      }
+    },
+    {
+      "id": "e033dc94a648cf8f",
+      "titre": "N° 3556 rapport - Rapport de M. Thibault Bazin, Mme Danielle Simonnet, Mme Christine Loir, Mme Sandrine Runel et M. Louis Boyard, en nouvelle lecture, sur le projet de loi de financement de la sécurité sociale, modifié par le Sénat, pour 2027 (n°3488).",
+      "source": "Assemblée nationale — Commission des affaires sociales",
+      "source_id": "an-commission-affaires-sociales",
+      "url": "https://www.assemblee-nationale.fr/17/rapports/r3556.asp",
+      "date": "2026-12-02",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 4,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-08",
+      "score": 8,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "financement de la sécurité sociale",
+            "poids": 6
+          },
+          {
+            "mot": "sécurité sociale",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 8
       }
     },
     {
@@ -1129,7 +1721,14 @@
         "bonus_source": 0,
         "bonus_fraicheur": 0,
         "score": 0
-      }
+      },
+      "autres_sources": [
+        {
+          "source": "Sénat — Derniers rapports",
+          "url": "https://www.senat.fr/rap/l26-206/l26-206.html",
+          "titre": "Présence de distributeurs automatiques de billets dans les communes - rapport n° 206"
+        }
+      ]
     },
     {
       "id": "36e15d61474f387d",
@@ -11333,117 +11932,6 @@
         "bonus_fraicheur": 0,
         "score": 0
       }
-    },
-    {
-      "id": "b069aa48d1f16264",
-      "titre": "Accélérer le développement de la médecine nucléaire thérapeutique en oncologie - texte de la commission N° 17",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-017.html",
-      "date": "2026-10-08",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi visant à accélérer le développement de la médecine nucléaire thérapeutique en oncologie : texte de la commission N° 17 déposé le 7 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-08",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      },
-      "autres_sources": [
-        {
-          "source": "Sénat — Derniers rapports",
-          "url": "https://www.senat.fr/rap/l26-016/l26-016.html",
-          "titre": "Accélérer le développement de la médecine nucléaire thérapeutique en oncologie - rapport n° 16"
-        }
-      ]
-    },
-    {
-      "id": "5b5c707dbad6f680",
-      "titre": "Dispositif des stocks de sécurité des médicaments - texte de la commission N° 14",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-014.html",
-      "date": "2026-10-08",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi révisant le dispositif des stocks de sécurité des médicaments : texte de la commission N° 14 déposé le 7 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-08",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "790dc3238b6f14e9",
-      "titre": "Les fusions de communes - Étude de législation comparée n° 363",
-      "source": "Sénat — Derniers rapports",
-      "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/notice-rapport/2026/lc363-notice.html",
-      "date": "2026-10-08",
-      "theme": "Loi de finances",
-      "resume": "Étude de législation comparée n° 363 : Les fusions de communes (8 octobre 2026)",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-09",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "490ee55992a71b09",
-      "titre": "Modernisation de la radio - texte de la commission N° 19",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-019.html",
-      "date": "2026-10-08",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi relative à la modernisation de la radio : texte de la commission N° 19 déposé le 7 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-08",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
     }
   ],
   "indicateurs": [
@@ -11455,7 +11943,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011812232",
       "date_publication": "2026-11-13",
-      "collecte_le": "2026-12-07"
+      "collecte_le": "2026-12-08"
     },
     {
       "source_id": "insee-bdm",
@@ -11465,7 +11953,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011794844",
       "date_publication": "2026-11-27",
-      "collecte_le": "2026-12-07"
+      "collecte_le": "2026-12-08"
     },
     {
       "source_id": "insee-bdm",
@@ -11475,7 +11963,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
       "date_publication": "2026-11-10",
-      "collecte_le": "2026-12-07"
+      "collecte_le": "2026-12-08"
     },
     {
       "source_id": "insee-bdm",
@@ -11485,7 +11973,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001565530",
       "date_publication": "2026-11-20",
-      "collecte_le": "2026-12-07"
+      "collecte_le": "2026-12-08"
     },
     {
       "source_id": "insee-bdm",
@@ -11495,47 +11983,47 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/010755537",
       "date_publication": "2026-11-18",
-      "collecte_le": "2026-12-07"
+      "collecte_le": "2026-12-08"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Créations d’entreprises en Ille-et-Vilaine",
-      "valeur": "213 annonces",
-      "periode": "du 30/11/2026 au 06/12/2026",
+      "valeur": "162 annonces",
+      "periode": "du 01/12/2026 au 07/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-06",
-      "collecte_le": "2026-12-07"
+      "date_publication": "2026-12-07",
+      "collecte_le": "2026-12-08"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Procédures collectives en Ille-et-Vilaine",
-      "valeur": "123 annonces",
-      "periode": "du 30/11/2026 au 06/12/2026",
+      "valeur": "99 annonces",
+      "periode": "du 01/12/2026 au 07/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-06",
-      "collecte_le": "2026-12-07"
+      "date_publication": "2026-12-07",
+      "collecte_le": "2026-12-08"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Ventes et cessions de fonds en Ille-et-Vilaine",
-      "valeur": "12 annonces",
-      "periode": "du 30/11/2026 au 06/12/2026",
+      "valeur": "8 annonces",
+      "periode": "du 01/12/2026 au 07/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-06",
-      "collecte_le": "2026-12-07"
+      "date_publication": "2026-12-07",
+      "collecte_le": "2026-12-08"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Radiations en Ille-et-Vilaine",
-      "valeur": "120 annonces",
-      "periode": "du 30/11/2026 au 06/12/2026",
+      "valeur": "95 annonces",
+      "periode": "du 01/12/2026 au 07/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-06",
-      "collecte_le": "2026-12-07"
+      "date_publication": "2026-12-07",
+      "collecte_le": "2026-12-08"
     }
   ],
   "suivi": {
@@ -11591,9 +12079,9 @@
           "indicative": true
         }
       ],
-      "source": "Assemblée nationale — dossier législatif",
+      "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
-      "mis_a_jour_le": "2026-12-07",
+      "mis_a_jour_le": "2026-12-08",
       "mesures": {
         "libelle": "Projet de loi n° 3210 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi",
@@ -12829,6 +13317,7 @@
           "etablie_le": "2026-10-08"
         }
       },
+      "url_senat": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
       "mots_cles": [
         "projet de loi de finances",
         "loi de finances pour 2027",
@@ -12894,9 +13383,9 @@
           "indicative": true
         }
       ],
-      "source": "Assemblée nationale — dossier législatif",
+      "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
-      "mis_a_jour_le": "2026-12-07",
+      "mis_a_jour_le": "2026-12-08",
       "mesures": {
         "libelle": "Projet de loi n° 3211 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3211_projet-loi",
@@ -13531,6 +14020,7 @@
           "etablie_le": "2026-10-08"
         }
       },
+      "url_senat": "https://www.senat.fr/dossier-legislatif/plfss2027.html",
       "mots_cles": [
         "financement de la sécurité sociale",
         "plfss",
@@ -13642,36 +14132,6 @@
     }
   ],
   "echeances": [
-    {
-      "id": "impots-2026-11-30-0bccb27c",
-      "date": "2026-11-30",
-      "titre": "CFE et/ou IFER (solde) : Adhésion au prélèvement à l’échéance",
-      "detail": "Jusqu’à cette date, il est possible d’acquitter le solde de CFE et/ou d’IFER en optant pour le prélèvement à l’échéance. L'adhésion peut être effectuée sur le site impots.gouv.fr, ou en téléphonant au 0809 401 401 (du lundi au vendredi de 8h30 à 19h, service gratuit + prix de l'appel).",
-      "categorie": "fiscal",
-      "source": "impots.gouv.fr — calendrier fiscal",
-      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2026-11",
-      "origine": "calendrier_officiel"
-    },
-    {
-      "id": "impots-2026-11-30-bf1b4bd4",
-      "date": "2026-11-30",
-      "titre": "Entreprises dont l'exercice est clos le 31 août 2026",
-      "detail": "Date limite de souscription de : la déclaration de résultats n° 2065 et ses annexes (impôt sur les sociétés) délai supplémentaire de 15 jours calendaires accordé aux utilisateurs des téléprocédures ; la notification n° 2065-INT pour les entités appartenant à un groupe dans le champ du Pilier 2 ; la déclaration de retenue à la source n° 2754 pour les entreprises étrangères exploitant un établissement stable en France ; la télédéclaration annuelle n° CA12 E (TVA - régime simplifié).",
-      "categorie": "fiscal",
-      "source": "impots.gouv.fr — calendrier fiscal",
-      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2026-11",
-      "origine": "calendrier_officiel"
-    },
-    {
-      "id": "impots-2026-11-30-918aed38",
-      "date": "2026-11-30",
-      "titre": "TVA - franchise en base",
-      "detail": "Date limite d'option pour le paiement de la TVA à partir du 1 er novembre 2026 pour les entreprises bénéficiant de la franchise en base (article 293 F du CGI).",
-      "categorie": "fiscal",
-      "source": "impots.gouv.fr — calendrier fiscal",
-      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2026-11",
-      "origine": "calendrier_officiel"
-    },
     {
       "id": "impots-2026-12-07-b22e63e6",
       "date": "2026-12-07",
@@ -13873,21 +14333,11 @@
       "origine": "saisie"
     },
     {
-      "id": "impots-2027-01-12-cfaa58e9",
-      "date": "2027-01-12",
+      "id": "impots-2027-01-11-cfaa58e9",
+      "date": "2027-01-11",
       "titre": "Prélèvement à la source – PASRAU",
       "detail": "Date limite pour la télédéclaration PASRAU (revenus de remplacement) de décembre 2026 et le télépaiement (paiement mensuel et option de paiement trimestriel).",
       "categorie": "social",
-      "source": "impots.gouv.fr — calendrier fiscal",
-      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01",
-      "origine": "calendrier_officiel"
-    },
-    {
-      "id": "impots-2027-01-13-8fd810d8",
-      "date": "2027-01-13",
-      "titre": "Entreprises soumises à la TVA",
-      "detail": "Date limite de dépôt de la DES (déclaration européenne de services) pour les opérations intracommunautaires réalisées en décembre 2026.",
-      "categorie": "fiscal",
       "source": "impots.gouv.fr — calendrier fiscal",
       "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01",
       "origine": "calendrier_officiel"
@@ -13897,6 +14347,16 @@
       "date": "2027-01-13",
       "titre": "Entreprises soumises à la TVA",
       "detail": "Date limite de dépôt de l'état récapitulatif des clients pour les opérations intracommunautaires réalisées en décembre 2026.",
+      "categorie": "fiscal",
+      "source": "impots.gouv.fr — calendrier fiscal",
+      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01",
+      "origine": "calendrier_officiel"
+    },
+    {
+      "id": "impots-2027-01-13-8fd810d8",
+      "date": "2027-01-13",
+      "titre": "Entreprises soumises à la TVA",
+      "detail": "Date limite de dépôt de la DES (déclaration européenne de services) pour les opérations intracommunautaires réalisées en décembre 2026.",
       "categorie": "fiscal",
       "source": "impots.gouv.fr — calendrier fiscal",
       "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01",

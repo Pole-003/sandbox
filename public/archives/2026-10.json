@@ -2,6 +2,117 @@
   "mois": "2026-10",
   "articles": [
     {
+      "id": "b069aa48d1f16264",
+      "titre": "Accélérer le développement de la médecine nucléaire thérapeutique en oncologie - texte de la commission N° 17",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-017.html",
+      "date": "2026-10-08",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à accélérer le développement de la médecine nucléaire thérapeutique en oncologie : texte de la commission N° 17 déposé le 7 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      },
+      "autres_sources": [
+        {
+          "source": "Sénat — Derniers rapports",
+          "url": "https://www.senat.fr/rap/l26-016/l26-016.html",
+          "titre": "Accélérer le développement de la médecine nucléaire thérapeutique en oncologie - rapport n° 16"
+        }
+      ]
+    },
+    {
+      "id": "5b5c707dbad6f680",
+      "titre": "Dispositif des stocks de sécurité des médicaments - texte de la commission N° 14",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-014.html",
+      "date": "2026-10-08",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi révisant le dispositif des stocks de sécurité des médicaments : texte de la commission N° 14 déposé le 7 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "790dc3238b6f14e9",
+      "titre": "Les fusions de communes - Étude de législation comparée n° 363",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/notice-rapport/2026/lc363-notice.html",
+      "date": "2026-10-08",
+      "theme": "Loi de finances",
+      "resume": "Étude de législation comparée n° 363 : Les fusions de communes (8 octobre 2026)",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-09",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "490ee55992a71b09",
+      "titre": "Modernisation de la radio - texte de la commission N° 19",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-019.html",
+      "date": "2026-10-08",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi relative à la modernisation de la radio : texte de la commission N° 19 déposé le 7 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-08",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
       "id": "9ccc3b875c14899a",
       "titre": "TVA - Évolutions liées à l’entrée en vigueur de l’ordonnance n° 2026-671 du 27 juillet 2026 portant divers ajustements du code des impositions sur les biens et services - Mise à jour suite à consultation publique - Rescrit",
       "source": "BOFiP-Impôts — Actualités",
