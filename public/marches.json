@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere_le": "2026-12-08T18:07:34.650Z",
+  "genere_le": "2026-12-09T20:40:31.328Z",
   "indicateurs": [
     {
       "id": "dette",
@@ -553,29 +553,29 @@
       "decimales": 4,
       "genre": "niveau",
       "nature": "quotidien officiel",
-      "valeur": 1.0846,
-      "date_valeur": "2026-12-08",
-      "recupere_le": "2026-12-08T18:07:34.650Z",
+      "valeur": 1.088,
+      "date_valeur": "2026-12-09",
+      "recupere_le": "2026-12-09T20:40:31.328Z",
       "variations": {
         "precedente": {
-          "depuis": "2026-12-07",
-          "absolue": -0.0019,
-          "relative": -0.1749
+          "depuis": "2026-12-08",
+          "absolue": 0.0034,
+          "relative": 0.3135
         },
         "un_mois": {
-          "depuis": "2026-11-06",
-          "absolue": -0.0319,
-          "relative": -2.8571
+          "depuis": "2026-11-09",
+          "absolue": -0.0313,
+          "relative": -2.7964
         },
         "debut_annee": {
           "depuis": "2025-12-31",
-          "absolue": -0.0904,
-          "relative": -7.6936
+          "absolue": -0.087,
+          "relative": -7.4043
         },
         "un_an": {
-          "depuis": "2025-12-08",
-          "absolue": -0.0809,
-          "relative": -6.9412
+          "depuis": "2025-12-09",
+          "absolue": -0.0757,
+          "relative": -6.5051
         }
       },
       "historique": [
@@ -2618,6 +2618,10 @@
         [
           "2026-12-08",
           1.0846
+        ],
+        [
+          "2026-12-09",
+          1.088
         ]
       ],
       "complements": [],
@@ -2636,19 +2640,15 @@
         "tolerance_jours_ouvres": 1
       },
       "prochaine_publication": {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "heure": "16:15",
         "estimee": true
       },
-      "derniere_tentative": "2026-12-08T18:07:34.650Z",
-      "derniere_reussite": "2026-12-08T18:07:34.650Z",
+      "derniere_tentative": "2026-12-09T20:40:31.328Z",
+      "derniere_reussite": "2026-12-09T20:40:31.328Z",
       "derniere_erreur": null,
       "remarque": null,
       "journal": [
-        {
-          "date": "2026-11-09",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-10",
           "etat": "ok"
@@ -2728,6 +2728,10 @@
         {
           "date": "2026-12-08",
           "etat": "ok"
+        },
+        {
+          "date": "2026-12-09",
+          "etat": "ok"
         }
       ]
     },
@@ -2738,48 +2742,32 @@
       "decimales": 2,
       "genre": "niveau",
       "nature": "quotidien, publié chaque semaine",
-      "valeur": 98.28,
-      "date_valeur": "2026-12-01",
-      "recupere_le": "2026-12-03T06:59:50.979Z",
+      "valeur": 101.36,
+      "date_valeur": "2026-12-08",
+      "recupere_le": "2026-12-09T20:40:31.328Z",
       "variations": {
         "precedente": {
-          "depuis": "2026-11-30",
-          "absolue": -0.85,
-          "relative": -0.8575
+          "depuis": "2026-12-07",
+          "absolue": 6.17,
+          "relative": 6.4818
         },
         "un_mois": {
-          "depuis": "2026-10-30",
-          "absolue": -21.87,
-          "relative": -18.2022
+          "depuis": "2026-11-06",
+          "absolue": 3.53,
+          "relative": 3.6083
         },
         "debut_annee": {
           "depuis": "2025-12-31",
-          "absolue": 36.93,
-          "relative": 60.1956
+          "absolue": 40.01,
+          "relative": 65.216
         },
         "un_an": {
-          "depuis": "2025-12-01",
-          "absolue": 34.06,
-          "relative": 53.0364
+          "depuis": "2025-12-08",
+          "absolue": 38.06,
+          "relative": 60.1264
         }
       },
       "historique": [
-        [
-          "2024-12-03",
-          74.8
-        ],
-        [
-          "2024-12-04",
-          74.68
-        ],
-        [
-          "2024-12-05",
-          73.78
-        ],
-        [
-          "2024-12-06",
-          73.78
-        ],
         [
           "2024-12-09",
           73.73
@@ -4783,6 +4771,26 @@
         [
           "2026-12-01",
           98.28
+        ],
+        [
+          "2026-12-02",
+          101.81
+        ],
+        [
+          "2026-12-03",
+          99.52
+        ],
+        [
+          "2026-12-04",
+          96.89
+        ],
+        [
+          "2026-12-07",
+          95.19
+        ],
+        [
+          "2026-12-08",
+          101.36
         ]
       ],
       "complements": [],
@@ -4802,19 +4810,15 @@
         "tolerance_jours_ouvres": 2
       },
       "prochaine_publication": {
-        "date": "2026-12-09",
+        "date": "2026-12-16",
         "heure": "19:00",
         "estimee": true
       },
-      "derniere_tentative": "2026-12-03T06:59:50.979Z",
-      "derniere_reussite": "2026-12-03T06:59:50.979Z",
+      "derniere_tentative": "2026-12-09T20:40:31.328Z",
+      "derniere_reussite": "2026-12-09T20:40:31.328Z",
       "derniere_erreur": null,
       "remarque": null,
       "journal": [
-        {
-          "date": "2026-11-04",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-11",
           "etat": "sans_nouveaute"
@@ -4837,6 +4841,10 @@
         },
         {
           "date": "2026-12-03",
+          "etat": "ok"
+        },
+        {
+          "date": "2026-12-09",
           "etat": "ok"
         }
       ]
