@@ -2,6 +2,58 @@
   "mois": "2026-10",
   "articles": [
     {
+      "id": "d1d8e3bced73701b",
+      "titre": "Dispositif des stocks de sécurité des médicaments - rapport n° 13",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-013/l26-013.html",
+      "date": "2026-10-09",
+      "theme": "Loi de finances",
+      "resume": "Rapport n° 13 de M. Khalifé KHALIFÉ, fait au nom de la commission des affaires sociales, sur la proposition de loi révisant le dispositif des stocks de sécurité des médicaments (7 octobre 2026)",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-09",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "f6ac82842758f28f",
+      "titre": "Faciliter le déroulement des élections sénatoriales - texte N° 15",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-015.html",
+      "date": "2026-10-09",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à faciliter le déroulement des élections sénatoriales : texte N° 15 de M. Mickaël VALLET, déposé au Sénat le 7 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-09",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
       "id": "b069aa48d1f16264",
       "titre": "Accélérer le développement de la médecine nucléaire thérapeutique en oncologie - texte de la commission N° 17",
       "source": "Sénat — Derniers textes",
