@@ -1,7 +1,144 @@
 {
   "version": 1,
-  "genere_le": "2026-12-09T19:12:08.412Z",
+  "genere_le": "2026-12-10T21:06:45.012Z",
   "articles": [
+    {
+      "id": "4666ec9d2ffb8bc8",
+      "titre": "Budget 2027 - texte N° 263",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/pjl26-263.html",
+      "date": "2026-12-10",
+      "theme": "Loi de finances",
+      "resume": "Projet de loi de finances pour 2027 : texte N° 263 résultat des travaux de la commission le 9 décembre 2026",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-10",
+      "autres_sources": [
+        {
+          "source": "Sénat — Économie et finances, fiscalité",
+          "url": "https://www.senat.fr/leg/tas26-040.html",
+          "titre": "Budget 2027 - Texte n° 40"
+        }
+      ],
+      "score": 14,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 12
+      }
+    },
+    {
+      "id": "917af1a050274c2c",
+      "titre": "N° 3609 - Projet de loi de finances, adopté par le Sénat, de finances pour 2027",
+      "source": "Assemblée nationale — Commission des finances",
+      "source_id": "an-commission-finances",
+      "url": "https://www.assemblee-nationale.fr/17/projets/pl3609.asp",
+      "date": "2026-12-10",
+      "theme": "Loi de finances",
+      "resume": null,
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-10",
+      "score": 13,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 11
+      }
+    },
+    {
+      "id": "9c9bcc6d6d935f73",
+      "titre": "Renforcement de l'attractivité de l'épargne salariale - texte de la commission N° 250",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-250.html",
+      "date": "2026-12-10",
+      "theme": "Sécurité sociale",
+      "resume": "Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en oeuvre d'une procédure de déblocage exceptionnelle : texte de la commission N° 250 déposé le 8 décembre 2026",
+      "importance": 3,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-10",
+      "score": 5,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "épargne salariale",
+            "poids": 3
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 3
+      }
+    },
+    {
+      "id": "12350f53fd705e08",
+      "titre": "Garantir la gratuité des parkings des hôpitaux publics - texte de la commission N° 258",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-258.html",
+      "date": "2026-12-10",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à garantir la gratuité des parkings des hôpitaux publics pour les patients, les visiteurs et les personnels sur leur temps de travail : texte de la commission N° 258 déposé le 9 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-10",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
     {
       "id": "7e39c03cc0748288",
       "titre": "Accord France - Moldavie (sécurité sociale) - rapport n° 211",
@@ -28,6 +165,31 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 2
+      }
+    },
+    {
+      "id": "e224cf27d72c5826",
+      "titre": "IF - Précisions sur l’imposition à la taxe foncière des bâtiments impropres à toute utilisation",
+      "source": "BOFiP-Impôts — Actualités",
+      "source_id": "bofip-actualites",
+      "url": "https://bofip.impots.gouv.fr/bofip/15188-PGP.html/ACTU-2026-00152",
+      "date": "2026-12-09",
+      "theme": "Fiscal et comptable",
+      "resume": "IF - Précisions sur l’imposition à la taxe foncière des bâtiments impropres à toute utilisation (identifiant juridique ACTU-2026-00152; publié le 09/12/2026)",
+      "importance": 2,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "doctrine",
+      "origine": "flux",
+      "collecte_le": "2026-12-10",
+      "score": 4,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 2,
         "bonus_fraicheur": 2,
         "score": 2
       }
@@ -191,7 +353,14 @@
         "bonus_source": 0,
         "bonus_fraicheur": 2,
         "score": 0
-      }
+      },
+      "autres_sources": [
+        {
+          "source": "Sénat — Derniers rapports",
+          "url": "https://www.senat.fr/rap/l26-246/l26-246.html",
+          "titre": "Moderniser et rééquilibrer le fonctionnement du titre-restaurant - rapport n° 246"
+        }
+      ]
     },
     {
       "id": "c98b2dd582823432",
@@ -209,7 +378,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 7,
+      "score": 6,
       "pourquoi": {
         "mots": [
           {
@@ -223,7 +392,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 5
       }
     },
@@ -244,7 +413,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 4,
+      "score": 3,
       "pourquoi": {
         "mots": [
           {
@@ -254,7 +423,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 2
       }
     },
@@ -274,7 +443,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 4,
+      "score": 3,
       "pourquoi": {
         "mots": [
           {
@@ -284,7 +453,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 2
       }
     },
@@ -304,7 +473,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 4,
+      "score": 3,
       "pourquoi": {
         "mots": [
           {
@@ -314,7 +483,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 2
       }
     },
@@ -334,7 +503,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 4,
+      "score": 3,
       "pourquoi": {
         "mots": [
           {
@@ -344,7 +513,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 2
       }
     },
@@ -364,7 +533,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 4,
+      "score": 3,
       "pourquoi": {
         "mots": [
           {
@@ -374,7 +543,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 2
       }
     },
@@ -394,7 +563,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 4,
+      "score": 3,
       "pourquoi": {
         "mots": [
           {
@@ -404,7 +573,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 2
       }
     },
@@ -424,7 +593,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 3,
+      "score": 2,
       "pourquoi": {
         "mots": [
           {
@@ -434,7 +603,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 1
       }
     },
@@ -454,7 +623,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 3,
+      "score": 2,
       "pourquoi": {
         "mots": [
           {
@@ -464,7 +633,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 1
       }
     },
@@ -485,12 +654,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-08",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -511,12 +680,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-08",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -537,12 +706,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-08",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -562,12 +731,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-08",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -587,12 +756,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -612,12 +781,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -638,12 +807,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -663,12 +832,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -688,12 +857,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -714,12 +883,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -739,12 +908,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -764,12 +933,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -789,12 +958,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -815,12 +984,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-08",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -841,12 +1010,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -867,12 +1036,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-08",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -893,12 +1062,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -919,12 +1088,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-08",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -945,12 +1114,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-08",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -6758,7 +6927,7 @@
         {
           "source": "Sénat — Dossier législatif du PLF",
           "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
-          "titre": "PLF 2027 : nouvelle étape au Sénat — CMP"
+          "titre": "PLF 2027 : nouvelle étape au Sénat — nouvelle lecture - Assemblée nationale"
         }
       ]
     },
@@ -12629,32 +12798,6 @@
           "titre": "N° 3344 tome V - Avis de M. Auguste Evrard sur le projet de loi de finances pour 2027 (n°3210)."
         }
       ]
-    },
-    {
-      "id": "473d7f29ebf43c3b",
-      "titre": "Modernisation de la radio - rapport n° 18",
-      "source": "Sénat — Derniers rapports",
-      "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/rap/l26-018/l26-018.html",
-      "date": "2026-10-10",
-      "theme": "Loi de finances",
-      "resume": "Rapport n° 18 de M. Laurent LAFON, fait au nom de la commission de la culture, de l'éducation, de la communication et du sport, sur la proposition de loi relative à la modernisation de la radio (7 octobre 2026)",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-12",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
     }
   ],
   "indicateurs": [
@@ -12666,7 +12809,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011812232",
       "date_publication": "2026-11-13",
-      "collecte_le": "2026-12-09"
+      "collecte_le": "2026-12-10"
     },
     {
       "source_id": "insee-bdm",
@@ -12676,7 +12819,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011794844",
       "date_publication": "2026-11-27",
-      "collecte_le": "2026-12-09"
+      "collecte_le": "2026-12-10"
     },
     {
       "source_id": "insee-bdm",
@@ -12686,7 +12829,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
       "date_publication": "2026-11-10",
-      "collecte_le": "2026-12-09"
+      "collecte_le": "2026-12-10"
     },
     {
       "source_id": "insee-bdm",
@@ -12696,7 +12839,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001565530",
       "date_publication": "2026-11-20",
-      "collecte_le": "2026-12-09"
+      "collecte_le": "2026-12-10"
     },
     {
       "source_id": "insee-bdm",
@@ -12706,53 +12849,53 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/010755537",
       "date_publication": "2026-11-18",
-      "collecte_le": "2026-12-09"
+      "collecte_le": "2026-12-10"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Créations d’entreprises en Ille-et-Vilaine",
-      "valeur": "210 annonces",
-      "periode": "du 02/12/2026 au 08/12/2026",
+      "valeur": "163 annonces",
+      "periode": "du 03/12/2026 au 09/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-08",
-      "collecte_le": "2026-12-09"
+      "date_publication": "2026-12-09",
+      "collecte_le": "2026-12-10"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Procédures collectives en Ille-et-Vilaine",
-      "valeur": "99 annonces",
-      "periode": "du 02/12/2026 au 08/12/2026",
+      "valeur": "55 annonces",
+      "periode": "du 03/12/2026 au 09/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-08",
-      "collecte_le": "2026-12-09"
+      "date_publication": "2026-12-09",
+      "collecte_le": "2026-12-10"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Ventes et cessions de fonds en Ille-et-Vilaine",
-      "valeur": "14 annonces",
-      "periode": "du 02/12/2026 au 08/12/2026",
+      "valeur": "12 annonces",
+      "periode": "du 03/12/2026 au 09/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-08",
-      "collecte_le": "2026-12-09"
+      "date_publication": "2026-12-09",
+      "collecte_le": "2026-12-10"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Radiations en Ille-et-Vilaine",
-      "valeur": "119 annonces",
-      "periode": "du 02/12/2026 au 08/12/2026",
+      "valeur": "84 annonces",
+      "periode": "du 03/12/2026 au 09/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-08",
-      "collecte_le": "2026-12-09"
+      "date_publication": "2026-12-09",
+      "collecte_le": "2026-12-10"
     }
   ],
   "suivi": {
     "plf": {
       "texte": "PLF 2027",
-      "etape_actuelle": "CMP - Assemblée nationale",
+      "etape_actuelle": "Nouvelle lecture à l'Assemblée nationale",
       "etapes": [
         {
           "libelle": "Dépôt à l'Assemblée nationale",
@@ -12775,7 +12918,7 @@
           "statut": "fait"
         },
         {
-          "libelle": "CMP - Assemblée nationale",
+          "libelle": "Nouvelle lecture à l'Assemblée nationale",
           "date": "2026-12-09",
           "statut": "en_cours"
         },
@@ -12809,7 +12952,7 @@
       ],
       "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
-      "mis_a_jour_le": "2026-12-09",
+      "mis_a_jour_le": "2026-12-10",
       "mesures": {
         "libelle": "Projet de loi n° 3210 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi",
@@ -14113,7 +14256,7 @@
       ],
       "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
-      "mis_a_jour_le": "2026-12-09",
+      "mis_a_jour_le": "2026-12-10",
       "mesures": {
         "libelle": "Projet de loi n° 3211 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3211_projet-loi",

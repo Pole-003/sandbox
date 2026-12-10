@@ -2,6 +2,32 @@
   "mois": "2026-10",
   "articles": [
     {
+      "id": "473d7f29ebf43c3b",
+      "titre": "Modernisation de la radio - rapport n° 18",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-018/l26-018.html",
+      "date": "2026-10-10",
+      "theme": "Loi de finances",
+      "resume": "Rapport n° 18 de M. Laurent LAFON, fait au nom de la commission de la culture, de l'éducation, de la communication et du sport, sur la proposition de loi relative à la modernisation de la radio (7 octobre 2026)",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-12",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
       "id": "d1d8e3bced73701b",
       "titre": "Dispositif des stocks de sécurité des médicaments - rapport n° 13",
       "source": "Sénat — Derniers rapports",
