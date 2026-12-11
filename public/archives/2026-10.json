@@ -2,6 +2,48 @@
   "mois": "2026-10",
   "articles": [
     {
+      "id": "041c8a3985e60998",
+      "titre": "N° 3279 tome IX - Avis de M. Aurélien Taché sur le projet de loi de finances pour 2027 (n°3210).",
+      "source": "Assemblée nationale — Commission des finances",
+      "source_id": "an-commission-finances",
+      "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3279-tIX.asp",
+      "date": "2026-10-12",
+      "theme": "Loi de finances",
+      "resume": null,
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-13",
+      "score": 11,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 11
+      },
+      "autres_sources": [
+        {
+          "source": "Assemblée nationale — Publications parlementaires",
+          "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3344-tV.asp",
+          "titre": "N° 3344 tome V - Avis de M. Auguste Evrard sur le projet de loi de finances pour 2027 (n°3210)."
+        }
+      ]
+    },
+    {
       "id": "473d7f29ebf43c3b",
       "titre": "Modernisation de la radio - rapport n° 18",
       "source": "Sénat — Derniers rapports",

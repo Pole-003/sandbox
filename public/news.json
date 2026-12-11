@@ -1,7 +1,64 @@
 {
   "version": 1,
-  "genere_le": "2026-12-10T21:06:45.012Z",
+  "genere_le": "2026-12-11T22:12:43.306Z",
   "articles": [
+    {
+      "id": "de53caf6fb5ddd09",
+      "titre": "Relance et décentralisation du logement - rapport n° 227",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-227/l26-227.html",
+      "date": "2026-12-11",
+      "theme": "Loi de finances",
+      "resume": "Rapport n° 227 de Mmes Amel GACQUERRE, sénatrice et Annaïg LE MEUR, députée, fait au nom de la commission mixte paritaire, sur le projet de loi visant la relance et la décentralisation du logement (3 décembre 2026)",
+      "importance": 2,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-11",
+      "score": 4,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "commission mixte paritaire",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 2
+      }
+    },
+    {
+      "id": "17b6ce1af1befd87",
+      "titre": "Résilience des infrastructures critiques et renforcement de la cybersécurité - texte de la commission N° 267",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/pjl26-267.html",
+      "date": "2026-12-11",
+      "theme": "Loi de finances",
+      "resume": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité : texte de la commission N° 267 déposé le 10 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-11",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
     {
       "id": "4666ec9d2ffb8bc8",
       "titre": "Budget 2027 - texte N° 263",
@@ -19,13 +76,6 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-10",
-      "autres_sources": [
-        {
-          "source": "Sénat — Économie et finances, fiscalité",
-          "url": "https://www.senat.fr/leg/tas26-040.html",
-          "titre": "Budget 2027 - Texte n° 40"
-        }
-      ],
       "score": 14,
       "pourquoi": {
         "mots": [
@@ -46,7 +96,14 @@
         "bonus_source": 0,
         "bonus_fraicheur": 2,
         "score": 12
-      }
+      },
+      "autres_sources": [
+        {
+          "source": "Sénat — Économie et finances, fiscalité",
+          "url": "https://www.senat.fr/leg/tas26-040.html",
+          "titre": "Budget 2027 - Texte n° 40"
+        }
+      ]
     },
     {
       "id": "917af1a050274c2c",
@@ -81,7 +138,19 @@
         "bonus_source": 0,
         "bonus_fraicheur": 2,
         "score": 11
-      }
+      },
+      "autres_sources": [
+        {
+          "source": "Assemblée nationale — Publications parlementaires",
+          "url": "https://www.assemblee-nationale.fr/17/rapports/r3615-v3.asp",
+          "titre": "N° 3615 volume 3 - Rapport de M. Philippe Juvin, en nouvelle lecture, sur le projet de loi de finances, adopté par le Sénat, de finances pour 2027 (n°3609)."
+        },
+        {
+          "source": "Assemblée nationale — Publications parlementaires",
+          "url": "https://www.assemblee-nationale.fr/17/rapports/r3615-v1.asp",
+          "titre": "N° 3615 volume 1 - Rapport de M. Philippe Juvin, en nouvelle lecture, sur le projet de loi de finances, adopté par le Sénat, de finances pour 2027 (n°3609)."
+        }
+      ]
     },
     {
       "id": "9c9bcc6d6d935f73",
@@ -137,6 +206,38 @@
         "bonus_source": 0,
         "bonus_fraicheur": 2,
         "score": 0
+      },
+      "autres_sources": [
+        {
+          "source": "Sénat — Derniers rapports",
+          "url": "https://www.senat.fr/rap/l26-257/l26-257.html",
+          "titre": "Garantir la gratuité des parkings des hôpitaux publics - rapport n° 257"
+        }
+      ]
+    },
+    {
+      "id": "044ee77ccddef1ce",
+      "titre": "Nationalisation d'ArcelorMittal France - Texte n° 42",
+      "source": "Sénat — Économie et finances, fiscalité",
+      "source_id": "senat-fiscalite",
+      "url": "https://www.senat.fr/leg/tas26-042.html",
+      "date": "2026-12-10",
+      "theme": "Fiscal et comptable",
+      "resume": "Texte",
+      "importance": 1,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-11",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
       }
     },
     {
@@ -155,7 +256,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 4,
+      "score": 3,
       "pourquoi": {
         "mots": [
           {
@@ -165,7 +266,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 2
       }
     },
@@ -185,12 +286,12 @@
       "type": "doctrine",
       "origine": "flux",
       "collecte_le": "2026-12-10",
-      "score": 4,
+      "score": 3,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 2,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 2
       }
     },
@@ -211,7 +312,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 4,
+      "score": 3,
       "pourquoi": {
         "mots": [
           {
@@ -221,7 +322,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 2
       }
     },
@@ -242,12 +343,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -268,12 +369,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -294,14 +395,21 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
-      }
+      },
+      "autres_sources": [
+        {
+          "source": "Sénat — Derniers rapports",
+          "url": "https://www.senat.fr/rap/l26-244/l26-244.html",
+          "titre": "Garantir la protection des victimes de violences sexistes et sexuelles - rapport n° 244"
+        }
+      ]
     },
     {
       "id": "738ced514ef937c7",
@@ -320,12 +428,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -346,19 +454,19 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       },
       "autres_sources": [
         {
-          "source": "Sénat — Derniers rapports",
+          "source": "Sénat — Entreprises",
           "url": "https://www.senat.fr/rap/l26-246/l26-246.html",
-          "titre": "Moderniser et rééquilibrer le fonctionnement du titre-restaurant - rapport n° 246"
+          "titre": "Moderniser et rééquilibrer le fonctionnement du titre-restaurant - Rapport n° 246"
         }
       ]
     },
@@ -1140,12 +1248,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-08",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -1165,12 +1273,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-07",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -1190,12 +1298,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-07",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -1216,12 +1324,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-07",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -1241,12 +1349,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-07",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -12756,60 +12864,18 @@
         "bonus_fraicheur": 0,
         "score": 0
       }
-    },
-    {
-      "id": "041c8a3985e60998",
-      "titre": "N° 3279 tome IX - Avis de M. Aurélien Taché sur le projet de loi de finances pour 2027 (n°3210).",
-      "source": "Assemblée nationale — Commission des finances",
-      "source_id": "an-commission-finances",
-      "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3279-tIX.asp",
-      "date": "2026-10-12",
-      "theme": "Loi de finances",
-      "resume": null,
-      "importance": 5,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-13",
-      "score": 11,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "projet de loi de finances",
-            "poids": 6
-          },
-          {
-            "mot": "loi de finances",
-            "poids": 5
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 11
-      },
-      "autres_sources": [
-        {
-          "source": "Assemblée nationale — Publications parlementaires",
-          "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3344-tV.asp",
-          "titre": "N° 3344 tome V - Avis de M. Auguste Evrard sur le projet de loi de finances pour 2027 (n°3210)."
-        }
-      ]
     }
   ],
   "indicateurs": [
     {
       "source_id": "insee-bdm",
       "libelle": "Inflation sur un an (IPCH)",
-      "valeur": "3,7 %",
-      "periode": "octobre 2026",
+      "valeur": "3,1 %",
+      "periode": "novembre 2026",
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011812232",
-      "date_publication": "2026-11-13",
-      "collecte_le": "2026-12-10"
+      "date_publication": "2026-12-11",
+      "collecte_le": "2026-12-11"
     },
     {
       "source_id": "insee-bdm",
@@ -12819,7 +12885,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011794844",
       "date_publication": "2026-11-27",
-      "collecte_le": "2026-12-10"
+      "collecte_le": "2026-12-11"
     },
     {
       "source_id": "insee-bdm",
@@ -12829,7 +12895,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
       "date_publication": "2026-11-10",
-      "collecte_le": "2026-12-10"
+      "collecte_le": "2026-12-11"
     },
     {
       "source_id": "insee-bdm",
@@ -12839,7 +12905,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001565530",
       "date_publication": "2026-11-20",
-      "collecte_le": "2026-12-10"
+      "collecte_le": "2026-12-11"
     },
     {
       "source_id": "insee-bdm",
@@ -12849,47 +12915,47 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/010755537",
       "date_publication": "2026-11-18",
-      "collecte_le": "2026-12-10"
+      "collecte_le": "2026-12-11"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Créations d’entreprises en Ille-et-Vilaine",
-      "valeur": "163 annonces",
-      "periode": "du 03/12/2026 au 09/12/2026",
+      "valeur": "176 annonces",
+      "periode": "du 04/12/2026 au 10/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-09",
-      "collecte_le": "2026-12-10"
+      "date_publication": "2026-12-10",
+      "collecte_le": "2026-12-11"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Procédures collectives en Ille-et-Vilaine",
-      "valeur": "55 annonces",
-      "periode": "du 03/12/2026 au 09/12/2026",
+      "valeur": "40 annonces",
+      "periode": "du 04/12/2026 au 10/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-09",
-      "collecte_le": "2026-12-10"
+      "date_publication": "2026-12-10",
+      "collecte_le": "2026-12-11"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Ventes et cessions de fonds en Ille-et-Vilaine",
-      "valeur": "12 annonces",
-      "periode": "du 03/12/2026 au 09/12/2026",
+      "valeur": "16 annonces",
+      "periode": "du 04/12/2026 au 10/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-09",
-      "collecte_le": "2026-12-10"
+      "date_publication": "2026-12-10",
+      "collecte_le": "2026-12-11"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Radiations en Ille-et-Vilaine",
-      "valeur": "84 annonces",
-      "periode": "du 03/12/2026 au 09/12/2026",
+      "valeur": "91 annonces",
+      "periode": "du 04/12/2026 au 10/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-09",
-      "collecte_le": "2026-12-10"
+      "date_publication": "2026-12-10",
+      "collecte_le": "2026-12-11"
     }
   ],
   "suivi": {
@@ -12934,9 +13000,8 @@
         }
       ],
       "prochaine_echeance": {
-        "libelle": "Fin du délai d’examen par le Parlement (70 jours, art. 47 de la Constitution)",
-        "date": "2026-12-10",
-        "indicative": true
+        "libelle": "Conseil constitutionnel",
+        "date": null
       },
       "delais": [
         {
@@ -12952,7 +13017,7 @@
       ],
       "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
-      "mis_a_jour_le": "2026-12-10",
+      "mis_a_jour_le": "2026-12-11",
       "mesures": {
         "libelle": "Projet de loi n° 3210 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi",
@@ -14256,7 +14321,7 @@
       ],
       "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
-      "mis_a_jour_le": "2026-12-10",
+      "mis_a_jour_le": "2026-12-11",
       "mesures": {
         "libelle": "Projet de loi n° 3211 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3211_projet-loi",
