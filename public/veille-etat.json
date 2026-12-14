@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "genere_le": "2026-12-11T22:12:43.306Z",
+  "genere_le": "2026-12-14T23:02:40.193Z",
   "sources": [
     {
       "id": "bofip-actualites",
@@ -9,21 +9,13 @@
       "theme": "Fiscal et comptable",
       "statut_catalogue": "verifie",
       "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
-      "derniere_reussite": "2026-12-11T22:12:43.306Z",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
+      "derniere_reussite": "2026-12-14T23:02:40.193Z",
       "erreur": null,
       "nb_articles": 1,
       "nb_elements": 1,
-      "duree_ms": 307,
+      "duree_ms": 314,
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-16",
           "etat": "ok"
@@ -98,6 +90,10 @@
         },
         {
           "date": "2026-12-11",
+          "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
           "etat": "ok"
         }
       ]
@@ -108,22 +104,14 @@
       "type": "rss",
       "theme": "Loi de finances",
       "statut_catalogue": "verifie",
-      "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
+      "etat": "erreur",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
       "derniere_reussite": "2026-12-11T22:12:43.306Z",
-      "erreur": null,
-      "nb_articles": 16,
-      "nb_elements": 50,
-      "duree_ms": 234,
+      "erreur": "robots.txt injoignable : erreur réseau : ETIMEDOUT (www.senat.fr)",
+      "nb_articles": 0,
+      "nb_elements": null,
+      "duree_ms": null,
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "erreur"
-        },
         {
           "date": "2026-11-16",
           "etat": "erreur"
@@ -199,6 +187,10 @@
         {
           "date": "2026-12-11",
           "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
+          "etat": "erreur"
         }
       ]
     },
@@ -208,22 +200,14 @@
       "type": "rss",
       "theme": "Loi de finances",
       "statut_catalogue": "verifie",
-      "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
+      "etat": "erreur",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
       "derniere_reussite": "2026-12-11T22:12:43.306Z",
-      "erreur": null,
-      "nb_articles": 11,
-      "nb_elements": 128,
-      "duree_ms": 347,
+      "erreur": "robots.txt injoignable : erreur réseau : ETIMEDOUT (www.senat.fr)",
+      "nb_articles": 0,
+      "nb_elements": null,
+      "duree_ms": null,
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "erreur"
-        },
         {
           "date": "2026-11-16",
           "etat": "erreur"
@@ -299,6 +283,10 @@
         {
           "date": "2026-12-11",
           "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
+          "etat": "erreur"
         }
       ]
     },
@@ -308,22 +296,14 @@
       "type": "rss",
       "theme": "Loi de finances",
       "statut_catalogue": "verifie",
-      "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
+      "etat": "erreur",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
       "derniere_reussite": "2026-12-11T22:12:43.306Z",
-      "erreur": null,
-      "nb_articles": 2,
-      "nb_elements": 174,
-      "duree_ms": 235,
+      "erreur": "robots.txt injoignable : erreur réseau : ETIMEDOUT (www.senat.fr)",
+      "nb_articles": 0,
+      "nb_elements": null,
+      "duree_ms": null,
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "erreur"
-        },
         {
           "date": "2026-11-16",
           "etat": "erreur"
@@ -399,6 +379,10 @@
         {
           "date": "2026-12-11",
           "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
+          "etat": "erreur"
         }
       ]
     },
@@ -408,22 +392,14 @@
       "type": "rss",
       "theme": "Fiscal et comptable",
       "statut_catalogue": "verifie",
-      "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
+      "etat": "erreur",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
       "derniere_reussite": "2026-12-11T22:12:43.306Z",
-      "erreur": null,
-      "nb_articles": 5,
-      "nb_elements": 331,
-      "duree_ms": 348,
+      "erreur": "robots.txt injoignable : erreur réseau : ETIMEDOUT (www.senat.fr)",
+      "nb_articles": 0,
+      "nb_elements": null,
+      "duree_ms": null,
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "erreur"
-        },
         {
           "date": "2026-11-16",
           "etat": "erreur"
@@ -499,6 +475,10 @@
         {
           "date": "2026-12-11",
           "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
+          "etat": "erreur"
         }
       ]
     },
@@ -508,22 +488,14 @@
       "type": "rss",
       "theme": "Économie et statistiques",
       "statut_catalogue": "verifie",
-      "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
+      "etat": "erreur",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
       "derniere_reussite": "2026-12-11T22:12:43.306Z",
-      "erreur": null,
-      "nb_articles": 2,
-      "nb_elements": 37,
-      "duree_ms": 121,
+      "erreur": "robots.txt injoignable : erreur réseau : ETIMEDOUT (www.senat.fr)",
+      "nb_articles": 0,
+      "nb_elements": null,
+      "duree_ms": null,
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "erreur"
-        },
         {
           "date": "2026-11-16",
           "etat": "erreur"
@@ -599,6 +571,10 @@
         {
           "date": "2026-12-11",
           "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
+          "etat": "erreur"
         }
       ]
     },
@@ -608,22 +584,14 @@
       "type": "rss",
       "theme": "Économie et statistiques",
       "statut_catalogue": "verifie",
-      "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
+      "etat": "erreur",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
       "derniere_reussite": "2026-12-11T22:12:43.306Z",
-      "erreur": null,
+      "erreur": "robots.txt injoignable : erreur réseau : ETIMEDOUT (www.senat.fr)",
       "nb_articles": 0,
-      "nb_elements": 22,
-      "duree_ms": 120,
+      "nb_elements": null,
+      "duree_ms": null,
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "erreur"
-        },
         {
           "date": "2026-11-16",
           "etat": "erreur"
@@ -699,6 +667,10 @@
         {
           "date": "2026-12-11",
           "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
+          "etat": "erreur"
         }
       ]
     },
@@ -708,22 +680,14 @@
       "type": "rss",
       "theme": "Sécurité sociale",
       "statut_catalogue": "verifie",
-      "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
+      "etat": "erreur",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
       "derniere_reussite": "2026-12-11T22:12:43.306Z",
-      "erreur": null,
+      "erreur": "robots.txt injoignable : erreur réseau : ETIMEDOUT (www.senat.fr)",
       "nb_articles": 0,
-      "nb_elements": 26,
-      "duree_ms": 120,
+      "nb_elements": null,
+      "duree_ms": null,
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "erreur"
-        },
         {
           "date": "2026-11-16",
           "etat": "erreur"
@@ -799,6 +763,10 @@
         {
           "date": "2026-12-11",
           "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
+          "etat": "erreur"
         }
       ]
     },
@@ -809,21 +777,13 @@
       "theme": "Loi de finances",
       "statut_catalogue": "verifie",
       "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
-      "derniere_reussite": "2026-12-11T22:12:43.306Z",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
+      "derniere_reussite": "2026-12-14T23:02:40.193Z",
       "erreur": null,
       "nb_articles": 2,
       "nb_elements": 10,
-      "duree_ms": 484,
+      "duree_ms": 339,
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-16",
           "etat": "ok"
@@ -898,6 +858,10 @@
         },
         {
           "date": "2026-12-11",
+          "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
           "etat": "ok"
         }
       ]
@@ -909,21 +873,13 @@
       "theme": "Loi de finances",
       "statut_catalogue": "verifie",
       "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
-      "derniere_reussite": "2026-12-11T22:12:43.306Z",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
+      "derniere_reussite": "2026-12-14T23:02:40.193Z",
       "erreur": null,
       "nb_articles": 10,
       "nb_elements": 10,
-      "duree_ms": 378,
+      "duree_ms": 328,
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-16",
           "etat": "ok"
@@ -998,6 +954,10 @@
         },
         {
           "date": "2026-12-11",
+          "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
           "etat": "ok"
         }
       ]
@@ -1009,21 +969,13 @@
       "theme": "Sécurité sociale",
       "statut_catalogue": "verifie",
       "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
-      "derniere_reussite": "2026-12-11T22:12:43.306Z",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
+      "derniere_reussite": "2026-12-14T23:02:40.193Z",
       "erreur": null,
-      "nb_articles": 10,
+      "nb_articles": 8,
       "nb_elements": 10,
-      "duree_ms": 172,
+      "duree_ms": 184,
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-16",
           "etat": "ok"
@@ -1098,6 +1050,10 @@
         },
         {
           "date": "2026-12-11",
+          "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
           "etat": "ok"
         }
       ]
@@ -1109,21 +1065,13 @@
       "theme": "Économie et statistiques",
       "statut_catalogue": "verifie",
       "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
-      "derniere_reussite": "2026-12-11T22:12:43.306Z",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
+      "derniere_reussite": "2026-12-14T23:02:40.193Z",
       "erreur": null,
       "nb_articles": 10,
       "nb_elements": 10,
-      "duree_ms": 173,
+      "duree_ms": 186,
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-16",
           "etat": "ok"
@@ -1198,6 +1146,10 @@
         },
         {
           "date": "2026-12-11",
+          "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
           "etat": "ok"
         }
       ]
@@ -1217,14 +1169,6 @@
       "duree_ms": null,
       "historique": [
         {
-          "date": "2026-11-12",
-          "etat": "inactive"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "inactive"
-        },
-        {
           "date": "2026-11-16",
           "etat": "inactive"
         },
@@ -1298,6 +1242,10 @@
         },
         {
           "date": "2026-12-11",
+          "etat": "inactive"
+        },
+        {
+          "date": "2026-12-15",
           "etat": "inactive"
         }
       ]
@@ -1309,21 +1257,13 @@
       "theme": "Fiscal et comptable",
       "statut_catalogue": "verifie",
       "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
-      "derniere_reussite": "2026-12-11T22:12:43.306Z",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
+      "derniere_reussite": "2026-12-14T23:02:40.193Z",
       "erreur": null,
       "nb_articles": 0,
       "nb_elements": 20,
-      "duree_ms": 140,
+      "duree_ms": 136,
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-16",
           "etat": "ok"
@@ -1398,6 +1338,10 @@
         },
         {
           "date": "2026-12-11",
+          "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
           "etat": "ok"
         }
       ]
@@ -1409,21 +1353,13 @@
       "theme": "Fiscal et comptable",
       "statut_catalogue": "verifie",
       "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
-      "derniere_reussite": "2026-12-11T22:12:43.306Z",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
+      "derniere_reussite": "2026-12-14T23:02:40.193Z",
       "erreur": null,
       "nb_articles": 0,
       "nb_elements": 20,
-      "duree_ms": 137,
+      "duree_ms": 135,
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-16",
           "etat": "ok"
@@ -1498,6 +1434,10 @@
         },
         {
           "date": "2026-12-11",
+          "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
           "etat": "ok"
         }
       ]
@@ -1509,21 +1449,13 @@
       "theme": "Loi de finances",
       "statut_catalogue": "verifie",
       "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
-      "derniere_reussite": "2026-12-11T22:12:43.306Z",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
+      "derniere_reussite": "2026-12-14T23:02:40.193Z",
       "erreur": null,
       "nb_articles": 0,
       "nb_elements": 20,
-      "duree_ms": 138,
+      "duree_ms": 136,
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-16",
           "etat": "ok"
@@ -1598,6 +1530,10 @@
         },
         {
           "date": "2026-12-11",
+          "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
           "etat": "ok"
         }
       ]
@@ -1617,14 +1553,6 @@
       "duree_ms": null,
       "historique": [
         {
-          "date": "2026-11-12",
-          "etat": "non_configuree"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "non_configuree"
-        },
-        {
           "date": "2026-11-16",
           "etat": "non_configuree"
         },
@@ -1698,6 +1626,10 @@
         },
         {
           "date": "2026-12-11",
+          "etat": "non_configuree"
+        },
+        {
+          "date": "2026-12-15",
           "etat": "non_configuree"
         }
       ]
@@ -1709,21 +1641,13 @@
       "theme": "Fiscal et comptable",
       "statut_catalogue": "verifie",
       "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
-      "derniere_reussite": "2026-12-11T22:12:43.306Z",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
+      "derniere_reussite": "2026-12-14T23:02:40.193Z",
       "erreur": null,
       "nb_articles": 48,
       "nb_elements": 48,
-      "duree_ms": 3206,
+      "duree_ms": 3377,
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-16",
           "etat": "ok"
@@ -1798,6 +1722,10 @@
         },
         {
           "date": "2026-12-11",
+          "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
           "etat": "ok"
         }
       ]
@@ -1809,22 +1737,14 @@
       "theme": "Loi de finances",
       "statut_catalogue": "verifie",
       "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
-      "derniere_reussite": "2026-12-11T22:12:43.306Z",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
+      "derniere_reussite": "2026-12-14T23:02:40.193Z",
       "erreur": null,
       "nb_articles": 0,
       "nb_elements": 5,
-      "duree_ms": 880,
+      "duree_ms": 1652,
       "empreinte": "479ad7eef00d7324",
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-16",
           "etat": "ok"
@@ -1899,6 +1819,10 @@
         },
         {
           "date": "2026-12-11",
+          "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
           "etat": "ok"
         }
       ]
@@ -1910,22 +1834,14 @@
       "theme": "Sécurité sociale",
       "statut_catalogue": "verifie",
       "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
-      "derniere_reussite": "2026-12-11T22:12:43.306Z",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
+      "derniere_reussite": "2026-12-14T23:02:40.193Z",
       "erreur": null,
       "nb_articles": 0,
       "nb_elements": 5,
-      "duree_ms": 640,
+      "duree_ms": 340,
       "empreinte": "e7893da193e2260c",
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-16",
           "etat": "ok"
@@ -2000,6 +1916,10 @@
         },
         {
           "date": "2026-12-11",
+          "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
           "etat": "ok"
         }
       ]
@@ -2010,23 +1930,15 @@
       "type": "dossier",
       "theme": "Loi de finances",
       "statut_catalogue": "verifie",
-      "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
+      "etat": "erreur",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
       "derniere_reussite": "2026-12-11T22:12:43.306Z",
-      "erreur": null,
+      "erreur": "robots.txt injoignable : erreur réseau : ETIMEDOUT (www.senat.fr)",
       "nb_articles": 0,
-      "nb_elements": 4,
-      "duree_ms": 1068,
+      "nb_elements": null,
+      "duree_ms": null,
       "empreinte": "49c109cb8231455b",
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "erreur"
-        },
         {
           "date": "2026-11-16",
           "etat": "erreur"
@@ -2102,6 +2014,10 @@
         {
           "date": "2026-12-11",
           "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
+          "etat": "erreur"
         }
       ]
     },
@@ -2111,23 +2027,15 @@
       "type": "dossier",
       "theme": "Sécurité sociale",
       "statut_catalogue": "verifie",
-      "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
+      "etat": "erreur",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
       "derniere_reussite": "2026-12-11T22:12:43.306Z",
-      "erreur": null,
+      "erreur": "robots.txt injoignable : erreur réseau : ETIMEDOUT (www.senat.fr)",
       "nb_articles": 0,
-      "nb_elements": 4,
-      "duree_ms": 139,
+      "nb_elements": null,
+      "duree_ms": null,
       "empreinte": "a473f4b1850b17b3",
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "erreur"
-        },
         {
           "date": "2026-11-16",
           "etat": "erreur"
@@ -2203,6 +2111,10 @@
         {
           "date": "2026-12-11",
           "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
+          "etat": "erreur"
         }
       ]
     },
@@ -2221,14 +2133,6 @@
       "duree_ms": null,
       "historique": [
         {
-          "date": "2026-11-12",
-          "etat": "non_configuree"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "non_configuree"
-        },
-        {
           "date": "2026-11-16",
           "etat": "non_configuree"
         },
@@ -2302,6 +2206,10 @@
         },
         {
           "date": "2026-12-11",
+          "etat": "non_configuree"
+        },
+        {
+          "date": "2026-12-15",
           "etat": "non_configuree"
         }
       ]
@@ -2321,14 +2229,6 @@
       "duree_ms": null,
       "historique": [
         {
-          "date": "2026-11-12",
-          "etat": "non_configuree"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "non_configuree"
-        },
-        {
           "date": "2026-11-16",
           "etat": "non_configuree"
         },
@@ -2402,6 +2302,10 @@
         },
         {
           "date": "2026-12-11",
+          "etat": "non_configuree"
+        },
+        {
+          "date": "2026-12-15",
           "etat": "non_configuree"
         }
       ]
@@ -2413,21 +2317,13 @@
       "theme": "Économie et statistiques",
       "statut_catalogue": "verifie",
       "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
-      "derniere_reussite": "2026-12-11T22:12:43.306Z",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
+      "derniere_reussite": "2026-12-14T23:02:40.193Z",
       "erreur": null,
       "nb_articles": 5,
       "nb_elements": null,
-      "duree_ms": 1593,
+      "duree_ms": 1574,
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-16",
           "etat": "ok"
@@ -2502,6 +2398,10 @@
         },
         {
           "date": "2026-12-11",
+          "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
           "etat": "ok"
         }
       ]
@@ -2513,21 +2413,13 @@
       "theme": "Rennes et Bretagne",
       "statut_catalogue": "verifie",
       "etat": "ok",
-      "derniere_tentative": "2026-12-11T22:12:43.306Z",
-      "derniere_reussite": "2026-12-11T22:12:43.306Z",
+      "derniere_tentative": "2026-12-14T23:02:40.193Z",
+      "derniere_reussite": "2026-12-14T23:02:40.193Z",
       "erreur": null,
       "nb_articles": 4,
       "nb_elements": null,
-      "duree_ms": 822,
+      "duree_ms": 969,
       "historique": [
-        {
-          "date": "2026-11-12",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-16",
           "etat": "ok"
@@ -2603,6 +2495,10 @@
         {
           "date": "2026-12-11",
           "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
+          "etat": "ok"
         }
       ]
     }
@@ -2612,8 +2508,8 @@
     "raison": "désactivée : la veille fonctionne à 0 €, sans appel à un service d’IA"
   },
   "classement": {
-    "articles": 419,
-    "exclus": 5,
-    "marginaux": 239
+    "articles": 383,
+    "exclus": 4,
+    "marginaux": 240
   }
 }

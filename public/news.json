@@ -1,7 +1,42 @@
 {
   "version": 1,
-  "genere_le": "2026-12-11T22:12:43.306Z",
+  "genere_le": "2026-12-14T23:02:40.193Z",
   "articles": [
+    {
+      "id": "03c57123a4a028a8",
+      "titre": "N° 3615 volume 2 - Rapport de M. Philippe Juvin, en nouvelle lecture, sur le projet de loi de finances, adopté par le Sénat, de finances pour 2027 (n°3609).",
+      "source": "Assemblée nationale — Commission des finances",
+      "source_id": "an-commission-finances",
+      "url": "https://www.assemblee-nationale.fr/17/rapports/r3615-v2.asp",
+      "date": "2026-12-13",
+      "theme": "Loi de finances",
+      "resume": null,
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-15",
+      "score": 12,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 1,
+        "score": 11
+      }
+    },
     {
       "id": "de53caf6fb5ddd09",
       "titre": "Relance et décentralisation du logement - rapport n° 227",
@@ -19,7 +54,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-11",
-      "score": 4,
+      "score": 2,
       "pourquoi": {
         "mots": [
           {
@@ -29,7 +64,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 0,
         "score": 2
       }
     },
@@ -50,12 +85,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-11",
-      "score": 2,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -76,7 +111,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-10",
-      "score": 14,
+      "score": 12,
       "pourquoi": {
         "mots": [
           {
@@ -94,7 +129,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 0,
         "score": 12
       },
       "autres_sources": [
@@ -122,7 +157,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-10",
-      "score": 13,
+      "score": 11,
       "pourquoi": {
         "mots": [
           {
@@ -136,7 +171,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 0,
         "score": 11
       },
       "autres_sources": [
@@ -168,7 +203,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-10",
-      "score": 5,
+      "score": 3,
       "pourquoi": {
         "mots": [
           {
@@ -178,7 +213,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 0,
         "score": 3
       }
     },
@@ -199,12 +234,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-10",
-      "score": 2,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 0,
         "score": 0
       },
       "autres_sources": [
@@ -231,13 +266,52 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-11",
-      "score": 2,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 0,
         "score": 0
+      }
+    },
+    {
+      "id": "fe7be04d1b0e56fb",
+      "titre": "N° 3610 rapport - Rapport de M. Philippe Juvin de la commission mixte paritaire chargée de proposer un texte les dispositions restant en discussion du projet de loi de finances pour 2027.",
+      "source": "Assemblée nationale — Publications parlementaires",
+      "source_id": "an-documents",
+      "url": "https://www.assemblee-nationale.fr/17/rapports/r3610.asp",
+      "date": "2026-12-09",
+      "theme": "Loi de finances",
+      "resume": null,
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-15",
+      "score": 13,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "commission mixte paritaire",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 13
       }
     },
     {
@@ -256,7 +330,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 3,
+      "score": 2,
       "pourquoi": {
         "mots": [
           {
@@ -266,7 +340,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 2
       }
     },
@@ -286,12 +360,12 @@
       "type": "doctrine",
       "origine": "flux",
       "collecte_le": "2026-12-10",
-      "score": 3,
+      "score": 2,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 2,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 2
       }
     },
@@ -312,7 +386,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 3,
+      "score": 2,
       "pourquoi": {
         "mots": [
           {
@@ -322,7 +396,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 2
       }
     },
@@ -343,12 +417,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -369,12 +443,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -395,12 +469,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       },
       "autres_sources": [
@@ -428,12 +502,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -454,12 +528,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       },
       "autres_sources": [
@@ -469,6 +543,31 @@
           "titre": "Moderniser et rééquilibrer le fonctionnement du titre-restaurant - Rapport n° 246"
         }
       ]
+    },
+    {
+      "id": "7c7989acb0083415",
+      "titre": "N° 3604 rapport - Rapport de Mme Annaïg Le Meur, en nouvelle lecture, sur le projet de loi, modifié par l'Assemblée nationale, visant la relance et la décentralisation du logement (n°3561).",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/rapports/r3604.asp",
+      "date": "2026-12-09",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-15",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
     },
     {
       "id": "c98b2dd582823432",
@@ -486,7 +585,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 6,
+      "score": 5,
       "pourquoi": {
         "mots": [
           {
@@ -500,7 +599,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 5
       }
     },
@@ -521,7 +620,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 3,
+      "score": 2,
       "pourquoi": {
         "mots": [
           {
@@ -531,7 +630,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 2
       }
     },
@@ -551,7 +650,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 3,
+      "score": 2,
       "pourquoi": {
         "mots": [
           {
@@ -561,7 +660,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 2
       }
     },
@@ -581,7 +680,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 3,
+      "score": 2,
       "pourquoi": {
         "mots": [
           {
@@ -591,7 +690,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 2
       }
     },
@@ -611,7 +710,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 3,
+      "score": 2,
       "pourquoi": {
         "mots": [
           {
@@ -621,7 +720,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 2
       }
     },
@@ -641,7 +740,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 3,
+      "score": 2,
       "pourquoi": {
         "mots": [
           {
@@ -651,7 +750,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 2
       }
     },
@@ -671,7 +770,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 3,
+      "score": 2,
       "pourquoi": {
         "mots": [
           {
@@ -681,7 +780,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 2
       }
     },
@@ -701,7 +800,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [
           {
@@ -711,7 +810,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 1
       }
     },
@@ -731,7 +830,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [
           {
@@ -741,7 +840,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 1
       }
     },
@@ -762,12 +861,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-08",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -788,12 +887,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-08",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -814,12 +913,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-08",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -839,12 +938,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-08",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -864,12 +963,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -889,12 +988,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -915,12 +1014,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -940,12 +1039,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -965,12 +1064,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -991,12 +1090,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -1016,12 +1115,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -1041,12 +1140,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -1066,12 +1165,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -1092,12 +1191,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-08",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -1118,12 +1217,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -1144,12 +1243,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-08",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -1170,12 +1269,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-09",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -1196,12 +1295,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-08",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -1222,12 +1321,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-08",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -11698,1172 +11797,6 @@
         "bonus_fraicheur": 0,
         "score": 0
       }
-    },
-    {
-      "id": "71ab9ebe113f1060",
-      "titre": "N° 3344 tome I - Avis de Mme Sophie Panonacle sur le projet de loi de finances pour 2027 (n°3210).",
-      "source": "Assemblée nationale — Publications parlementaires",
-      "source_id": "an-documents",
-      "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3344-tI.asp",
-      "date": "2026-10-15",
-      "theme": "Loi de finances",
-      "resume": null,
-      "importance": 5,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-21",
-      "score": 11,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "projet de loi de finances",
-            "poids": 6
-          },
-          {
-            "mot": "loi de finances",
-            "poids": 5
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 11
-      },
-      "autres_sources": [
-        {
-          "source": "Assemblée nationale — Commission des finances",
-          "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3344-tIV.asp",
-          "titre": "N° 3344 tome IV - Avis de M. Vincent Descoeur sur le projet de loi de finances pour 2027 (n°3210)."
-        },
-        {
-          "source": "Assemblée nationale — Commission des affaires économiques",
-          "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3337-tI.asp",
-          "titre": "N° 3337 tome I - Avis de Mme Hélène Laporte sur le projet de loi de finances pour 2027 (n°3210)."
-        },
-        {
-          "source": "Assemblée nationale — Commission des affaires économiques",
-          "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3337-tX.asp",
-          "titre": "N° 3337 tome X - Avis de M. Alexis Jolly sur le projet de loi de finances pour 2027 (n°3210)."
-        }
-      ]
-    },
-    {
-      "id": "4cd405225ef5298c",
-      "titre": "IR - RSA - Aménagements du régime spécifique d’imposition des gains réalisés dans le cadre de management packages (loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 24) - Mise à jour suite à consultation publique",
-      "source": "BOFiP-Impôts — Actualités",
-      "source_id": "bofip-actualites",
-      "url": "https://bofip.impots.gouv.fr/bofip/15126-PGP.html/ACTU-2026-00115",
-      "date": "2026-10-15",
-      "theme": "Fiscal et comptable",
-      "resume": "IR - RSA - Aménagements du régime spécifique d’imposition des gains réalisés dans le cadre de management packages (loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 24) - Mise à jour suite à consultation publique (identifiant juridique ACTU-2026-00115; publié le 15/10/2026)",
-      "importance": 2,
-      "public": [
-        "Expertise comptable"
-      ],
-      "type": "doctrine",
-      "origine": "flux",
-      "collecte_le": "2026-10-16",
-      "score": 2,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 2,
-        "bonus_fraicheur": 0,
-        "score": 2
-      }
-    },
-    {
-      "id": "b2f9165f9e4c434b",
-      "titre": "Abrogation du « code noir » - texte de la commission N° 56",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-056.html",
-      "date": "2026-10-15",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi portant abrogation du « code noir » : texte de la commission N° 56 déposé le 14 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-15",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "36ecb7b1dc9f8a95",
-      "titre": "Accès à un panier diversifié de denrées alimentaires - texte N° 50",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-050.html",
-      "date": "2026-10-15",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant : texte N° 50 résultat des travaux de la commission le 14 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-15",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      },
-      "autres_sources": [
-        {
-          "source": "Sénat — Derniers rapports",
-          "url": "https://www.senat.fr/rap/l26-049/l26-049.html",
-          "titre": "Accès à un panier diversifié de denrées alimentaires - rapport n° 49"
-        }
-      ]
-    },
-    {
-      "id": "0da5e9f06aab9401",
-      "titre": "Contributions à l'ONF et composition de son conseil d'administration - texte de la commission N° 60",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-060.html",
-      "date": "2026-10-15",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l'ONF par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier : texte de la commission N°…",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-15",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      },
-      "autres_sources": [
-        {
-          "source": "Sénat — Derniers rapports",
-          "url": "https://www.senat.fr/rap/a26-043/a26-043.html",
-          "titre": "Contributions à l'ONF et composition de son conseil d'administration - avis n° 43"
-        },
-        {
-          "source": "Sénat — Derniers rapports",
-          "url": "https://www.senat.fr/rap/l26-059/l26-059.html",
-          "titre": "Contributions à l'ONF et composition de son conseil d'administration - rapport n° 59"
-        }
-      ]
-    },
-    {
-      "id": "f0fa1103cf973b2d",
-      "titre": "Divers ajustements du code des impositions sur les biens et services - texte N° 71",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/pjl26-071.html",
-      "date": "2026-10-15",
-      "theme": "Loi de finances",
-      "resume": "Projet de loi ratifiant l'ordonnance n° 2026-671 du 27 juillet 2026 portant divers ajustements du code des impositions sur les biens et services : texte N° 71 de M. Roland LESCURE, ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, déposé au Sénat le…",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-15",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "6a5eb94e1a1b53ae",
-      "titre": "Encadrer le nombre de listes aux élections européennes - texte N° 33",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-033.html",
-      "date": "2026-10-15",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi visant à encadrer le nombre de listes aux élections européennes : texte N° 33 de M. Olivier PACCAUD et plusieurs de ses collègues, déposé au Sénat le 13 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-15",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "9c23da1aa8b02549",
-      "titre": "Garantir la protection des victimes de violences sexistes et sexuelles - texte de la commission N° 68",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-068.html",
-      "date": "2026-10-15",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur : texte de la commission N° 68 déposé le 14 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-15",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      },
-      "autres_sources": [
-        {
-          "source": "Sénat — Derniers rapports",
-          "url": "https://www.senat.fr/rap/l26-067/l26-067.html",
-          "titre": "Garantir la protection des victimes de violences sexistes et sexuelles - rapport n° 67"
-        }
-      ]
-    },
-    {
-      "id": "e046ff4c595c474f",
-      "titre": "Lutte contre les ingérences étrangères dans la vie démocratique - texte de la commission N° 64",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/pjl26-064.html",
-      "date": "2026-10-15",
-      "theme": "Loi de finances",
-      "resume": "Projet de loi relatif à la lutte contre les ingérences étrangères dans la vie démocratique : texte de la commission N° 64 déposé le 14 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-15",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      },
-      "autres_sources": [
-        {
-          "source": "Sénat — Derniers rapports",
-          "url": "https://www.senat.fr/rap/a26-057/a26-057.html",
-          "titre": "Lutte contre les ingérences étrangères dans la vie démocratique - avis n° 57"
-        },
-        {
-          "source": "Sénat — Derniers rapports",
-          "url": "https://www.senat.fr/rap/l26-063/l26-063.html",
-          "titre": "Lutte contre les ingérences étrangères dans la vie démocratique - rapport n° 63"
-        }
-      ]
-    },
-    {
-      "id": "5d953c5e149fcb75",
-      "titre": "Maîtrise d'ouvrage pour les communes rurales - Texte n° 4",
-      "source": "Sénat — Économie et finances, fiscalité",
-      "source_id": "senat-fiscalite",
-      "url": "https://www.senat.fr/leg/tas26-004.html",
-      "date": "2026-10-15",
-      "theme": "Fiscal et comptable",
-      "resume": "Texte",
-      "importance": 1,
-      "public": [
-        "Expertise comptable"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-16",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "0a880b3772464438",
-      "titre": "Moderniser et rééquilibrer le fonctionnement du titre-restaurant - texte N° 32",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-032.html",
-      "date": "2026-10-15",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant : texte N° 32 transmis au Sénat le 13 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-15",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "cd0417f43c691897",
-      "titre": "Reconnaissance de la Nation envers les rapatriés d'Indochine - texte de la commission N° 66",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-066.html",
-      "date": "2026-10-15",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi portant reconnaissance de la Nation envers les rapatriés d'Indochine et réparation des préjudices subis par ceux-ci et leurs familles du fait de l'indignité de leurs conditions d'accueil et de vie dans certaines structures sur le territoire français : texte de la commission N°…",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-15",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      },
-      "autres_sources": [
-        {
-          "source": "Sénat — Derniers rapports",
-          "url": "https://www.senat.fr/rap/l26-065/l26-065.html",
-          "titre": "Reconnaissance de la Nation envers les rapatriés d'Indochine - rapport n° 65"
-        }
-      ]
-    },
-    {
-      "id": "f37c025b6838373b",
-      "titre": "Reconnaître une politique nationale d'adaptation au changement climatique - texte de la commission N° 62",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-062.html",
-      "date": "2026-10-15",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance : texte de la commission N° 62 déposé le 14 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-15",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      },
-      "autres_sources": [
-        {
-          "source": "Sénat — Économie et finances, fiscalité",
-          "url": "https://www.senat.fr/rap/a26-038/a26-038.html",
-          "titre": "Reconnaître une politique nationale d'adaptation au changement climatique - Avis n° 38"
-        },
-        {
-          "source": "Sénat — Économie et finances, fiscalité",
-          "url": "https://www.senat.fr/rap/l26-061/l26-061.html",
-          "titre": "Reconnaître une politique nationale d'adaptation au changement climatique - Rapport n° 61"
-        }
-      ]
-    },
-    {
-      "id": "cd182e5914eb8630",
-      "titre": "Réduire les risques sanitaires liés aux contaminations au cadmium - texte de la commission N° 54",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-054.html",
-      "date": "2026-10-15",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi visant à réduire les risques sanitaires liés aux contaminations au cadmium dans l'alimentation : texte de la commission N° 54 déposé le 14 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-15",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      },
-      "autres_sources": [
-        {
-          "source": "Sénat — Derniers rapports",
-          "url": "https://www.senat.fr/rap/l26-053/l26-053.html",
-          "titre": "Réduire les risques sanitaires liés aux contaminations au cadmium - rapport n° 53"
-        }
-      ]
-    },
-    {
-      "id": "acfcd457f35d2377",
-      "titre": "Retrouver la confiance et l'équilibre dans les rapports locatifs - texte de la commission N° 48",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-048.html",
-      "date": "2026-10-15",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi pour retrouver la confiance et l'équilibre dans les rapports locatifs : texte de la commission N° 48 déposé le 14 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-15",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      },
-      "autres_sources": [
-        {
-          "source": "Sénat — Derniers rapports",
-          "url": "https://www.senat.fr/rap/l26-047/l26-047.html",
-          "titre": "Retrouver la confiance et l'équilibre dans les rapports locatifs - rapport n° 47"
-        }
-      ]
-    },
-    {
-      "id": "06cde992c4cbc078",
-      "titre": "Simplifier l'ouverture des débits de boissons en zone rurale - texte de la commission N° 70",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-070.html",
-      "date": "2026-10-15",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi simplifiant l'ouverture des débits de boissons en zone rurale : texte de la commission N° 70 déposé le 14 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-15",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      },
-      "autres_sources": [
-        {
-          "source": "Sénat — PME, commerce et artisanat",
-          "url": "https://www.senat.fr/rap/l26-069/l26-069.html",
-          "titre": "Simplifier l'ouverture des débits de boissons en zone rurale - Rapport n° 69"
-        }
-      ]
-    },
-    {
-      "id": "a7002022d62603e8",
-      "titre": "N° 3337 tome III - Avis de M. René Pilato sur le projet de loi de finances pour 2027 (n°3210).",
-      "source": "Assemblée nationale — Commission des affaires économiques",
-      "source_id": "an-commission-affaires-economiques",
-      "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3337-tIII.asp",
-      "date": "2026-10-14",
-      "theme": "Loi de finances",
-      "resume": null,
-      "importance": 5,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-27",
-      "score": 11,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "projet de loi de finances",
-            "poids": 6
-          },
-          {
-            "mot": "loi de finances",
-            "poids": 5
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 11
-      }
-    },
-    {
-      "id": "c81f5ed0449d2651",
-      "titre": "N° 3339 avis - Avis de M. Nicolas Tryzna sur le projet de loi de financement de la sécurité sociale pour 2027 (n°3211).",
-      "source": "Assemblée nationale — Publications parlementaires",
-      "source_id": "an-documents",
-      "url": "https://www.assemblee-nationale.fr/17/rapports/r3339.asp",
-      "date": "2026-10-14",
-      "theme": "Sécurité sociale",
-      "resume": null,
-      "importance": 4,
-      "public": [
-        "Social / paie"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-20",
-      "score": 8,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "financement de la sécurité sociale",
-            "poids": 6
-          },
-          {
-            "mot": "sécurité sociale",
-            "poids": 2
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 8
-      }
-    },
-    {
-      "id": "7c74c3bdfdd7430e",
-      "titre": "TVA - Champ d’application du mandat à l’international prévu à l’article 289 A bis du CGI - Mise à jour suite à consultation publique",
-      "source": "BOFiP-Impôts — Actualités",
-      "source_id": "bofip-actualites",
-      "url": "https://bofip.impots.gouv.fr/bofip/15217-PGP.html/ACTU-2026-00165",
-      "date": "2026-10-14",
-      "theme": "Fiscal et comptable",
-      "resume": "TVA - Champ d’application du mandat à l’international prévu à l’article 289 A bis du CGI - Mise à jour suite à consultation publique (identifiant juridique ACTU-2026-00165; publié le 14/10/2026)",
-      "importance": 3,
-      "public": [
-        "Expertise comptable"
-      ],
-      "type": "doctrine",
-      "origine": "flux",
-      "collecte_le": "2026-10-15",
-      "score": 5,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "tva",
-            "poids": 3
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 2,
-        "bonus_fraicheur": 0,
-        "score": 5
-      }
-    },
-    {
-      "id": "8d4cdb236ed472e5",
-      "titre": "N° 3295 - Proposition de loi organique de Mme Christelle D'Intorni visant à renforcer l'indépendance, les moyens et les pouvoirs du Haut Conseil des finances publiques",
-      "source": "Assemblée nationale — Commission des finances",
-      "source_id": "an-commission-finances",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3295.asp",
-      "date": "2026-10-14",
-      "theme": "Loi de finances",
-      "resume": null,
-      "importance": 2,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-15",
-      "score": 2,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "finances publiques",
-            "poids": 2
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 2
-      }
-    },
-    {
-      "id": "80354f021703487a",
-      "titre": "Égalité d'accès aux soins des Ultramarins sur l'ensemble du territoire national - texte de la commission N° 35",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-035.html",
-      "date": "2026-10-14",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi pour l'égalité d'accès aux soins des Ultramarins sur l'ensemble du territoire national : texte de la commission N° 35 déposé le 13 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-14",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      },
-      "autres_sources": [
-        {
-          "source": "Sénat — Derniers rapports",
-          "url": "https://www.senat.fr/rap/l26-034/l26-034.html",
-          "titre": "Égalité d'accès aux soins des Ultramarins sur l'ensemble du territoire national - rapport n° 34"
-        }
-      ]
-    },
-    {
-      "id": "04d779e8199ebe48",
-      "titre": "Encadrer les usages des produits à base de cannabidiol - texte N° 21",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-021.html",
-      "date": "2026-10-14",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi visant à encadrer la production, la traçabilité, la distribution et certains usages des produits à base de cannabidiol : texte N° 21 de M. Guillaume GONTARD et plusieurs de ses collègues, déposé au Sénat le 8 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-14",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "e3224ed493a66a32",
-      "titre": "Faciliter l'accès à l'interruption volontaire de grossesse - texte N° 20",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-020.html",
-      "date": "2026-10-14",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi visant à faciliter l'accès à l'interruption volontaire de grossesse : texte N° 20 de Mme Laurence ROSSIGNOL, déposé au Sénat le 8 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-14",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "233cb1555803a777",
-      "titre": "N° 3291 annexe 46 - Rapport de M. Jean-Philippe Tanguy sur le projet de loi de finances pour 2027 (n°3210).",
-      "source": "Assemblée nationale — Publications parlementaires",
-      "source_id": "an-documents",
-      "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/b3291-tIII-a46.asp",
-      "date": "2026-10-13",
-      "theme": "Loi de finances",
-      "resume": null,
-      "importance": 5,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-14",
-      "score": 11,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "projet de loi de finances",
-            "poids": 6
-          },
-          {
-            "mot": "loi de finances",
-            "poids": 5
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 11
-      },
-      "autres_sources": [
-        {
-          "source": "Assemblée nationale — Commission des finances",
-          "url": "https://www.assemblee-nationale.fr/17/rapports/r3291-tII-v1.asp",
-          "titre": "N° 3291 volume 1 - Rapport de M. Philippe Juvin sur le projet de loi de finances pour 2027 (n°3210)."
-        }
-      ]
-    },
-    {
-      "id": "590beb35183197e6",
-      "titre": "N° 3328 - Proposition de loi de M. Corentin Le Fur visant à étendre le crédit d'impôt pour frais de garde des enfants jusqu'à onze ans",
-      "source": "Assemblée nationale — Commission des finances",
-      "source_id": "an-commission-finances",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3328.asp",
-      "date": "2026-10-13",
-      "theme": "Fiscal et comptable",
-      "resume": null,
-      "importance": 3,
-      "public": [
-        "Expertise comptable"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-14",
-      "score": 5,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "impôt",
-            "poids": 2
-          },
-          {
-            "mot": "crédit d'impôt",
-            "poids": 3
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 5
-      }
-    },
-    {
-      "id": "84dbe9bddc03b2c8",
-      "titre": "N° 3303 - Proposition de loi de M. Philippe Juvin relative à la protection des intérêts stratégiques de la Nation face aux investissements étrangers",
-      "source": "Assemblée nationale — Commission des finances",
-      "source_id": "an-commission-finances",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3303.asp",
-      "date": "2026-10-13",
-      "theme": "Économie et statistiques",
-      "resume": null,
-      "importance": 2,
-      "public": [
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-14",
-      "score": 1,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "investissement",
-            "poids": 1
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 1
-      }
-    },
-    {
-      "id": "5f8314a0457e8439",
-      "titre": "N° 3307 - Proposition de loi de Mme Élise Leboucher visant à refonder le financement, l'organisation et les pratiques de la psychiatrie française",
-      "source": "Assemblée nationale — Commission des affaires sociales",
-      "source_id": "an-commission-affaires-sociales",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3307.asp",
-      "date": "2026-10-13",
-      "theme": "Sécurité sociale",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Social / paie"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-14",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "28f331ea0d9cfc9b",
-      "titre": "N° 3309 - Proposition de loi de Mme Josiane Corneloup visant à maintenir les pharmacies existantes dans les communes rurales",
-      "source": "Assemblée nationale — Commission des affaires sociales",
-      "source_id": "an-commission-affaires-sociales",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3309.asp",
-      "date": "2026-10-13",
-      "theme": "Sécurité sociale",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Social / paie"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-14",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "dea579ffe92b83a2",
-      "titre": "N° 3314 - Proposition de loi de Mme Constance de Pélichy visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation",
-      "source": "Assemblée nationale — Commission des affaires sociales",
-      "source_id": "an-commission-affaires-sociales",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3314.asp",
-      "date": "2026-10-13",
-      "theme": "Sécurité sociale",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Social / paie"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-14",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "9c01521d65e7d1f0",
-      "titre": "N° 3315 - Proposition de loi de M. Antoine Vermorel visant à rendre obligatoire l'étiquetage de la viande issue d'animaux abattus sans étourdissement",
-      "source": "Assemblée nationale — Commission des affaires économiques",
-      "source_id": "an-commission-affaires-economiques",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3315.asp",
-      "date": "2026-10-13",
-      "theme": "Économie et statistiques",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-14",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "94639bdff282073e",
-      "titre": "N° 3316 - Proposition de loi de M. Antoine Vermorel visant à protéger les enfants de la publicité pour les produits trop gras, trop sucrés, trop salés et ultra-transformés sur le modèle britannique",
-      "source": "Assemblée nationale — Commission des affaires sociales",
-      "source_id": "an-commission-affaires-sociales",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3316.asp",
-      "date": "2026-10-13",
-      "theme": "Sécurité sociale",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Social / paie"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-14",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "67fb25f52b6c234f",
-      "titre": "N° 3319 - Proposition de loi de M. Sébastien Huyghe visant à moderniser les communications d'urgence",
-      "source": "Assemblée nationale — Commission des affaires économiques",
-      "source_id": "an-commission-affaires-economiques",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3319.asp",
-      "date": "2026-10-13",
-      "theme": "Économie et statistiques",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-14",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "6d9a51fcbe1b382c",
-      "titre": "N° 3323 - Proposition de loi de M. Yannick Neuder visant à prévenir l'exposition des mineurs et jeunes adultes aux boissons énergisantes et aux boissons alcooliques",
-      "source": "Assemblée nationale — Commission des affaires sociales",
-      "source_id": "an-commission-affaires-sociales",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3323.asp",
-      "date": "2026-10-13",
-      "theme": "Sécurité sociale",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Social / paie"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-14",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "1bfffb8cd966fa1f",
-      "titre": "N° 3324 - Proposition de loi de M. Benoît Biteau visant à interdire l'utilisation de l'hexane dans la fabrication des aliments destinés à l'alimentation humaine et animale, ainsi que la mise sur le marché des produits qui en dérivent",
-      "source": "Assemblée nationale — Commission des affaires économiques",
-      "source_id": "an-commission-affaires-economiques",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3324.asp",
-      "date": "2026-10-13",
-      "theme": "Économie et statistiques",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-14",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "b0c88298f736e884",
-      "titre": "N° 3325 - Proposition de loi de M. Sébastien Peytavie relative à la garantie de l'exercice des droits fondamentaux des personnes handicapées",
-      "source": "Assemblée nationale — Commission des affaires sociales",
-      "source_id": "an-commission-affaires-sociales",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3325.asp",
-      "date": "2026-10-13",
-      "theme": "Sécurité sociale",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Social / paie"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-14",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "f7affbb3febee4cf",
-      "titre": "N° 3327 - Proposition de loi de M. Corentin Le Fur visant à adapter le barème kilométrique pour soutenir la France qui travaille et la transition du parc automobile",
-      "source": "Assemblée nationale — Commission des finances",
-      "source_id": "an-commission-finances",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3327.asp",
-      "date": "2026-10-13",
-      "theme": "Loi de finances",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-14",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "5b50be603140ee4d",
-      "titre": "N° 3329 - Proposition de loi de M. Corentin Le Fur visant à encourager la réhabilitation des friches",
-      "source": "Assemblée nationale — Commission des finances",
-      "source_id": "an-commission-finances",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3329.asp",
-      "date": "2026-10-13",
-      "theme": "Loi de finances",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-14",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "394d2d73dd485aa0",
-      "titre": "N° 3333 - Proposition de loi de Mme Constance Le Grip visant à simplifier les démarches de stationnement des titulaires de la Carte Mobilité Inclusion mention « stationnement pour personnes handicapées »",
-      "source": "Assemblée nationale — Commission des affaires sociales",
-      "source_id": "an-commission-affaires-sociales",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3333.asp",
-      "date": "2026-10-13",
-      "theme": "Sécurité sociale",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Social / paie"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-14",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "d8e4d0bbd665cbc2",
-      "titre": "Texte adopté n° 352 - Proposition de loi, adoptée, par l'Assemblée nationale après engagement de la procédure accélérée, visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
-      "source": "Assemblée nationale — Commission des affaires sociales",
-      "source_id": "an-commission-affaires-sociales",
-      "url": "https://www.assemblee-nationale.fr/17/ta/ta0352.asp",
-      "date": "2026-10-13",
-      "theme": "Sécurité sociale",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Social / paie"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-14",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
     }
   ],
   "indicateurs": [
@@ -12875,7 +11808,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011812232",
       "date_publication": "2026-12-11",
-      "collecte_le": "2026-12-11"
+      "collecte_le": "2026-12-15"
     },
     {
       "source_id": "insee-bdm",
@@ -12885,7 +11818,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011794844",
       "date_publication": "2026-11-27",
-      "collecte_le": "2026-12-11"
+      "collecte_le": "2026-12-15"
     },
     {
       "source_id": "insee-bdm",
@@ -12895,7 +11828,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
       "date_publication": "2026-11-10",
-      "collecte_le": "2026-12-11"
+      "collecte_le": "2026-12-15"
     },
     {
       "source_id": "insee-bdm",
@@ -12905,7 +11838,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001565530",
       "date_publication": "2026-11-20",
-      "collecte_le": "2026-12-11"
+      "collecte_le": "2026-12-15"
     },
     {
       "source_id": "insee-bdm",
@@ -12915,47 +11848,47 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/010755537",
       "date_publication": "2026-11-18",
-      "collecte_le": "2026-12-11"
+      "collecte_le": "2026-12-15"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Créations d’entreprises en Ille-et-Vilaine",
-      "valeur": "176 annonces",
-      "periode": "du 04/12/2026 au 10/12/2026",
+      "valeur": "217 annonces",
+      "periode": "du 08/12/2026 au 14/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-10",
-      "collecte_le": "2026-12-11"
+      "date_publication": "2026-12-14",
+      "collecte_le": "2026-12-15"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Procédures collectives en Ille-et-Vilaine",
-      "valeur": "40 annonces",
-      "periode": "du 04/12/2026 au 10/12/2026",
+      "valeur": "39 annonces",
+      "periode": "du 08/12/2026 au 14/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-10",
-      "collecte_le": "2026-12-11"
+      "date_publication": "2026-12-14",
+      "collecte_le": "2026-12-15"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Ventes et cessions de fonds en Ille-et-Vilaine",
-      "valeur": "16 annonces",
-      "periode": "du 04/12/2026 au 10/12/2026",
+      "valeur": "18 annonces",
+      "periode": "du 08/12/2026 au 14/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-10",
-      "collecte_le": "2026-12-11"
+      "date_publication": "2026-12-14",
+      "collecte_le": "2026-12-15"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Radiations en Ille-et-Vilaine",
-      "valeur": "91 annonces",
-      "periode": "du 04/12/2026 au 10/12/2026",
+      "valeur": "159 annonces",
+      "periode": "du 08/12/2026 au 14/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-10",
-      "collecte_le": "2026-12-11"
+      "date_publication": "2026-12-14",
+      "collecte_le": "2026-12-15"
     }
   ],
   "suivi": {
@@ -13015,9 +11948,9 @@
           "indicative": true
         }
       ],
-      "source": "Assemblée nationale et Sénat — dossiers législatifs",
+      "source": "Assemblée nationale — dossier législatif",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
-      "mis_a_jour_le": "2026-12-11",
+      "mis_a_jour_le": "2026-12-15",
       "mesures": {
         "libelle": "Projet de loi n° 3210 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi",
@@ -14253,7 +13186,6 @@
           "etablie_le": "2026-10-08"
         }
       },
-      "url_senat": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
       "mots_cles": [
         "projet de loi de finances",
         "loi de finances pour 2027",
@@ -14319,9 +13251,9 @@
           "indicative": true
         }
       ],
-      "source": "Assemblée nationale et Sénat — dossiers législatifs",
+      "source": "Assemblée nationale — dossier législatif",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
-      "mis_a_jour_le": "2026-12-11",
+      "mis_a_jour_le": "2026-12-15",
       "mesures": {
         "libelle": "Projet de loi n° 3211 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3211_projet-loi",
@@ -14956,7 +13888,6 @@
           "etablie_le": "2026-10-08"
         }
       },
-      "url_senat": "https://www.senat.fr/dossier-legislatif/plfss2027.html",
       "mots_cles": [
         "financement de la sécurité sociale",
         "plfss",
@@ -15068,26 +13999,6 @@
     }
   ],
   "echeances": [
-    {
-      "id": "impots-2026-12-07-b22e63e6",
-      "date": "2026-12-07",
-      "titre": "Prélèvement à la source – DSN",
-      "detail": "Date limite pour la télédéclaration DSN de novembre 2026 et le télépaiement (entreprises de 50 salariés ou plus).",
-      "categorie": "social",
-      "source": "impots.gouv.fr — calendrier fiscal",
-      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2026-12",
-      "origine": "calendrier_officiel"
-    },
-    {
-      "id": "urssaf-ti-mensuel-5-2026-12-07",
-      "date": "2026-12-07",
-      "titre": "Travailleurs indépendants : prélèvement mensuel des cotisations (échéance du 5)",
-      "detail": "Prélèvement le 5 de chaque mois, de janvier à décembre (date par défaut). Montants sur l'échéancier de l'espace en ligne Urssaf.",
-      "categorie": "social",
-      "source": "Urssaf",
-      "url": "https://www.urssaf.fr/accueil/independant/comprendre-payer-cotisations/calendrier-paiement-cotisations.html",
-      "origine": "saisie"
-    },
     {
       "id": "impots-2026-12-10-0e04a2d7",
       "date": "2026-12-10",
@@ -15633,6 +14544,16 @@
       "date": "2027-03-05",
       "titre": "Travailleurs indépendants : prélèvement mensuel des cotisations (échéance du 5)",
       "detail": "Prélèvement le 5 de chaque mois, de janvier à décembre (date par défaut). Montants sur l'échéancier de l'espace en ligne Urssaf.",
+      "categorie": "social",
+      "source": "Urssaf",
+      "url": "https://www.urssaf.fr/accueil/independant/comprendre-payer-cotisations/calendrier-paiement-cotisations.html",
+      "origine": "saisie"
+    },
+    {
+      "id": "urssaf-ti-mensuel-20-2027-03-22",
+      "date": "2027-03-22",
+      "titre": "Travailleurs indépendants : prélèvement mensuel des cotisations (échéance du 20)",
+      "detail": "Pour ceux qui ont choisi le prélèvement le 20 de chaque mois.",
       "categorie": "social",
       "source": "Urssaf",
       "url": "https://www.urssaf.fr/accueil/independant/comprendre-payer-cotisations/calendrier-paiement-cotisations.html",
