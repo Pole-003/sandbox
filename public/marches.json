@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere_le": "2026-12-11T23:17:11.178Z",
+  "genere_le": "2026-12-15T01:23:57.505Z",
   "indicateurs": [
     {
       "id": "dette",
@@ -336,36 +336,32 @@
       "decimales": 2,
       "genre": "taux",
       "nature": "quotidien officiel",
-      "valeur": 4.89,
-      "date_valeur": "2026-10-31",
-      "recupere_le": "2026-11-12T00:55:18.571Z",
+      "valeur": 4.81,
+      "date_valeur": "2026-11-30",
+      "recupere_le": "2026-12-15T01:23:57.505Z",
       "variations": {
         "precedente": {
-          "depuis": "2026-09-30",
-          "absolue": 0.45,
+          "depuis": "2026-10-31",
+          "absolue": -0.08,
           "relative": null
         },
         "un_mois": {
           "depuis": "2026-09-30",
-          "absolue": 0.45,
+          "absolue": 0.37,
           "relative": null
         },
         "debut_annee": {
           "depuis": "2025-12-31",
-          "absolue": 1.33,
+          "absolue": 1.25,
           "relative": null
         },
         "un_an": {
-          "depuis": "2025-10-31",
-          "absolue": 1.45,
+          "depuis": "2025-11-30",
+          "absolue": 1.37,
           "relative": null
         }
       },
       "historique": [
-        [
-          "2023-11-30",
-          3.19
-        ],
         [
           "2023-12-31",
           2.65
@@ -505,6 +501,10 @@
         [
           "2026-10-31",
           4.89
+        ],
+        [
+          "2026-11-30",
+          4.81
         ]
       ],
       "complements": [],
@@ -524,17 +524,17 @@
         "tolerance_jours_ouvres": 10
       },
       "prochaine_publication": {
-        "date": "2026-12-14",
+        "date": "2027-01-12",
         "heure": null,
         "estimee": true
       },
-      "derniere_tentative": "2026-11-12T00:55:18.571Z",
-      "derniere_reussite": "2026-11-12T00:55:18.571Z",
+      "derniere_tentative": "2026-12-15T01:23:57.505Z",
+      "derniere_reussite": "2026-12-15T01:23:57.505Z",
       "derniere_erreur": null,
       "remarque": null,
       "journal": [
         {
-          "date": "2026-11-12",
+          "date": "2026-12-15",
           "etat": "ok"
         }
       ],
@@ -553,40 +553,32 @@
       "decimales": 4,
       "genre": "niveau",
       "nature": "quotidien officiel",
-      "valeur": 1.082,
-      "date_valeur": "2026-12-11",
-      "recupere_le": "2026-12-11T23:17:11.178Z",
+      "valeur": 1.0754,
+      "date_valeur": "2026-12-14",
+      "recupere_le": "2026-12-15T01:23:57.505Z",
       "variations": {
         "precedente": {
-          "depuis": "2026-12-10",
-          "absolue": -0.0035,
-          "relative": -0.3224
+          "depuis": "2026-12-11",
+          "absolue": -0.0066,
+          "relative": -0.61
         },
         "un_mois": {
-          "depuis": "2026-11-11",
-          "absolue": -0.0307,
-          "relative": -2.7591
+          "depuis": "2026-11-13",
+          "absolue": -0.0298,
+          "relative": -2.6963
         },
         "debut_annee": {
           "depuis": "2025-12-31",
-          "absolue": -0.093,
-          "relative": -7.9149
+          "absolue": -0.0996,
+          "relative": -8.4766
         },
         "un_an": {
-          "depuis": "2025-12-11",
-          "absolue": -0.0894,
-          "relative": -7.6319
+          "depuis": "2025-12-12",
+          "absolue": -0.0977,
+          "relative": -8.3284
         }
       },
       "historique": [
-        [
-          "2024-12-12",
-          1.0491
-        ],
-        [
-          "2024-12-13",
-          1.0518
-        ],
         [
           "2024-12-16",
           1.0498
@@ -2618,6 +2610,10 @@
         [
           "2026-12-11",
           1.082
+        ],
+        [
+          "2026-12-14",
+          1.0754
         ]
       ],
       "complements": [],
@@ -2636,19 +2632,15 @@
         "tolerance_jours_ouvres": 1
       },
       "prochaine_publication": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "heure": "16:15",
         "estimee": true
       },
-      "derniere_tentative": "2026-12-11T23:17:11.178Z",
-      "derniere_reussite": "2026-12-11T23:17:11.178Z",
+      "derniere_tentative": "2026-12-15T01:23:57.505Z",
+      "derniere_reussite": "2026-12-15T01:23:57.505Z",
       "derniere_erreur": null,
       "remarque": null,
       "journal": [
-        {
-          "date": "2026-11-13",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-16",
           "etat": "ok"
@@ -2723,6 +2715,10 @@
         },
         {
           "date": "2026-12-12",
+          "etat": "ok"
+        },
+        {
+          "date": "2026-12-15",
           "etat": "ok"
         }
       ]
