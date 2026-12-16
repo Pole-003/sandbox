@@ -2,6 +2,125 @@
   "mois": "2026-10",
   "articles": [
     {
+      "id": "4dbf1ab77a5db317",
+      "titre": "N° 3345 tome II - Rapport de M. Thibault Bazin, Mme Danielle Simonnet, Mme Christine Loir, Mme Sandrine Runel et M. Louis Boyard sur le projet de loi de financement de la sécurité sociale pour 2027 (n°3211).",
+      "source": "Assemblée nationale — Publications parlementaires",
+      "source_id": "an-documents",
+      "url": "https://www.assemblee-nationale.fr/17/rapports/r3345-tII.asp",
+      "date": "2026-10-16",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 4,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-19",
+      "score": 8,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "financement de la sécurité sociale",
+            "poids": 6
+          },
+          {
+            "mot": "sécurité sociale",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 8
+      },
+      "autres_sources": [
+        {
+          "source": "Assemblée nationale — Commission des affaires sociales",
+          "url": "https://www.assemblee-nationale.fr/17/rapports/r3345-tI.asp",
+          "titre": "N° 3345 tome I - Rapport de M. Thibault Bazin, Mme Danielle Simonnet, Mme Christine Loir, Mme Sandrine Runel et M. Louis Boyard sur le projet de loi de financement de la sécurité sociale pour 2027 (n°3211)."
+        }
+      ]
+    },
+    {
+      "id": "53c485a98441458e",
+      "titre": "Abrogation du « code noir » - rapport n° 55",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-055/l26-055.html",
+      "date": "2026-10-16",
+      "theme": "Loi de finances",
+      "resume": "Rapport n° 55 de M. Louis VOGEL, fait au nom de la commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d'administration générale, sur la proposition de loi portant abrogation du « code noir » (14 octobre 2026)",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-19",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "0989e603736f6cc1",
+      "titre": "Commémoration de la répression d'Algériens le 17 octobre 1961 - texte N° 74",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-074.html",
+      "date": "2026-10-16",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi relative à la commémoration de la répression d'Algériens le 17 octobre 1961 et les jours suivants à Paris : texte N° 74 de M. Rachid TEMAL et plusieurs de ses collègues, déposé au Sénat le 15 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-19",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "225280e52abf41c5",
+      "titre": "Le projet de décret portant ouverture et annulation de crédits à titre d'avance - rapport d'information n° 77",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/notice-rapport/2026/r26-077-notice.html",
+      "date": "2026-10-16",
+      "theme": "Loi de finances",
+      "resume": "Rapport d'information n° 77 de Mme Christine LAVARDE, rapporteur général, fait au nom de la commission des finances : Le projet de décret portant ouverture et annulation de crédits à titre d'avance (16 octobre 2026)",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-19",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
       "id": "71ab9ebe113f1060",
       "titre": "N° 3344 tome I - Avis de Mme Sophie Panonacle sur le projet de loi de finances pour 2027 (n°3210).",
       "source": "Assemblée nationale — Publications parlementaires",

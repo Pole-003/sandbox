@@ -1,7 +1,406 @@
 {
   "version": 1,
-  "genere_le": "2026-12-14T23:02:40.193Z",
+  "genere_le": "2026-12-16T01:25:27.853Z",
   "articles": [
+    {
+      "id": "73fd2d3f56e466d6",
+      "titre": "N° 3640 - Proposition de loi de M. Stéphane Lenormand visant à moderniser et à renforcer le dispositif d'exonération de cotisations sociales patronales applicable à Saint-Pierre-et Miquelon afin de soutenir l'emploi privé et la diversification économique de l'archipel",
+      "source": "Assemblée nationale — Commission des affaires sociales",
+      "source_id": "an-commission-affaires-sociales",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3640.asp",
+      "date": "2026-12-15",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 4,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 9,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "cotisation",
+            "poids": 3
+          },
+          {
+            "mot": "exonération de cotisations",
+            "poids": 4
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 7
+      }
+    },
+    {
+      "id": "e24144e4831c7e8e",
+      "titre": "N° 3608 rapport d'information - Rapport d'information de Mme Mathilde Feld et M. Jean-Paul Mattei déposé en application de l'article 145 du règlement, par la commission des finances, de l'économie générale et du contrôle budgétaire, en conclusion des travaux d'une mission d'information sur le coût, la légitimité et l'efficacité des dispositifs d'aides publiques aux entreprises",
+      "source": "Assemblée nationale — Commission des finances",
+      "source_id": "an-commission-finances",
+      "url": "https://www.assemblee-nationale.fr/17/rap-info/i3608.asp",
+      "date": "2026-12-15",
+      "theme": "Loi de finances",
+      "resume": null,
+      "importance": 2,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 4,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "budget",
+            "poids": 1
+          },
+          {
+            "mot": "budgétaire",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 2
+      }
+    },
+    {
+      "id": "a8dc7d6346db036c",
+      "titre": "N° 3636 - Proposition de loi de M. Stéphane Viry visant à renforcer les conditionnalités des aides publiques à destination des entreprises",
+      "source": "Assemblée nationale — Commission des finances",
+      "source_id": "an-commission-finances",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3636.asp",
+      "date": "2026-12-15",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 2,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 3,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "entreprises",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 1
+      }
+    },
+    {
+      "id": "a10d5d1a293da42c",
+      "titre": "N° 3621 - Proposition de loi de M. Jean-Luc Warsmann visant à permettre, aux côtés des intercommunalités rurales, à davantage de structures d'être maîtres d'ouvrage de bâtiments à vocation économique",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3621.asp",
+      "date": "2026-12-15",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "587d57b979f77317",
+      "titre": "N° 3623 - Proposition de loi de M. Jean-Luc Warsmann visant à moderniser les outils d'aménagement foncier par la création d'un droit de préemption d'intérêt public et l'autorisation de la préemption parcellaire partielle",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3623.asp",
+      "date": "2026-12-15",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "2b8b9c6d0f7fb9ea",
+      "titre": "N° 3624 - Proposition de loi de M. Jean-Luc Warsmann visant à expérimenter en zone rurale l'attribution prioritaire de logements sociaux aux demandeurs pouvant se rendre à leur lieu de travail par un moyen de mobilité douce",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3624.asp",
+      "date": "2026-12-15",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "cf4f2d942a0913a9",
+      "titre": "N° 3626 - Proposition de loi de Mme Zahia Hamdane visant à prévenir et soulager la douleur lors de la pose de stérilet et autres actes gynécologiques invasifs",
+      "source": "Assemblée nationale — Commission des affaires sociales",
+      "source_id": "an-commission-affaires-sociales",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3626.asp",
+      "date": "2026-12-15",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "62346713bb33f70a",
+      "titre": "N° 3627 - Proposition de loi de Mme Alix Fruchon visant à lutter contre les troubles du neurodéveloppement",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3627.asp",
+      "date": "2026-12-15",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "308ded02c65399de",
+      "titre": "N° 3628 - Proposition de loi de M. Michel Castellani visant à lutter contre la vie chère en Corse",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3628.asp",
+      "date": "2026-12-15",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "ac82a2b1b9e02586",
+      "titre": "N° 3632 - Proposition de loi de Mme Christelle Minard visant à faciliter l'exercice en France des vétérinaires diplômés au Royaume-Uni ayant débuté leurs études avant le Brexit",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3632.asp",
+      "date": "2026-12-15",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "8d98eff2ce161eee",
+      "titre": "N° 3634 - Proposition de loi de Mme Dominique Voynet visant à rendre systématique l'information du consommateur sur l'origine des fleurs coupées par le moyen de l'étiquetage",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3634.asp",
+      "date": "2026-12-15",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "c2a02e39cd795f8b",
+      "titre": "N° 3635 - Proposition de loi de M. David Taupiac visant à rendre lisibles les prix de la recharge des véhicules électriques et à faciliter la recharge en habitat collectif",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3635.asp",
+      "date": "2026-12-15",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "049972e710897f13",
+      "titre": "N° 3638 - Proposition de loi de M. David Taupiac visant à garantir aux agriculteurs des débouchés sûrs et une juste rémunération",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3638.asp",
+      "date": "2026-12-15",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "a35e8f69a1c02364",
+      "titre": "N° 3639 - Proposition de loi de Mme Olivia Grégoire visant à créer un plan d'épargne dépendance pour mieux préparer le grand âge",
+      "source": "Assemblée nationale — Commission des finances",
+      "source_id": "an-commission-finances",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3639.asp",
+      "date": "2026-12-15",
+      "theme": "Loi de finances",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "74c1f6efbbca718b",
+      "titre": "N° 3641 - Proposition de loi de M. David Taupiac visant à sécuriser le recours aux prestations de services agricoles",
+      "source": "Assemblée nationale — Commission des affaires sociales",
+      "source_id": "an-commission-affaires-sociales",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3641.asp",
+      "date": "2026-12-15",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
     {
       "id": "03c57123a4a028a8",
       "titre": "N° 3615 volume 2 - Rapport de M. Philippe Juvin, en nouvelle lecture, sur le projet de loi de finances, adopté par le Sénat, de finances pour 2027 (n°3609).",
@@ -11678,125 +12077,6 @@
         "bonus_fraicheur": 0,
         "score": 0
       }
-    },
-    {
-      "id": "4dbf1ab77a5db317",
-      "titre": "N° 3345 tome II - Rapport de M. Thibault Bazin, Mme Danielle Simonnet, Mme Christine Loir, Mme Sandrine Runel et M. Louis Boyard sur le projet de loi de financement de la sécurité sociale pour 2027 (n°3211).",
-      "source": "Assemblée nationale — Publications parlementaires",
-      "source_id": "an-documents",
-      "url": "https://www.assemblee-nationale.fr/17/rapports/r3345-tII.asp",
-      "date": "2026-10-16",
-      "theme": "Sécurité sociale",
-      "resume": null,
-      "importance": 4,
-      "public": [
-        "Social / paie"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-19",
-      "score": 8,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "financement de la sécurité sociale",
-            "poids": 6
-          },
-          {
-            "mot": "sécurité sociale",
-            "poids": 2
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 8
-      },
-      "autres_sources": [
-        {
-          "source": "Assemblée nationale — Commission des affaires sociales",
-          "url": "https://www.assemblee-nationale.fr/17/rapports/r3345-tI.asp",
-          "titre": "N° 3345 tome I - Rapport de M. Thibault Bazin, Mme Danielle Simonnet, Mme Christine Loir, Mme Sandrine Runel et M. Louis Boyard sur le projet de loi de financement de la sécurité sociale pour 2027 (n°3211)."
-        }
-      ]
-    },
-    {
-      "id": "53c485a98441458e",
-      "titre": "Abrogation du « code noir » - rapport n° 55",
-      "source": "Sénat — Derniers rapports",
-      "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/rap/l26-055/l26-055.html",
-      "date": "2026-10-16",
-      "theme": "Loi de finances",
-      "resume": "Rapport n° 55 de M. Louis VOGEL, fait au nom de la commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d'administration générale, sur la proposition de loi portant abrogation du « code noir » (14 octobre 2026)",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-19",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "0989e603736f6cc1",
-      "titre": "Commémoration de la répression d'Algériens le 17 octobre 1961 - texte N° 74",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-074.html",
-      "date": "2026-10-16",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi relative à la commémoration de la répression d'Algériens le 17 octobre 1961 et les jours suivants à Paris : texte N° 74 de M. Rachid TEMAL et plusieurs de ses collègues, déposé au Sénat le 15 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-19",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "225280e52abf41c5",
-      "titre": "Le projet de décret portant ouverture et annulation de crédits à titre d'avance - rapport d'information n° 77",
-      "source": "Sénat — Derniers rapports",
-      "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/notice-rapport/2026/r26-077-notice.html",
-      "date": "2026-10-16",
-      "theme": "Loi de finances",
-      "resume": "Rapport d'information n° 77 de Mme Christine LAVARDE, rapporteur général, fait au nom de la commission des finances : Le projet de décret portant ouverture et annulation de crédits à titre d'avance (16 octobre 2026)",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-19",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
     }
   ],
   "indicateurs": [
@@ -11808,7 +12088,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011812232",
       "date_publication": "2026-12-11",
-      "collecte_le": "2026-12-15"
+      "collecte_le": "2026-12-16"
     },
     {
       "source_id": "insee-bdm",
@@ -11818,7 +12098,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011794844",
       "date_publication": "2026-11-27",
-      "collecte_le": "2026-12-15"
+      "collecte_le": "2026-12-16"
     },
     {
       "source_id": "insee-bdm",
@@ -11828,7 +12108,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
       "date_publication": "2026-11-10",
-      "collecte_le": "2026-12-15"
+      "collecte_le": "2026-12-16"
     },
     {
       "source_id": "insee-bdm",
@@ -11838,7 +12118,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001565530",
       "date_publication": "2026-11-20",
-      "collecte_le": "2026-12-15"
+      "collecte_le": "2026-12-16"
     },
     {
       "source_id": "insee-bdm",
@@ -11848,47 +12128,47 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/010755537",
       "date_publication": "2026-11-18",
-      "collecte_le": "2026-12-15"
+      "collecte_le": "2026-12-16"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Créations d’entreprises en Ille-et-Vilaine",
-      "valeur": "217 annonces",
-      "periode": "du 08/12/2026 au 14/12/2026",
+      "valeur": "174 annonces",
+      "periode": "du 09/12/2026 au 15/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-14",
-      "collecte_le": "2026-12-15"
+      "date_publication": "2026-12-15",
+      "collecte_le": "2026-12-16"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Procédures collectives en Ille-et-Vilaine",
-      "valeur": "39 annonces",
-      "periode": "du 08/12/2026 au 14/12/2026",
+      "valeur": "50 annonces",
+      "periode": "du 09/12/2026 au 15/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-14",
-      "collecte_le": "2026-12-15"
+      "date_publication": "2026-12-15",
+      "collecte_le": "2026-12-16"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Ventes et cessions de fonds en Ille-et-Vilaine",
-      "valeur": "18 annonces",
-      "periode": "du 08/12/2026 au 14/12/2026",
+      "valeur": "12 annonces",
+      "periode": "du 09/12/2026 au 15/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-14",
-      "collecte_le": "2026-12-15"
+      "date_publication": "2026-12-15",
+      "collecte_le": "2026-12-16"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Radiations en Ille-et-Vilaine",
-      "valeur": "159 annonces",
-      "periode": "du 08/12/2026 au 14/12/2026",
+      "valeur": "186 annonces",
+      "periode": "du 09/12/2026 au 15/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-14",
-      "collecte_le": "2026-12-15"
+      "date_publication": "2026-12-15",
+      "collecte_le": "2026-12-16"
     }
   ],
   "suivi": {
@@ -11950,7 +12230,7 @@
       ],
       "source": "Assemblée nationale — dossier législatif",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
-      "mis_a_jour_le": "2026-12-15",
+      "mis_a_jour_le": "2026-12-16",
       "mesures": {
         "libelle": "Projet de loi n° 3210 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi",
@@ -13253,7 +13533,7 @@
       ],
       "source": "Assemblée nationale — dossier législatif",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
-      "mis_a_jour_le": "2026-12-15",
+      "mis_a_jour_le": "2026-12-16",
       "mesures": {
         "libelle": "Projet de loi n° 3211 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3211_projet-loi",
