@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere_le": "2026-12-16T17:02:59.316Z",
+  "genere_le": "2026-12-16T18:41:59.873Z",
   "indicateurs": [
     {
       "id": "dette",
@@ -2765,26 +2765,6 @@
       },
       "historique": [
         [
-          "2024-12-09",
-          73.73
-        ],
-        [
-          "2024-12-10",
-          73.64
-        ],
-        [
-          "2024-12-11",
-          74.38
-        ],
-        [
-          "2024-12-12",
-          73.52
-        ],
-        [
-          "2024-12-13",
-          74.89
-        ],
-        [
           "2024-12-16",
           74.3
         ],
@@ -4810,23 +4790,11 @@
         "heure": "19:00",
         "estimee": true
       },
-      "derniere_tentative": "2026-12-09T20:40:31.328Z",
-      "derniere_reussite": "2026-12-09T20:40:31.328Z",
+      "derniere_tentative": "2026-12-16T18:41:59.873Z",
+      "derniere_reussite": "2026-12-16T18:41:59.873Z",
       "derniere_erreur": null,
       "remarque": null,
       "journal": [
-        {
-          "date": "2026-11-11",
-          "etat": "sans_nouveaute"
-        },
-        {
-          "date": "2026-11-12",
-          "etat": "sans_nouveaute"
-        },
-        {
-          "date": "2026-11-13",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-18",
           "etat": "ok"
@@ -4842,6 +4810,10 @@
         {
           "date": "2026-12-09",
           "etat": "ok"
+        },
+        {
+          "date": "2026-12-16",
+          "etat": "sans_nouveaute"
         }
       ]
     }
