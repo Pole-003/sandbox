@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere_le": "2026-12-16T02:12:32.126Z",
+  "genere_le": "2026-12-16T17:02:59.316Z",
   "indicateurs": [
     {
       "id": "dette",
@@ -553,29 +553,29 @@
       "decimales": 4,
       "genre": "niveau",
       "nature": "quotidien officiel",
-      "valeur": 1.0733,
-      "date_valeur": "2026-12-15",
-      "recupere_le": "2026-12-16T02:12:32.126Z",
+      "valeur": 1.0704,
+      "date_valeur": "2026-12-16",
+      "recupere_le": "2026-12-16T17:02:59.316Z",
       "variations": {
         "precedente": {
-          "depuis": "2026-12-14",
-          "absolue": -0.0021,
-          "relative": -0.1953
+          "depuis": "2026-12-15",
+          "absolue": -0.0029,
+          "relative": -0.2702
         },
         "un_mois": {
-          "depuis": "2026-11-13",
-          "absolue": -0.0319,
-          "relative": -2.8864
+          "depuis": "2026-11-16",
+          "absolue": -0.031,
+          "relative": -2.8146
         },
         "debut_annee": {
           "depuis": "2025-12-31",
-          "absolue": -0.1017,
-          "relative": -8.6553
+          "absolue": -0.1046,
+          "relative": -8.9021
         },
         "un_an": {
-          "depuis": "2025-12-15",
-          "absolue": -0.102,
-          "relative": -8.6786
+          "depuis": "2025-12-16",
+          "absolue": -0.1072,
+          "relative": -9.1033
         }
       },
       "historique": [
@@ -2618,6 +2618,10 @@
         [
           "2026-12-15",
           1.0733
+        ],
+        [
+          "2026-12-16",
+          1.0704
         ]
       ],
       "complements": [],
@@ -2636,12 +2640,12 @@
         "tolerance_jours_ouvres": 1
       },
       "prochaine_publication": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "heure": "16:15",
         "estimee": true
       },
-      "derniere_tentative": "2026-12-16T02:12:32.126Z",
-      "derniere_reussite": "2026-12-16T02:12:32.126Z",
+      "derniere_tentative": "2026-12-16T17:02:59.316Z",
+      "derniere_reussite": "2026-12-16T17:02:59.316Z",
       "derniere_erreur": null,
       "remarque": null,
       "journal": [
