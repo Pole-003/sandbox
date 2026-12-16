@@ -1,7 +1,159 @@
 {
   "version": 1,
-  "genere_le": "2026-12-16T01:25:27.853Z",
+  "genere_le": "2026-12-16T16:10:53.008Z",
   "articles": [
+    {
+      "id": "a8aac819abf92296",
+      "titre": "Financement de la sécurité sociale pour 2027 - texte N° 281",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/pjl26-281.html",
+      "date": "2026-12-16",
+      "theme": "Sécurité sociale",
+      "resume": "Projet de loi de financement de la sécurité sociale pour 2027 : texte N° 281 transmis au Sénat le 16 décembre 2026",
+      "importance": 4,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "autres_sources": [
+        {
+          "source": "Sénat — Derniers rapports",
+          "url": "https://www.senat.fr/rap/l26-282/l26-282.html",
+          "titre": "Financement de la sécurité sociale pour 2027 - rapport n° 282"
+        }
+      ],
+      "score": 10,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "financement de la sécurité sociale",
+            "poids": 6
+          },
+          {
+            "mot": "sécurité sociale",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 8
+      }
+    },
+    {
+      "id": "d35fcf86d5e49cf0",
+      "titre": "Adaptation et modernisation des dispositions du CGCT en Polynésie française - texte de la commission N° 277",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/pjl26-277.html",
+      "date": "2026-12-16",
+      "theme": "Loi de finances",
+      "resume": "Projet de loi ratifiant l'ordonnance n° 2026-438 du 3 juin 2026 portant adaptation et modernisation des dispositions du code général des collectivités territoriales applicables en Polynésie française : texte de la commission N° 277 déposé le 16 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "57400c66899b68fc",
+      "titre": "Financiarisation des soins et indépendance des professionnels de santé - texte N° 261",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-261.html",
+      "date": "2026-12-16",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à encadrer la financiarisation de l'offre de soins et à garantir l'indépendance des professionnels de santé : texte N° 261 de M. Bernard JOMIER, Mme Corinne IMBERT et M. Olivier HENNO, déposé au Sénat le 9 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "a004294452d1887e",
+      "titre": "Modifier et compléter le Règlement du Sénat - texte N° 274",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppr26-274.html",
+      "date": "2026-12-16",
+      "theme": "Loi de finances",
+      "resume": "Proposition de résolution tendant à modifier et à compléter le Règlement du Sénat : texte N° 274 de M. Gérard LARCHER, Président du Sénat, déposé au Sénat le 15 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "ab59e87732868de5",
+      "titre": "Simplifier l'ouverture des débits de boissons en zone rurale - texte de la commission N° 273",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-273.html",
+      "date": "2026-12-16",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi simplifiant l'ouverture des débits de boissons en zone rurale : texte de la commission N° 273 déposé le 15 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "autres_sources": [
+        {
+          "source": "Sénat — Derniers rapports",
+          "url": "https://www.senat.fr/rap/l26-272/l26-272.html",
+          "titre": "Simplifier l'ouverture des débits de boissons en zone rurale - rapport n° 272"
+        }
+      ],
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
     {
       "id": "73fd2d3f56e466d6",
       "titre": "N° 3640 - Proposition de loi de M. Stéphane Lenormand visant à moderniser et à renforcer le dispositif d'exonération de cotisations sociales patronales applicable à Saint-Pierre-et Miquelon afin de soutenir l'emploi privé et la diversification économique de l'archipel",
@@ -34,6 +186,36 @@
         "bonus_source": 0,
         "bonus_fraicheur": 2,
         "score": 7
+      }
+    },
+    {
+      "id": "acbd9ecbed4f8f49",
+      "titre": "Renforcement de l'attractivité de l'épargne salariale - rapport n° 249",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-249/l26-249.html",
+      "date": "2026-12-15",
+      "theme": "Sécurité sociale",
+      "resume": "Rapport n° 249 de Mmes Frédérique PUISSAT, sénateur et Sylvie BONNET, députée, fait au nom de la commission mixte paritaire, sur la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en oeuvre d'une procédure de déblocage exceptionnelle (8 décembre 2026)",
+      "importance": 3,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 5,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "épargne salariale",
+            "poids": 3
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 3
       }
     },
     {
@@ -402,6 +584,152 @@
       }
     },
     {
+      "id": "3ebe6e5bcf09f6ea",
+      "titre": "Transparence et soutenabilité du financement ferroviaire ultramarin - texte N° 183",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-183.html",
+      "date": "2026-12-15",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à renforcer la transparence et la soutenabilité du financement des infrastructures ferroviaires ultramarines : texte N° 183 de Mme Audrey BÉLIM, déposé au Sénat le 20 novembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "00db27381ed1df92",
+      "titre": "Budget 2027 - rapport n° 262",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-262/l26-262.html",
+      "date": "2026-12-14",
+      "theme": "Loi de finances",
+      "resume": "Rapport n° 262 de Mme Christine LAVARDE, rapporteur général et M. Philippe JUVIN, rapporteur général, fait au nom de la commission mixte paritaire, sur le projet de loi de finances pour 2027 (9 décembre 2026)",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 15,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          },
+          {
+            "mot": "commission mixte paritaire",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 1,
+        "score": 14
+      }
+    },
+    {
+      "id": "fa431b738abf7cf9",
+      "titre": "Accord France - Fidji - rapport n° 255",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-255/l26-255.html",
+      "date": "2026-12-14",
+      "theme": "Loi de finances",
+      "resume": "Rapport n° 255 de Mme Hélène CONWAY-MOURET, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement de la République des Fidji concernant…",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 1,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 1,
+        "score": 0
+      }
+    },
+    {
+      "id": "2c899b0d61e12361",
+      "titre": "Accord France - INTERPOL - rapport n° 253",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-253/l26-253.html",
+      "date": "2026-12-14",
+      "theme": "Loi de finances",
+      "resume": "Rapport n° 253 de Mme Élisabeth DOINEAU, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi Accord France - INTERPOL (9 décembre 2026)",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 1,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 1,
+        "score": 0
+      }
+    },
+    {
+      "id": "1c4ab6981a2d1d47",
+      "titre": "Faciliter la création et le fonctionnement des communes nouvelles - texte N° 243",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-243.html",
+      "date": "2026-12-14",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles : texte N° 243 transmis au Sénat le 7 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 1,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 1,
+        "score": 0
+      }
+    },
+    {
       "id": "03c57123a4a028a8",
       "titre": "N° 3615 volume 2 - Rapport de M. Philippe Juvin, en nouvelle lecture, sur le projet de loi de finances, adopté par le Sénat, de finances pour 2027 (n°3609).",
       "source": "Assemblée nationale — Commission des finances",
@@ -434,6 +762,32 @@
         "bonus_source": 0,
         "bonus_fraicheur": 1,
         "score": 11
+      }
+    },
+    {
+      "id": "b0eaacc951cd2ad4",
+      "titre": "Environnement numérique responsable pour les enfants (EU Kids act) - texte N° 230",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppr26-230.html",
+      "date": "2026-12-12",
+      "theme": "Loi de finances",
+      "resume": "Proposition de résolution sur la proposition de règlement du Parlement européen et du Conseil relatif à un environnement numérique responsable et digne de confiance dans l'UE pour les enfants (EU KIDS ACT) - COM(2026) 681 final : texte N° 230 de Mme Catherine MORIN-DESAILLY et M. Pierre OUZOULIAS…",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
       }
     },
     {
@@ -484,6 +838,38 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-11",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      },
+      "autres_sources": [
+        {
+          "source": "Sénat — Entreprises",
+          "url": "https://www.senat.fr/rap/l26-266/l26-266.html",
+          "titre": "Résilience des infrastructures critiques et renforcement de la cybersécurité - Rapport n° 266"
+        }
+      ]
+    },
+    {
+      "id": "ebac3c40fa746e71",
+      "titre": "Texte adopté n° 403 - Proposition de loi, adoptée, par l'Assemblée nationale, visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie",
+      "source": "Assemblée nationale — Publications parlementaires",
+      "source_id": "an-documents",
+      "url": "https://www.assemblee-nationale.fr/17/ta/ta0403.asp",
+      "date": "2026-12-11",
+      "theme": "Loi de finances",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-16",
       "score": 0,
       "pourquoi": {
         "mots": [],
@@ -849,7 +1235,14 @@
         "bonus_source": 0,
         "bonus_fraicheur": 0,
         "score": 0
-      }
+      },
+      "autres_sources": [
+        {
+          "source": "Sénat — Derniers rapports",
+          "url": "https://www.senat.fr/rap/l26-251/l26-251.html",
+          "titre": "Cohésion républicaine par la lutte contre le racisme et l'antisémitisme - rapport n° 251"
+        }
+      ]
     },
     {
       "id": "0e4daf273f07456a",
@@ -7533,7 +7926,7 @@
         {
           "source": "Sénat — Dossier législatif du PLF",
           "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
-          "titre": "PLF 2027 : nouvelle étape au Sénat — nouvelle lecture - Assemblée nationale"
+          "titre": "PLF 2027 : nouvelle étape au Sénat — nouvelle lecture - Sénat"
         }
       ]
     },
@@ -9346,7 +9739,7 @@
         {
           "source": "Sénat — Dossier législatif du PLFSS",
           "url": "https://www.senat.fr/dossier-legislatif/plfss2027.html",
-          "titre": "PLFSS 2027 : nouvelle étape au Sénat — nouvelle lecture - Assemblée nationale"
+          "titre": "PLFSS 2027 : nouvelle étape au Sénat — nouvelle lecture - Sénat"
         }
       ]
     },
@@ -12174,7 +12567,7 @@
   "suivi": {
     "plf": {
       "texte": "PLF 2027",
-      "etape_actuelle": "Nouvelle lecture à l'Assemblée nationale",
+      "etape_actuelle": "nouvelle lecture - Sénat",
       "etapes": [
         {
           "libelle": "Dépôt à l'Assemblée nationale",
@@ -12199,6 +12592,11 @@
         {
           "libelle": "Nouvelle lecture à l'Assemblée nationale",
           "date": "2026-12-09",
+          "statut": "fait"
+        },
+        {
+          "libelle": "nouvelle lecture - Sénat",
+          "date": "2026-12-16",
           "statut": "en_cours"
         },
         {
@@ -12228,7 +12626,7 @@
           "indicative": true
         }
       ],
-      "source": "Assemblée nationale — dossier législatif",
+      "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
       "mis_a_jour_le": "2026-12-16",
       "mesures": {
@@ -13466,6 +13864,7 @@
           "etablie_le": "2026-10-08"
         }
       },
+      "url_senat": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
       "mots_cles": [
         "projet de loi de finances",
         "loi de finances pour 2027",
@@ -13477,7 +13876,7 @@
     },
     "plfss": {
       "texte": "PLFSS 2027",
-      "etape_actuelle": "Nouvelle lecture à l'Assemblée nationale",
+      "etape_actuelle": "nouvelle lecture - Sénat",
       "etapes": [
         {
           "libelle": "Dépôt à l'Assemblée nationale",
@@ -13502,6 +13901,11 @@
         {
           "libelle": "Nouvelle lecture à l'Assemblée nationale",
           "date": "2026-11-20",
+          "statut": "fait"
+        },
+        {
+          "libelle": "nouvelle lecture - Sénat",
+          "date": "2026-12-16",
           "statut": "en_cours"
         },
         {
@@ -13531,7 +13935,7 @@
           "indicative": true
         }
       ],
-      "source": "Assemblée nationale — dossier législatif",
+      "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
       "mis_a_jour_le": "2026-12-16",
       "mesures": {
@@ -14168,6 +14572,7 @@
           "etablie_le": "2026-10-08"
         }
       },
+      "url_senat": "https://www.senat.fr/dossier-legislatif/plfss2027.html",
       "mots_cles": [
         "financement de la sécurité sociale",
         "plfss",
