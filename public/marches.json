@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere_le": "2026-12-16T22:14:37.268Z",
+  "genere_le": "2026-12-17T19:07:54.311Z",
   "indicateurs": [
     {
       "id": "dette",
@@ -542,8 +542,8 @@
         "libelle": "TEC 10",
         "organisme": "Banque de France",
         "mention": "Le TEC 10 (indice CNO-TEC® calculé par Euronext Paris) est publié chaque jour ouvré par la Banque de France et l'Agence France Trésor. Sa licence en interdit la redistribution : il se consulte sur le site de la Banque de France ; la carte affiche la moyenne mensuelle officielle de la BCE.",
-        "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-07",
-        "date": "2026-12-07"
+        "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-17",
+        "date": "2026-12-17"
       }
     },
     {
@@ -553,36 +553,32 @@
       "decimales": 4,
       "genre": "niveau",
       "nature": "quotidien officiel",
-      "valeur": 1.0704,
-      "date_valeur": "2026-12-16",
-      "recupere_le": "2026-12-16T17:02:59.316Z",
+      "valeur": 1.0711,
+      "date_valeur": "2026-12-17",
+      "recupere_le": "2026-12-17T19:07:54.311Z",
       "variations": {
         "precedente": {
-          "depuis": "2026-12-15",
-          "absolue": -0.0029,
-          "relative": -0.2702
+          "depuis": "2026-12-16",
+          "absolue": 0.0007,
+          "relative": 0.0654
         },
         "un_mois": {
-          "depuis": "2026-11-16",
-          "absolue": -0.031,
-          "relative": -2.8146
+          "depuis": "2026-11-17",
+          "absolue": -0.0278,
+          "relative": -2.5298
         },
         "debut_annee": {
           "depuis": "2025-12-31",
-          "absolue": -0.1046,
-          "relative": -8.9021
+          "absolue": -0.1039,
+          "relative": -8.8426
         },
         "un_an": {
-          "depuis": "2025-12-16",
-          "absolue": -0.1072,
-          "relative": -9.1033
+          "depuis": "2025-12-17",
+          "absolue": -0.1011,
+          "relative": -8.6248
         }
       },
       "historique": [
-        [
-          "2024-12-16",
-          1.0498
-        ],
         [
           "2024-12-17",
           1.0497
@@ -2622,6 +2618,10 @@
         [
           "2026-12-16",
           1.0704
+        ],
+        [
+          "2026-12-17",
+          1.0711
         ]
       ],
       "complements": [],
@@ -2640,19 +2640,15 @@
         "tolerance_jours_ouvres": 1
       },
       "prochaine_publication": {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "heure": "16:15",
         "estimee": true
       },
-      "derniere_tentative": "2026-12-16T17:02:59.316Z",
-      "derniere_reussite": "2026-12-16T17:02:59.316Z",
+      "derniere_tentative": "2026-12-17T19:07:54.311Z",
+      "derniere_reussite": "2026-12-17T19:07:54.311Z",
       "derniere_erreur": null,
       "remarque": null,
       "journal": [
-        {
-          "date": "2026-11-17",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-18",
           "etat": "ok"
@@ -2727,6 +2723,10 @@
         },
         {
           "date": "2026-12-16",
+          "etat": "ok"
+        },
+        {
+          "date": "2026-12-17",
           "etat": "ok"
         }
       ]
