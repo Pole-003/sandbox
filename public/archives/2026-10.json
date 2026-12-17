@@ -2,6 +2,32 @@
   "mois": "2026-10",
   "articles": [
     {
+      "id": "921daf8d2804396c",
+      "titre": "Diverses dispositions relatives au secteur nucléaire - texte N° 72",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/pjl26-072.html",
+      "date": "2026-10-17",
+      "theme": "Loi de finances",
+      "resume": "Projet de loi portant diverses dispositions relatives au secteur nucléaire : texte N° 72 de M. Roland LESCURE, ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, déposé au Sénat le 14 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-19",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
       "id": "4dbf1ab77a5db317",
       "titre": "N° 3345 tome II - Rapport de M. Thibault Bazin, Mme Danielle Simonnet, Mme Christine Loir, Mme Sandrine Runel et M. Louis Boyard sur le projet de loi de financement de la sécurité sociale pour 2027 (n°3211).",
       "source": "Assemblée nationale — Publications parlementaires",

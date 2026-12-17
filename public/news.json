@@ -1,7 +1,199 @@
 {
   "version": 1,
-  "genere_le": "2026-12-16T16:10:53.008Z",
+  "genere_le": "2026-12-17T11:49:47.882Z",
   "articles": [
+    {
+      "id": "87382d4bd004886e",
+      "titre": "N° 3658 - Proposition de loi constitutionnelle de M. Yannick Monnet visant à constitutionnaliser la sécurité sociale et sa règle d'or de financement",
+      "source": "Assemblée nationale — Publications parlementaires",
+      "source_id": "an-documents",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3658.asp",
+      "date": "2026-12-17",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 2,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-17",
+      "score": 4,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "sécurité sociale",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 2
+      }
+    },
+    {
+      "id": "bf950c246a428e65",
+      "titre": "Double insularité des communes des îles du Sud de l'archipel guadeloupéen - texte N° 270",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-270.html",
+      "date": "2026-12-17",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à instituer une dotation de double insularité en faveur des communes des îles du Sud de l'archipel guadeloupéen : texte N° 270 de M. Dominique THÉOPHILE, déposé au Sénat le 14 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-17",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "ff7791c4995a4a91",
+      "titre": "N° 3648 - Projet de loi, adopté par le Sénat après engagement de la procédure accélérée, portant diverses dispositions relatives au secteur nucléaire",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/projets/pl3648.asp",
+      "date": "2026-12-17",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-17",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "6d0a3d262c7b4fac",
+      "titre": "Pilotage de la politique pénale et prévention de ses dysfonctionnements - rapport d'information n° 275",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/notice-rapport/2026/r26-275-notice.html",
+      "date": "2026-12-17",
+      "theme": "Loi de finances",
+      "resume": "Rapport d'information n° 275 de Mme Muriel JOURDA, fait au nom de la commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d'administration générale : Pilotage de la politique pénale et prévention de ses dysfonctionnements (16 décembre 2026)",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-17",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "4264d812b4502ac8",
+      "titre": "Budget 2027 - rapport n° 284",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/r26-284/r26-284.html",
+      "date": "2026-12-16",
+      "theme": "Loi de finances",
+      "resume": "Rapport n° 284 de Mme Christine LAVARDE, rapporteur général, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 (16 décembre 2026)",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-17",
+      "score": 14,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 12
+      }
+    },
+    {
+      "id": "60ebff266b1c3092",
+      "titre": "Budget 2027 - texte N° 283",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/pjl26-283.html",
+      "date": "2026-12-16",
+      "theme": "Loi de finances",
+      "resume": "Projet de loi de finances pour 2027 : texte N° 283 transmis au Sénat le 16 décembre 2026",
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-17",
+      "autres_sources": [
+        {
+          "source": "Sénat — Économie et finances, fiscalité",
+          "url": "https://www.senat.fr/leg/tas26-048.html",
+          "titre": "Budget 2027 - Texte n° 48"
+        }
+      ],
+      "score": 14,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          },
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 12
+      }
+    },
     {
       "id": "a8aac819abf92296",
       "titre": "Financement de la sécurité sociale pour 2027 - texte N° 281",
@@ -18,13 +210,6 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "autres_sources": [
-        {
-          "source": "Sénat — Derniers rapports",
-          "url": "https://www.senat.fr/rap/l26-282/l26-282.html",
-          "titre": "Financement de la sécurité sociale pour 2027 - rapport n° 282"
-        }
-      ],
       "score": 10,
       "pourquoi": {
         "mots": [
@@ -41,6 +226,168 @@
         "bonus_source": 0,
         "bonus_fraicheur": 2,
         "score": 8
+      },
+      "autres_sources": [
+        {
+          "source": "Sénat — Sécurité sociale",
+          "url": "https://www.senat.fr/rap/l26-282/l26-282.html",
+          "titre": "Financement de la sécurité sociale pour 2027 - Rapport n° 282"
+        },
+        {
+          "source": "Sénat — Sécurité sociale",
+          "url": "https://www.senat.fr/leg/tas26-047.html",
+          "titre": "Financement de la sécurité sociale pour 2027 - Texte n° 47"
+        }
+      ]
+    },
+    {
+      "id": "12708e51c025fe50",
+      "titre": "TVA - Précisions sur les diligences raisonnables des interfaces électroniques facilitatrices permettant de vérifier le lieu d’établissement d’un fournisseur sous-jacent - Rescrit",
+      "source": "BOFiP-Impôts — Actualités",
+      "source_id": "bofip-actualites",
+      "url": "https://bofip.impots.gouv.fr/bofip/15242-PGP.html/ACTU-2026-00180",
+      "date": "2026-12-16",
+      "theme": "Fiscal et comptable",
+      "resume": "TVA - Précisions sur les diligences raisonnables des interfaces électroniques facilitatrices permettant de vérifier le lieu d’établissement d’un fournisseur sous-jacent - Rescrit (identifiant juridique ACTU-2026-00180; publié le 16/12/2026)",
+      "importance": 4,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "doctrine",
+      "origine": "flux",
+      "collecte_le": "2026-12-17",
+      "score": 10,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "tva",
+            "poids": 3
+          },
+          {
+            "mot": "rescrit",
+            "poids": 3
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 2,
+        "bonus_fraicheur": 2,
+        "score": 8
+      }
+    },
+    {
+      "id": "662bdbe61f049381",
+      "titre": "IF - Cotisation foncière des entreprises - Cotisation minimum - Actualisation pour 2027 du barème de la base minimum",
+      "source": "BOFiP-Impôts — Actualités",
+      "source_id": "bofip-actualites",
+      "url": "https://bofip.impots.gouv.fr/bofip/15206-PGP.html/ACTU-2026-00160",
+      "date": "2026-12-16",
+      "theme": "Sécurité sociale",
+      "resume": "IF - Cotisation foncière des entreprises - Cotisation minimum - Actualisation pour 2027 du barème de la base minimum (identifiant juridique ACTU-2026-00160; publié le 16/12/2026)",
+      "importance": 3,
+      "public": [
+        "Social / paie",
+        "Conseil aux dirigeants"
+      ],
+      "type": "doctrine",
+      "origine": "flux",
+      "collecte_le": "2026-12-17",
+      "score": 7,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "cotisation",
+            "poids": 3
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 2,
+        "bonus_fraicheur": 2,
+        "score": 5
+      }
+    },
+    {
+      "id": "1b982868b62cc6ad",
+      "titre": "TVA - Mise à jour de la liste des compagnies aériennes réputées remplir la condition de l’exonération de TVA prévue au 4° du II de l’article 262 du CGI",
+      "source": "BOFiP-Impôts — Actualités",
+      "source_id": "bofip-actualites",
+      "url": "https://bofip.impots.gouv.fr/bofip/15233-PGP.html/ACTU-2026-00175",
+      "date": "2026-12-16",
+      "theme": "Fiscal et comptable",
+      "resume": "TVA - Mise à jour de la liste des compagnies aériennes réputées remplir la condition de l’exonération de TVA prévue au 4° du II de l’article 262 du CGI (identifiant juridique ACTU-2026-00175; publié le 16/12/2026)",
+      "importance": 3,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "doctrine",
+      "origine": "flux",
+      "collecte_le": "2026-12-17",
+      "score": 7,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "tva",
+            "poids": 3
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 2,
+        "bonus_fraicheur": 2,
+        "score": 5
+      }
+    },
+    {
+      "id": "b81e04c3685a1766",
+      "titre": "Accord France - Moldavie (sécurité sociale) - Texte n° 49",
+      "source": "Sénat — Sécurité sociale",
+      "source_id": "senat-secu",
+      "url": "https://www.senat.fr/leg/tas26-049.html",
+      "date": "2026-12-16",
+      "theme": "Sécurité sociale",
+      "resume": "Texte",
+      "importance": 2,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-17",
+      "score": 4,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "sécurité sociale",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 2
+      }
+    },
+    {
+      "id": "891886f2c81f0ede",
+      "titre": "TCA - Taxe sur les transactions financières - Mise à jour de la liste des sociétés dont la capitalisation boursière dépasse un milliard d’euros au 1er décembre 2026",
+      "source": "BOFiP-Impôts — Actualités",
+      "source_id": "bofip-actualites",
+      "url": "https://bofip.impots.gouv.fr/bofip/15254-PGP.html/ACTU-2026-00186",
+      "date": "2026-12-16",
+      "theme": "Fiscal et comptable",
+      "resume": "TCA - Taxe sur les transactions financières - Mise à jour de la liste des sociétés dont la capitalisation boursière dépasse un milliard d’euros au 1er décembre 2026 (identifiant juridique ACTU-2026-00186; publié le 16/12/2026)",
+      "importance": 2,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "doctrine",
+      "origine": "flux",
+      "collecte_le": "2026-12-17",
+      "score": 4,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 2,
+        "bonus_fraicheur": 2,
+        "score": 2
       }
     },
     {
@@ -60,6 +407,31 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "e5187a88b8da2516",
+      "titre": "Diverses dispositions relatives au secteur nucléaire - Texte n° 44",
+      "source": "Sénat — Économie et finances, fiscalité",
+      "source_id": "senat-fiscalite",
+      "url": "https://www.senat.fr/leg/tas26-044.html",
+      "date": "2026-12-16",
+      "theme": "Fiscal et comptable",
+      "resume": "Texte",
+      "importance": 1,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-17",
       "score": 2,
       "pourquoi": {
         "mots": [],
@@ -96,6 +468,32 @@
       }
     },
     {
+      "id": "ceee9fdb308a6f1d",
+      "titre": "L'accès aux soins en Guadeloupe - rapport d'information n° 278",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/notice-rapport/2026/r26-278-notice.html",
+      "date": "2026-12-16",
+      "theme": "Loi de finances",
+      "resume": "Rapport d'information n° 278 de M. Jean SOL, Mmes Marie-Do AESCHLIMANN, Anne-Marie NÉDÉLEC, M. Olivier HENNO, Mme Marion CANALÈS et M. Dominique THÉOPHILE, fait au nom de la commission des affaires sociales : L'accès aux soins en Guadeloupe (16 décembre 2026)",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-17",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
       "id": "a004294452d1887e",
       "titre": "Modifier et compléter le Règlement du Sénat - texte N° 274",
       "source": "Sénat — Derniers textes",
@@ -122,6 +520,32 @@
       }
     },
     {
+      "id": "7bb4447f04b0d356",
+      "titre": "Refuser l'extension du marché européen du carbone SEQE - texte N° 242",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppr26-242.html",
+      "date": "2026-12-16",
+      "theme": "Loi de finances",
+      "resume": "Proposition de résolution en application de l'article 73 quinquies C du Règlement, visant à refuser l'extension du marché européen du carbone (SEQE) créant une nouvelle taxe sur les carburants, le chauffage au fioul et le gaz : texte N° 242 de Mme Sylvie JOSSERAND et plusieurs de ses collègues…",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-17",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
       "id": "ab59e87732868de5",
       "titre": "Simplifier l'ouverture des débits de boissons en zone rurale - texte de la commission N° 273",
       "source": "Sénat — Derniers textes",
@@ -138,13 +562,6 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "autres_sources": [
-        {
-          "source": "Sénat — Derniers rapports",
-          "url": "https://www.senat.fr/rap/l26-272/l26-272.html",
-          "titre": "Simplifier l'ouverture des débits de boissons en zone rurale - rapport n° 272"
-        }
-      ],
       "score": 2,
       "pourquoi": {
         "mots": [],
@@ -152,7 +569,14 @@
         "bonus_source": 0,
         "bonus_fraicheur": 2,
         "score": 0
-      }
+      },
+      "autres_sources": [
+        {
+          "source": "Sénat — PME, commerce et artisanat",
+          "url": "https://www.senat.fr/rap/l26-272/l26-272.html",
+          "titre": "Simplifier l'ouverture des débits de boissons en zone rurale - Rapport n° 272"
+        }
+      ]
     },
     {
       "id": "73fd2d3f56e466d6",
@@ -170,7 +594,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 9,
+      "score": 8,
       "pourquoi": {
         "mots": [
           {
@@ -184,7 +608,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 7
       }
     },
@@ -204,7 +628,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 5,
+      "score": 4,
       "pourquoi": {
         "mots": [
           {
@@ -214,7 +638,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 3
       }
     },
@@ -234,7 +658,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 4,
+      "score": 3,
       "pourquoi": {
         "mots": [
           {
@@ -248,7 +672,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 2
       }
     },
@@ -268,7 +692,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 3,
+      "score": 2,
       "pourquoi": {
         "mots": [
           {
@@ -278,7 +702,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 1
       }
     },
@@ -298,12 +722,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -323,12 +747,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -348,12 +772,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -373,12 +797,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -398,12 +822,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -423,12 +847,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -448,12 +872,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -473,12 +897,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -498,12 +922,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -523,12 +947,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -549,12 +973,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -574,12 +998,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -600,12 +1024,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -746,7 +1170,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-15",
-      "score": 12,
+      "score": 11,
       "pourquoi": {
         "mots": [
           {
@@ -760,7 +1184,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 11
       }
     },
@@ -7926,7 +8350,7 @@
         {
           "source": "Sénat — Dossier législatif du PLF",
           "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
-          "titre": "PLF 2027 : nouvelle étape au Sénat — nouvelle lecture - Sénat"
+          "titre": "PLF 2027 : nouvelle étape au Sénat — lecture définitive - Assemblée nationale"
         }
       ]
     },
@@ -9739,7 +10163,7 @@
         {
           "source": "Sénat — Dossier législatif du PLFSS",
           "url": "https://www.senat.fr/dossier-legislatif/plfss2027.html",
-          "titre": "PLFSS 2027 : nouvelle étape au Sénat — nouvelle lecture - Sénat"
+          "titre": "PLFSS 2027 : nouvelle étape au Sénat — lecture définitive - Assemblée nationale"
         }
       ]
     },
@@ -12444,32 +12868,6 @@
         "bonus_fraicheur": 0,
         "score": 0
       }
-    },
-    {
-      "id": "921daf8d2804396c",
-      "titre": "Diverses dispositions relatives au secteur nucléaire - texte N° 72",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/pjl26-072.html",
-      "date": "2026-10-17",
-      "theme": "Loi de finances",
-      "resume": "Projet de loi portant diverses dispositions relatives au secteur nucléaire : texte N° 72 de M. Roland LESCURE, ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, déposé au Sénat le 14 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-19",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
     }
   ],
   "indicateurs": [
@@ -12481,7 +12879,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011812232",
       "date_publication": "2026-12-11",
-      "collecte_le": "2026-12-16"
+      "collecte_le": "2026-12-17"
     },
     {
       "source_id": "insee-bdm",
@@ -12491,7 +12889,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011794844",
       "date_publication": "2026-11-27",
-      "collecte_le": "2026-12-16"
+      "collecte_le": "2026-12-17"
     },
     {
       "source_id": "insee-bdm",
@@ -12501,17 +12899,17 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
       "date_publication": "2026-11-10",
-      "collecte_le": "2026-12-16"
+      "collecte_le": "2026-12-17"
     },
     {
       "source_id": "insee-bdm",
       "libelle": "Climat des affaires (100 = moyenne de long terme)",
-      "valeur": "94,6",
-      "periode": "novembre 2026",
+      "valeur": "95,1",
+      "periode": "décembre 2026",
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001565530",
-      "date_publication": "2026-11-20",
-      "collecte_le": "2026-12-16"
+      "date_publication": "2026-12-17",
+      "collecte_le": "2026-12-17"
     },
     {
       "source_id": "insee-bdm",
@@ -12521,53 +12919,53 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/010755537",
       "date_publication": "2026-11-18",
-      "collecte_le": "2026-12-16"
+      "collecte_le": "2026-12-17"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Créations d’entreprises en Ille-et-Vilaine",
-      "valeur": "174 annonces",
-      "periode": "du 09/12/2026 au 15/12/2026",
+      "valeur": "199 annonces",
+      "periode": "du 10/12/2026 au 16/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-15",
-      "collecte_le": "2026-12-16"
+      "date_publication": "2026-12-16",
+      "collecte_le": "2026-12-17"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Procédures collectives en Ille-et-Vilaine",
-      "valeur": "50 annonces",
-      "periode": "du 09/12/2026 au 15/12/2026",
+      "valeur": "52 annonces",
+      "periode": "du 10/12/2026 au 16/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-15",
-      "collecte_le": "2026-12-16"
+      "date_publication": "2026-12-16",
+      "collecte_le": "2026-12-17"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Ventes et cessions de fonds en Ille-et-Vilaine",
-      "valeur": "12 annonces",
-      "periode": "du 09/12/2026 au 15/12/2026",
+      "valeur": "16 annonces",
+      "periode": "du 10/12/2026 au 16/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-15",
-      "collecte_le": "2026-12-16"
+      "date_publication": "2026-12-16",
+      "collecte_le": "2026-12-17"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Radiations en Ille-et-Vilaine",
       "valeur": "186 annonces",
-      "periode": "du 09/12/2026 au 15/12/2026",
+      "periode": "du 10/12/2026 au 16/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-15",
-      "collecte_le": "2026-12-16"
+      "date_publication": "2026-12-16",
+      "collecte_le": "2026-12-17"
     }
   ],
   "suivi": {
     "plf": {
       "texte": "PLF 2027",
-      "etape_actuelle": "nouvelle lecture - Sénat",
+      "etape_actuelle": "Lecture définitive à l'Assemblée nationale",
       "etapes": [
         {
           "libelle": "Dépôt à l'Assemblée nationale",
@@ -12595,7 +12993,12 @@
           "statut": "fait"
         },
         {
-          "libelle": "nouvelle lecture - Sénat",
+          "libelle": "Nouvelle lecture au Sénat",
+          "date": "2026-12-16",
+          "statut": "fait"
+        },
+        {
+          "libelle": "Lecture définitive à l'Assemblée nationale",
           "date": "2026-12-16",
           "statut": "en_cours"
         },
@@ -12628,7 +13031,7 @@
       ],
       "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
-      "mis_a_jour_le": "2026-12-16",
+      "mis_a_jour_le": "2026-12-17",
       "mesures": {
         "libelle": "Projet de loi n° 3210 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi",
@@ -13876,7 +14279,7 @@
     },
     "plfss": {
       "texte": "PLFSS 2027",
-      "etape_actuelle": "nouvelle lecture - Sénat",
+      "etape_actuelle": "Lecture définitive à l'Assemblée nationale",
       "etapes": [
         {
           "libelle": "Dépôt à l'Assemblée nationale",
@@ -13904,7 +14307,12 @@
           "statut": "fait"
         },
         {
-          "libelle": "nouvelle lecture - Sénat",
+          "libelle": "Nouvelle lecture au Sénat",
+          "date": "2026-12-16",
+          "statut": "fait"
+        },
+        {
+          "libelle": "Lecture définitive à l'Assemblée nationale",
           "date": "2026-12-16",
           "statut": "en_cours"
         },
@@ -13937,7 +14345,7 @@
       ],
       "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
-      "mis_a_jour_le": "2026-12-16",
+      "mis_a_jour_le": "2026-12-17",
       "mesures": {
         "libelle": "Projet de loi n° 3211 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3211_projet-loi",
