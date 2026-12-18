@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere_le": "2026-12-17T19:07:54.311Z",
+  "genere_le": "2026-12-18T12:31:21.352Z",
   "indicateurs": [
     {
       "id": "dette",
@@ -314,9 +314,9 @@
         "tolerance_jours_ouvres": 5
       },
       "prochaine_publication": {
-        "date": "2026-12-18",
+        "date": "2026-12-24",
         "heure": "08:45",
-        "estimee": false
+        "estimee": true
       },
       "derniere_tentative": "2026-10-09T10:52:29.424Z",
       "derniere_reussite": "2026-10-09T10:52:29.424Z",
@@ -542,8 +542,8 @@
         "libelle": "TEC 10",
         "organisme": "Banque de France",
         "mention": "Le TEC 10 (indice CNO-TEC® calculé par Euronext Paris) est publié chaque jour ouvré par la Banque de France et l'Agence France Trésor. Sa licence en interdit la redistribution : il se consulte sur le site de la Banque de France ; la carte affiche la moyenne mensuelle officielle de la BCE.",
-        "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-17",
-        "date": "2026-12-17"
+        "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-18",
+        "date": "2026-12-18"
       }
     },
     {
