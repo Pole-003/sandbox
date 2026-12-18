@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere_le": "2026-12-17T11:49:47.882Z",
+  "genere_le": "2026-12-18T11:30:07.519Z",
   "articles": [
     {
       "id": "87382d4bd004886e",
@@ -126,7 +126,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-17",
-      "score": 14,
+      "score": 13,
       "pourquoi": {
         "mots": [
           {
@@ -144,7 +144,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 12
       }
     },
@@ -172,7 +172,7 @@
           "titre": "Budget 2027 - Texte n° 48"
         }
       ],
-      "score": 14,
+      "score": 13,
       "pourquoi": {
         "mots": [
           {
@@ -190,7 +190,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 12
       }
     },
@@ -210,7 +210,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 10,
+      "score": 9,
       "pourquoi": {
         "mots": [
           {
@@ -224,7 +224,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 8
       },
       "autres_sources": [
@@ -256,7 +256,7 @@
       "type": "doctrine",
       "origine": "flux",
       "collecte_le": "2026-12-17",
-      "score": 10,
+      "score": 9,
       "pourquoi": {
         "mots": [
           {
@@ -270,7 +270,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 2,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 8
       }
     },
@@ -291,7 +291,7 @@
       "type": "doctrine",
       "origine": "flux",
       "collecte_le": "2026-12-17",
-      "score": 7,
+      "score": 6,
       "pourquoi": {
         "mots": [
           {
@@ -301,7 +301,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 2,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 5
       }
     },
@@ -321,7 +321,7 @@
       "type": "doctrine",
       "origine": "flux",
       "collecte_le": "2026-12-17",
-      "score": 7,
+      "score": 6,
       "pourquoi": {
         "mots": [
           {
@@ -331,7 +331,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 2,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 5
       }
     },
@@ -351,7 +351,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-17",
-      "score": 4,
+      "score": 3,
       "pourquoi": {
         "mots": [
           {
@@ -361,7 +361,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 2
       }
     },
@@ -381,12 +381,12 @@
       "type": "doctrine",
       "origine": "flux",
       "collecte_le": "2026-12-17",
-      "score": 4,
+      "score": 3,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 2,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 2
       }
     },
@@ -407,12 +407,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -432,12 +432,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-17",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -458,12 +458,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -484,12 +484,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-17",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -510,12 +510,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -536,12 +536,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-17",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -562,12 +562,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       },
       "autres_sources": [
@@ -1050,7 +1050,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 15,
+      "score": 14,
       "pourquoi": {
         "mots": [
           {
@@ -1072,7 +1072,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 14
       }
     },
@@ -1093,12 +1093,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -1119,12 +1119,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -1144,12 +1144,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-16",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -12879,7 +12879,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011812232",
       "date_publication": "2026-12-11",
-      "collecte_le": "2026-12-17"
+      "collecte_le": "2026-12-18"
     },
     {
       "source_id": "insee-bdm",
@@ -12889,7 +12889,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011794844",
       "date_publication": "2026-11-27",
-      "collecte_le": "2026-12-17"
+      "collecte_le": "2026-12-18"
     },
     {
       "source_id": "insee-bdm",
@@ -12899,7 +12899,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
       "date_publication": "2026-11-10",
-      "collecte_le": "2026-12-17"
+      "collecte_le": "2026-12-18"
     },
     {
       "source_id": "insee-bdm",
@@ -12909,57 +12909,57 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001565530",
       "date_publication": "2026-12-17",
-      "collecte_le": "2026-12-17"
+      "collecte_le": "2026-12-18"
     },
     {
       "source_id": "insee-bdm",
       "libelle": "Créations d’entreprises dans le mois",
-      "valeur": "129 968 créations",
-      "periode": "octobre 2026",
+      "valeur": "104 702 créations",
+      "periode": "novembre 2026",
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/010755537",
-      "date_publication": "2026-11-18",
-      "collecte_le": "2026-12-17"
+      "date_publication": "2026-12-18",
+      "collecte_le": "2026-12-18"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Créations d’entreprises en Ille-et-Vilaine",
-      "valeur": "199 annonces",
-      "periode": "du 10/12/2026 au 16/12/2026",
+      "valeur": "207 annonces",
+      "periode": "du 11/12/2026 au 17/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-16",
-      "collecte_le": "2026-12-17"
+      "date_publication": "2026-12-17",
+      "collecte_le": "2026-12-18"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Procédures collectives en Ille-et-Vilaine",
-      "valeur": "52 annonces",
-      "periode": "du 10/12/2026 au 16/12/2026",
+      "valeur": "46 annonces",
+      "periode": "du 11/12/2026 au 17/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-16",
-      "collecte_le": "2026-12-17"
+      "date_publication": "2026-12-17",
+      "collecte_le": "2026-12-18"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Ventes et cessions de fonds en Ille-et-Vilaine",
-      "valeur": "16 annonces",
-      "periode": "du 10/12/2026 au 16/12/2026",
+      "valeur": "15 annonces",
+      "periode": "du 11/12/2026 au 17/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-16",
-      "collecte_le": "2026-12-17"
+      "date_publication": "2026-12-17",
+      "collecte_le": "2026-12-18"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Radiations en Ille-et-Vilaine",
-      "valeur": "186 annonces",
-      "periode": "du 10/12/2026 au 16/12/2026",
+      "valeur": "187 annonces",
+      "periode": "du 11/12/2026 au 17/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-16",
-      "collecte_le": "2026-12-17"
+      "date_publication": "2026-12-17",
+      "collecte_le": "2026-12-18"
     }
   ],
   "suivi": {
@@ -13029,9 +13029,9 @@
           "indicative": true
         }
       ],
-      "source": "Assemblée nationale et Sénat — dossiers législatifs",
+      "source": "Assemblée nationale — dossier législatif",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
-      "mis_a_jour_le": "2026-12-17",
+      "mis_a_jour_le": "2026-12-18",
       "mesures": {
         "libelle": "Projet de loi n° 3210 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi",
@@ -14267,7 +14267,6 @@
           "etablie_le": "2026-10-08"
         }
       },
-      "url_senat": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
       "mots_cles": [
         "projet de loi de finances",
         "loi de finances pour 2027",
@@ -14343,9 +14342,9 @@
           "indicative": true
         }
       ],
-      "source": "Assemblée nationale et Sénat — dossiers législatifs",
+      "source": "Assemblée nationale — dossier législatif",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
-      "mis_a_jour_le": "2026-12-17",
+      "mis_a_jour_le": "2026-12-18",
       "mesures": {
         "libelle": "Projet de loi n° 3211 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3211_projet-loi",
@@ -14980,7 +14979,6 @@
           "etablie_le": "2026-10-08"
         }
       },
-      "url_senat": "https://www.senat.fr/dossier-legislatif/plfss2027.html",
       "mots_cles": [
         "financement de la sécurité sociale",
         "plfss",
@@ -15092,16 +15090,6 @@
     }
   ],
   "echeances": [
-    {
-      "id": "impots-2026-12-10-0e04a2d7",
-      "date": "2026-12-10",
-      "titre": "Prélèvement à la source – PASRAU",
-      "detail": "Date limite pour la télédéclaration PASRAU (revenus de remplacement) de novembre 2026 et le télépaiement (paiement mensuel).",
-      "categorie": "social",
-      "source": "impots.gouv.fr — calendrier fiscal",
-      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2026-12",
-      "origine": "calendrier_officiel"
-    },
     {
       "id": "impots-2026-12-11-bd3322c0",
       "date": "2026-12-11",
