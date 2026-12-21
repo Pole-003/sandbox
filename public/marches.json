@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere_le": "2026-12-21T17:39:34.319Z",
+  "genere_le": "2026-12-21T22:08:17.898Z",
   "indicateurs": [
     {
       "id": "dette",
@@ -553,44 +553,32 @@
       "decimales": 4,
       "genre": "niveau",
       "nature": "quotidien officiel",
-      "valeur": 1.0704,
-      "date_valeur": "2026-12-18",
-      "recupere_le": "2026-12-18T19:02:55.552Z",
+      "valeur": 1.0707,
+      "date_valeur": "2026-12-21",
+      "recupere_le": "2026-12-21T22:08:17.898Z",
       "variations": {
         "precedente": {
-          "depuis": "2026-12-17",
-          "absolue": -0.0007,
-          "relative": -0.0654
+          "depuis": "2026-12-18",
+          "absolue": 0.0003,
+          "relative": 0.028
         },
         "un_mois": {
-          "depuis": "2026-11-18",
-          "absolue": -0.0264,
-          "relative": -2.407
+          "depuis": "2026-11-20",
+          "absolue": -0.0283,
+          "relative": -2.5751
         },
         "debut_annee": {
           "depuis": "2025-12-31",
-          "absolue": -0.1046,
-          "relative": -8.9021
+          "absolue": -0.1043,
+          "relative": -8.8766
         },
         "un_an": {
-          "depuis": "2025-12-18",
-          "absolue": -0.1015,
-          "relative": -8.6611
+          "depuis": "2025-12-19",
+          "absolue": -0.1005,
+          "relative": -8.5809
         }
       },
       "historique": [
-        [
-          "2024-12-18",
-          1.0496
-        ],
-        [
-          "2024-12-19",
-          1.0395
-        ],
-        [
-          "2024-12-20",
-          1.039
-        ],
         [
           "2024-12-23",
           1.0393
@@ -2622,6 +2610,10 @@
         [
           "2026-12-18",
           1.0704
+        ],
+        [
+          "2026-12-21",
+          1.0707
         ]
       ],
       "complements": [],
@@ -2640,13 +2632,13 @@
         "tolerance_jours_ouvres": 1
       },
       "prochaine_publication": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "heure": "16:15",
         "estimee": true
       },
-      "derniere_tentative": "2026-12-21T17:39:34.319Z",
-      "derniere_reussite": "2026-12-18T19:02:55.552Z",
-      "derniere_erreur": "bce-eur-usd : délai dépassé (20 s)",
+      "derniere_tentative": "2026-12-21T22:08:17.898Z",
+      "derniere_reussite": "2026-12-21T22:08:17.898Z",
+      "derniere_erreur": null,
       "remarque": null,
       "journal": [
         {
@@ -2723,7 +2715,7 @@
         },
         {
           "date": "2026-12-21",
-          "etat": "erreur"
+          "etat": "ok"
         }
       ]
     },
