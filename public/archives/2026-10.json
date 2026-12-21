@@ -2,6 +2,839 @@
   "mois": "2026-10",
   "articles": [
     {
+      "id": "5d43db648946b720",
+      "titre": "TVA - Mise à jour des commentaires relatifs aux taux réduits applicables aux opérations d’accession sociale à la propriété (loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024, art. 86 ; loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 95) - Rescrit",
+      "source": "BOFiP-Impôts — Actualités",
+      "source_id": "bofip-actualites",
+      "url": "https://bofip.impots.gouv.fr/bofip/14376-PGP.html/ACTU-2024-00177",
+      "date": "2026-10-21",
+      "theme": "Fiscal et comptable",
+      "resume": "TVA - Mise à jour des commentaires relatifs aux taux réduits applicables aux opérations d’accession sociale à la propriété (loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024, art. 86 ; loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 95) - Rescrit (identifiant juridique…",
+      "importance": 4,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "doctrine",
+      "origine": "flux",
+      "collecte_le": "2026-10-26",
+      "score": 8,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "tva",
+            "poids": 3
+          },
+          {
+            "mot": "rescrit",
+            "poids": 3
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 2,
+        "bonus_fraicheur": 0,
+        "score": 8
+      }
+    },
+    {
+      "id": "3c2065226bc62339",
+      "titre": "Taux réduit de TVA sur les matériaux réutilisables de chantiers - texte N° 40",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-040.html",
+      "date": "2026-10-21",
+      "theme": "Fiscal et comptable",
+      "resume": "Proposition de loi visant à appliquer un taux réduit de taxe sur la valeur ajoutée aux matériaux réutilisables de chantiers : texte N° 40 de M. Stéphane DEMILLY, déposé au Sénat le 13 octobre 2026",
+      "importance": 4,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-21",
+      "score": 6,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "tva",
+            "poids": 3
+          },
+          {
+            "mot": "taxe sur la valeur ajoutée",
+            "poids": 3
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 6
+      }
+    },
+    {
+      "id": "98bf1b2a019bb837",
+      "titre": "TVA - Mise à jour des commentaires relatifs aux livraisons et livraisons à soi-même de locaux directement destinés ou mis à la disposition de certaines structures du secteur social et médico-social",
+      "source": "BOFiP-Impôts — Actualités",
+      "source_id": "bofip-actualites",
+      "url": "https://bofip.impots.gouv.fr/bofip/14712-PGP.html/ACTU-2025-00108",
+      "date": "2026-10-21",
+      "theme": "Fiscal et comptable",
+      "resume": "TVA - Mise à jour des commentaires relatifs aux livraisons et livraisons à soi-même de locaux directement destinés ou mis à la disposition de certaines structures du secteur social et médico-social (identifiant juridique ACTU-2025-00108; publié le 21/10/2026)",
+      "importance": 3,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "doctrine",
+      "origine": "flux",
+      "collecte_le": "2026-10-26",
+      "score": 5,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "tva",
+            "poids": 3
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 2,
+        "bonus_fraicheur": 0,
+        "score": 5
+      }
+    },
+    {
+      "id": "990c727079eae8c4",
+      "titre": "N° 3377 - Proposition de loi organique de M. Nicolas Tryzna visant à garantir un pouvoir de décision fiscale aux collectivités territoriales",
+      "source": "Assemblée nationale — Publications parlementaires",
+      "source_id": "an-documents",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3377.asp",
+      "date": "2026-10-21",
+      "theme": "Fiscal et comptable",
+      "resume": null,
+      "importance": 2,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-22",
+      "score": 2,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "fiscal",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 2
+      }
+    },
+    {
+      "id": "019c2ffd7ec331d4",
+      "titre": "N° 3379 annexe 0 - Rapport sur la proposition de loi de Mme Gabrielle Cathala et plusieurs de ses collègues visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (3168).",
+      "source": "Assemblée nationale — Publications parlementaires",
+      "source_id": "an-documents",
+      "url": "https://www.assemblee-nationale.fr/17/ta-commission/r3379-a0.asp",
+      "date": "2026-10-21",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 2,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-22",
+      "score": 2,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "sécurité sociale",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 2
+      },
+      "autres_sources": [
+        {
+          "source": "Assemblée nationale — Commission des affaires sociales",
+          "url": "https://www.assemblee-nationale.fr/17/rapports/r3379.asp",
+          "titre": "N° 3379 rapport - Rapport de Mme Gabrielle Cathala sur la proposition de loi de Mme Gabrielle Cathala et plusieurs de ses collègues visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (3168)."
+        }
+      ]
+    },
+    {
+      "id": "f72f78120ba7e5a8",
+      "titre": "Accord France - Inde - Texte de la commission n° 82",
+      "source": "Sénat — Économie et finances, fiscalité",
+      "source_id": "senat-fiscalite",
+      "url": "https://www.senat.fr/leg/pjl26-082.html",
+      "date": "2026-10-21",
+      "theme": "Fiscal et comptable",
+      "resume": "Texte",
+      "importance": 1,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-22",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "61a69db9d1926045",
+      "titre": "Accords multilatéraux concernant l'échange automatique de renseignements - Texte de la commission n° 84",
+      "source": "Sénat — Économie et finances, fiscalité",
+      "source_id": "senat-fiscalite",
+      "url": "https://www.senat.fr/leg/pjl26-084.html",
+      "date": "2026-10-21",
+      "theme": "Fiscal et comptable",
+      "resume": "Texte",
+      "importance": 1,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-22",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      },
+      "autres_sources": [
+        {
+          "source": "Sénat — Derniers rapports",
+          "url": "https://www.senat.fr/rap/l26-083/l26-083.html",
+          "titre": "Accords multilatéraux concernant l'échange automatique de renseignements - rapport n° 83"
+        }
+      ]
+    },
+    {
+      "id": "fd409955a6d53675",
+      "titre": "Amendes de police liées aux incivilités - texte N° 41",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-041.html",
+      "date": "2026-10-21",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à reverser aux communes le produit des amendes de police liées aux incivilités : texte N° 41 de M. Stéphane DEMILLY, déposé au Sénat le 13 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-21",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "24d8790abcd928f4",
+      "titre": "L'avenir du maintien de l'ordre : 30 propositions pour reprendre le contrôle - rapport d'information n° 78",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/notice-rapport/2026/r26-078-notice.html",
+      "date": "2026-10-21",
+      "theme": "Loi de finances",
+      "resume": "Rapport d'information n° 78 de MM. David MARGUERITTE et Olivier BITZ, fait au nom de la commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d'administration générale : L'avenir du maintien de l'ordre : 30 propositions pour reprendre le contrôle (19…",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-22",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "404b6247310e3600",
+      "titre": "Le Conseil d'État participe à un séminaire avec le Conseil d'État belge",
+      "source": "Conseil d'État — Actualités",
+      "source_id": "ce-actualites",
+      "url": "https://www.conseil-etat.fr/actualites/le-conseil-d-etat-participe-a-un-seminaire-avec-le-conseil-d-etat-belge",
+      "date": "2026-10-21",
+      "theme": "Fiscal et comptable",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": null,
+      "origine": "flux",
+      "collecte_le": "2026-10-23",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "a5b5755892d0ac7a",
+      "titre": "N° 3384 rapport - Rapport de Mme Mathilde Panot sur la proposition de loi de Mme Mathilde Panot et plusieurs de ses collègues d'urgence visant à rétablir l'interdiction de l'acétamipride et du flupyradifurone pour garantir la protection de la santé humaine, de la biodiversité, de l'environnement et notre souveraineté alimentaire (3172).",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/rapports/r3384.asp",
+      "date": "2026-10-21",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-28",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "b872f423d98c9a68",
+      "titre": "Protection des enfants - avis n° 79",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/a26-079/a26-079.html",
+      "date": "2026-10-21",
+      "theme": "Loi de finances",
+      "resume": "Avis n° 79 de M. Jean SOL et Mme Brigitte BOURGUIGNON, fait au nom de la commission des affaires sociales, sur le projet de loi relatif à la protection des enfants (20 octobre 2026)",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-22",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "f5cf5d4aae08a390",
+      "titre": "Transparence de la représentation d'intérêts - texte N° 24",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-024.html",
+      "date": "2026-10-21",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi renforçant la transparence de la représentation d'intérêts, au service du débat démocratique : texte N° 24 de M. Arnaud BAZIN, déposé au Sénat le 12 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-21",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "669945a7e28d159f",
+      "titre": "N° 3345 tome III - Rapport de M. Thibault Bazin, Mme Danielle Simonnet, Mme Christine Loir, Mme Sandrine Runel et M. Louis Boyard sur le projet de loi de financement de la sécurité sociale pour 2027 (n°3211).",
+      "source": "Assemblée nationale — Publications parlementaires",
+      "source_id": "an-documents",
+      "url": "https://www.assemblee-nationale.fr/17/rapports/r3345-tIII.asp",
+      "date": "2026-10-20",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 4,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-20",
+      "score": 8,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "financement de la sécurité sociale",
+            "poids": 6
+          },
+          {
+            "mot": "sécurité sociale",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 8
+      }
+    },
+    {
+      "id": "675fa354eac63d24",
+      "titre": "N° 3354 rapport d'information - Rapport d'information de Mme Agnès Firmin Le Bodo et Mme Karine Lebon déposé par la délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes sur le projet de loi de financement de la Sécurité sociale pour 2027",
+      "source": "Assemblée nationale — Publications parlementaires",
+      "source_id": "an-documents",
+      "url": "https://www.assemblee-nationale.fr/17/rap-info/i3354.asp",
+      "date": "2026-10-20",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 4,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-21",
+      "score": 8,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "financement de la sécurité sociale",
+            "poids": 6
+          },
+          {
+            "mot": "sécurité sociale",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 8
+      }
+    },
+    {
+      "id": "56fee2258c167625",
+      "titre": "N° 3356 - Proposition de loi de M. Yannick Favennec-Bécot visant à renforcer la reconnaissance de l'engagement des sapeurs-pompiers volontaires dans le calcul de leurs droits à la retraite",
+      "source": "Assemblée nationale — Commission des affaires sociales",
+      "source_id": "an-commission-affaires-sociales",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3356.asp",
+      "date": "2026-10-20",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 2,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-21",
+      "score": 2,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "retraite",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 2
+      }
+    },
+    {
+      "id": "85776a0e68346c6c",
+      "titre": "N° 3363 - Proposition de loi de M. Jean-Luc Warsmann visant à sécuriser les budgets publics de restauration scolaire et de périscolaires par le prélèvement sur les prestations familiales",
+      "source": "Assemblée nationale — Commission des affaires sociales",
+      "source_id": "an-commission-affaires-sociales",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3363.asp",
+      "date": "2026-10-20",
+      "theme": "Loi de finances",
+      "resume": null,
+      "importance": 2,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-21",
+      "score": 1,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "budget",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 1
+      }
+    },
+    {
+      "id": "c3c2ce4aa5c356a1",
+      "titre": "N° 3297 - Proposition de loi, adoptée par le Sénat, visant à accélérer le développement de la médecine nucléaire thérapeutique en oncologie",
+      "source": "Assemblée nationale — Commission des affaires sociales",
+      "source_id": "an-commission-affaires-sociales",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3297.asp",
+      "date": "2026-10-20",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-21",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "02866ad9565e219a",
+      "titre": "N° 3298 - Proposition de loi, adoptée par le Sénat, révisant le dispositif des stocks de sécurité des médicaments",
+      "source": "Assemblée nationale — Commission des affaires sociales",
+      "source_id": "an-commission-affaires-sociales",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3298.asp",
+      "date": "2026-10-20",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-21",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "8a59259088660e74",
+      "titre": "N° 3360 - Proposition de loi de Mme Nadège Abomangoli visant à améliorer la prévention, la détection, la reconnaissance et la prise en charge du Covid long",
+      "source": "Assemblée nationale — Commission des affaires sociales",
+      "source_id": "an-commission-affaires-sociales",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3360.asp",
+      "date": "2026-10-20",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-21",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "5ef1e2b0501cdea5",
+      "titre": "N° 3364 - Proposition de loi de M. Jean-Luc Warsmann visant à la création d'un certificat de constructibilité familiale",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3364.asp",
+      "date": "2026-10-20",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-21",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "49b18b9b76329002",
+      "titre": "N° 3370 - Proposition de loi de M. Jean-Luc Warsmann visant à renforcer l'attractivité de nos territoires par la rénovation du patrimoine bâti",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3370.asp",
+      "date": "2026-10-20",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-21",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "fbaf0cbe68a293b0",
+      "titre": "N° 3373 - Proposition de loi de M. Boris Tavernier visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3373.asp",
+      "date": "2026-10-20",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-21",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "41f6a32e5caab5c5",
+      "titre": "N° 3374 - Proposition de loi de M. Tristan Lahais visant à faire contribuer davantage les héritiers les plus fortunés",
+      "source": "Assemblée nationale — Commission des finances",
+      "source_id": "an-commission-finances",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3374.asp",
+      "date": "2026-10-20",
+      "theme": "Loi de finances",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-21",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "cf7d4e5bfb9b9451",
+      "titre": "N° 3376 - Proposition de loi de Mme Louise Morel visant à instaurer une négociation obligatoire sur la situation des parents isolés",
+      "source": "Assemblée nationale — Commission des affaires sociales",
+      "source_id": "an-commission-affaires-sociales",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3376.asp",
+      "date": "2026-10-20",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-21",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "022fd55b5587e598",
+      "titre": "Reconnaître une politique nationale d'adaptation au changement climatique - Texte n° 10",
+      "source": "Sénat — Économie et finances, fiscalité",
+      "source_id": "senat-fiscalite",
+      "url": "https://www.senat.fr/leg/tas26-010.html",
+      "date": "2026-10-20",
+      "theme": "Fiscal et comptable",
+      "resume": "Texte",
+      "importance": 1,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-21",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "4baac1b8b2513a56",
+      "titre": "Garantir une meilleure protection de la biodiversité forestière - texte N° 52",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-052.html",
+      "date": "2026-10-19",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à garantir une meilleure protection de la biodiversité forestière : texte N° 52 de M. Michaël WEBER et plusieurs de ses collègues, déposé au Sénat le 14 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-20",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "17fde9ba631f8098",
+      "titre": "Originalité de l'oeuvre - texte N° 58",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-058.html",
+      "date": "2026-10-19",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi portant réforme de la preuve de l'originalité de l'oeuvre : texte N° 58 de Mme Sylvie ROBERT, déposé au Sénat le 14 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-20",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "3340148dd81ed868",
+      "titre": "Ratification de l'accord de passation conjointe de marché - Texte n° 9",
+      "source": "Sénat — Économie et finances, fiscalité",
+      "source_id": "senat-fiscalite",
+      "url": "https://www.senat.fr/leg/tas26-009.html",
+      "date": "2026-10-19",
+      "theme": "Fiscal et comptable",
+      "resume": "Texte",
+      "importance": 1,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-20",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "02c55a336c421666",
+      "titre": "Un mois, deux juridictions : la cour administrative d’appel et le tribunal administratif de Nantes",
+      "source": "Conseil d'État — Actualités",
+      "source_id": "ce-actualites",
+      "url": "https://www.conseil-etat.fr/actualites/un-mois-deux-juridictions-la-cour-administrative-d-appel-et-le-tribunal-administratif-de-nantes2",
+      "date": "2026-10-19",
+      "theme": "Fiscal et comptable",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": null,
+      "origine": "flux",
+      "collecte_le": "2026-10-20",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
       "id": "921daf8d2804396c",
       "titre": "Diverses dispositions relatives au secteur nucléaire - texte N° 72",
       "source": "Sénat — Derniers textes",
