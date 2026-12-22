@@ -2,6 +2,219 @@
   "mois": "2026-10",
   "articles": [
     {
+      "id": "925558ed73ce7656",
+      "titre": "N° 3394 tome VI - Avis de M. Julien Limongi sur le projet de loi de finances pour 2027 (n°3210).",
+      "source": "Assemblée nationale — Publications parlementaires",
+      "source_id": "an-documents",
+      "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3394-tVI.asp",
+      "date": "2026-10-22",
+      "theme": "Loi de finances",
+      "resume": null,
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-23",
+      "score": 11,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 11
+      },
+      "autres_sources": [
+        {
+          "source": "Assemblée nationale — Commission des finances",
+          "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3394-tV.asp",
+          "titre": "N° 3394 tome V - Avis de M. Yannick Chenevard sur le projet de loi de finances pour 2027 (n°3210)."
+        },
+        {
+          "source": "Assemblée nationale — Commission des finances",
+          "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3394-tI.asp",
+          "titre": "N° 3394 tome I - Avis de M. Laurent Jacobelli sur le projet de loi de finances pour 2027 (n°3210)."
+        },
+        {
+          "source": "Assemblée nationale — Commission des finances",
+          "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3394-tII.asp",
+          "titre": "N° 3394 tome II - Avis de Mme Isabelle Rauch sur le projet de loi de finances pour 2027 (n°3210)."
+        }
+      ]
+    },
+    {
+      "id": "227dcd3eef5baebf",
+      "titre": "N° 3394 tome VIII - Avis de Mme Anne-Laure Blin sur le projet de loi de finances pour 2027 (n°3210).",
+      "source": "Assemblée nationale — Publications parlementaires",
+      "source_id": "an-documents",
+      "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3394-tVIII.asp",
+      "date": "2026-10-22",
+      "theme": "Loi de finances",
+      "resume": null,
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-23",
+      "score": 11,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 11
+      },
+      "autres_sources": [
+        {
+          "source": "Assemblée nationale — Commission des finances",
+          "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3394-tIII.asp",
+          "titre": "N° 3394 tome III - Avis de M. Bastien Lachaud sur le projet de loi de finances pour 2027 (n°3210)."
+        },
+        {
+          "source": "Assemblée nationale — Commission des finances",
+          "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3394-tIV.asp",
+          "titre": "N° 3394 tome IV - Avis de Mme Anna Pic sur le projet de loi de finances pour 2027 (n°3210)."
+        }
+      ]
+    },
+    {
+      "id": "d2b76505e2d80935",
+      "titre": "N° 3389 rapport - Rapport de Mme Aurélie Trouvé sur la proposition de loi de Mme Aurélie Trouvé et plusieurs de ses collègues visant un contrôle réel des investissements étrangers en France (3177).",
+      "source": "Assemblée nationale — Commission des finances",
+      "source_id": "an-commission-finances",
+      "url": "https://www.assemblee-nationale.fr/17/rapports/r3389.asp",
+      "date": "2026-10-22",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 2,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-23",
+      "score": 1,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "investissement",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 1
+      }
+    },
+    {
+      "id": "211ed839119e870c",
+      "titre": "N° 3351 - Proposition de loi, modifiée par le Sénat, pour l'égalité d'accès aux soins des Ultramarins sur l'ensemble du territoire national",
+      "source": "Assemblée nationale — Commission des affaires sociales",
+      "source_id": "an-commission-affaires-sociales",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3351.asp",
+      "date": "2026-10-22",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-23",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "53fdd5e4be215890",
+      "titre": "Protection des enfants - texte de la commission N° 89",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/pjl26-089.html",
+      "date": "2026-10-22",
+      "theme": "Loi de finances",
+      "resume": "Projet de loi relatif à la protection des enfants : texte de la commission N° 89 déposé le 21 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-23",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "33f2d9648501ad79",
+      "titre": "Réparation des dommages résultant de dégradations commises dans l'espace public - texte de la commission N° 87",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/pjl26-087.html",
+      "date": "2026-10-22",
+      "theme": "Loi de finances",
+      "resume": "Projet de loi relatif à la réparation des dommages résultant de violences ou de dégradations commises dans l'espace public et au recouvrement des dommages et intérêts : texte de la commission N° 87 déposé le 21 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-22",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      },
+      "autres_sources": [
+        {
+          "source": "Sénat — Derniers rapports",
+          "url": "https://www.senat.fr/rap/l26-086/l26-086.html",
+          "titre": "Réparation des dommages résultant de dégradations commises dans l'espace public - rapport n° 86"
+        }
+      ]
+    },
+    {
       "id": "5d43db648946b720",
       "titre": "TVA - Mise à jour des commentaires relatifs aux taux réduits applicables aux opérations d’accession sociale à la propriété (loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024, art. 86 ; loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 95) - Rescrit",
       "source": "BOFiP-Impôts — Actualités",

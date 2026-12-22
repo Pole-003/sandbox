@@ -1,7 +1,93 @@
 {
   "version": 1,
-  "genere_le": "2026-12-21T13:22:05.740Z",
+  "genere_le": "2026-12-22T12:52:32.626Z",
   "articles": [
+    {
+      "id": "8c791c744de8d9d9",
+      "titre": "Élection du président de la République - texte N° 288",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-288.html",
+      "date": "2026-12-22",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi organique visant à moderniser les modalités de vote à l'élection du président de la République : texte N° 288 de M. Éric KERROUCHE, déposé au Sénat le 17 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-22",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "d41acae1274ff0a5",
+      "titre": "CF - Majorations, amendes et intérêts de retard applicables aux impositions supplémentaires résultant des déclarations rectificatives déposées auprès du guichet de mise en conformité fiscale - Rescrit - Publication urgente",
+      "source": "BOFiP-Impôts — Actualités",
+      "source_id": "bofip-actualites",
+      "url": "https://bofip.impots.gouv.fr/bofip/15263-PGP.html/ACTU-2026-00193",
+      "date": "2026-12-21",
+      "theme": "Fiscal et comptable",
+      "resume": "CF - Majorations, amendes et intérêts de retard applicables aux impositions supplémentaires résultant des déclarations rectificatives déposées auprès du guichet de mise en conformité fiscale - Rescrit - Publication urgente (identifiant juridique ACTU-2026-00193; publié le 21/12/2026)",
+      "importance": 4,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "doctrine",
+      "origine": "flux",
+      "collecte_le": "2026-12-22",
+      "score": 9,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "fiscal",
+            "poids": 2
+          },
+          {
+            "mot": "rescrit",
+            "poids": 3
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 2,
+        "bonus_fraicheur": 2,
+        "score": 7
+      }
+    },
+    {
+      "id": "1a42e0a77c769998",
+      "titre": "Financement de la rénovation énergétique par les économies d'énergie - texte N° 268",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-268.html",
+      "date": "2026-12-21",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie : texte N° 268 transmis au Sénat le 10 décembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-22",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
     {
       "id": "d8e8623342cd1362",
       "titre": "Relance et décentralisation du logement - texte N° 287",
@@ -29,6 +115,58 @@
       }
     },
     {
+      "id": "b50de0f2764247d2",
+      "titre": "Révision post-2030 du marché carbone européen - texte N° 264",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppr26-264.html",
+      "date": "2026-12-21",
+      "theme": "Loi de finances",
+      "resume": "Proposition de résolution sur la proposition de directive du Parlement européen et du Conseil modifiant les directives 2003/87/CE, 2003/87/CE, la décision (UE) 2015/1814 et les règlements (UE) 2015/757 et (UE) 2023/1805 : texte N° 264 de Mme Brigitte DEVÉSA et M. Michaël WEBER, déposé au Sénat le…",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-22",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "ec9f7a54cd61573b",
+      "titre": "Texte adopté n° 402 - Proposition de loi, adoptée, par l'Assemblée nationale, visant à faciliter le financement de la rénovation énergétique par les économies d'énergie",
+      "source": "Assemblée nationale — Commission des finances",
+      "source_id": "an-commission-finances",
+      "url": "https://www.assemblee-nationale.fr/17/ta/ta0402.asp",
+      "date": "2026-12-21",
+      "theme": "Loi de finances",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-22",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
       "id": "adbc60daf6428b42",
       "titre": "Projet de loi de finances de fin de gestion pour 2026 - Texte n° 39",
       "source": "Sénat — Thème Budget",
@@ -45,7 +183,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-21",
-      "score": 12,
+      "score": 11,
       "pourquoi": {
         "mots": [
           {
@@ -59,7 +197,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 11
       }
     },
@@ -80,12 +218,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-21",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -106,12 +244,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-21",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -131,12 +269,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-21",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -157,12 +295,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-21",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -183,12 +321,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-21",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -792,6 +930,31 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-21",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "f65be17d1a142c7d",
+      "titre": "N° 3656 rapport - Rapport de Mme Anne-Cécile Violland sur la proposition de loi de Mme Anne-Cécile Violland et plusieurs de ses collègues visant à reconnaître l'approche « Une seule santé » (3518).",
+      "source": "Assemblée nationale — Commission des affaires sociales",
+      "source_id": "an-commission-affaires-sociales",
+      "url": "https://www.assemblee-nationale.fr/17/rapports/r3656.asp",
+      "date": "2026-12-16",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-22",
       "score": 0,
       "pourquoi": {
         "mots": [],
@@ -8632,7 +8795,7 @@
         {
           "source": "Sénat — Dossier législatif du PLF",
           "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
-          "titre": "PLF 2027 : nouvelle étape au Sénat — lecture définitive - Assemblée nationale"
+          "titre": "PLF 2027 : nouvelle étape au Sénat — Conseil constitutionnel"
         }
       ]
     },
@@ -10445,7 +10608,7 @@
         {
           "source": "Sénat — Dossier législatif du PLFSS",
           "url": "https://www.senat.fr/dossier-legislatif/plfss2027.html",
-          "titre": "PLFSS 2027 : nouvelle étape au Sénat — lecture définitive - Assemblée nationale"
+          "titre": "PLFSS 2027 : nouvelle étape au Sénat — Conseil constitutionnel"
         }
       ]
     },
@@ -12104,219 +12267,6 @@
         "bonus_fraicheur": 0,
         "score": 0
       }
-    },
-    {
-      "id": "925558ed73ce7656",
-      "titre": "N° 3394 tome VI - Avis de M. Julien Limongi sur le projet de loi de finances pour 2027 (n°3210).",
-      "source": "Assemblée nationale — Publications parlementaires",
-      "source_id": "an-documents",
-      "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3394-tVI.asp",
-      "date": "2026-10-22",
-      "theme": "Loi de finances",
-      "resume": null,
-      "importance": 5,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-23",
-      "score": 11,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "projet de loi de finances",
-            "poids": 6
-          },
-          {
-            "mot": "loi de finances",
-            "poids": 5
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 11
-      },
-      "autres_sources": [
-        {
-          "source": "Assemblée nationale — Commission des finances",
-          "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3394-tV.asp",
-          "titre": "N° 3394 tome V - Avis de M. Yannick Chenevard sur le projet de loi de finances pour 2027 (n°3210)."
-        },
-        {
-          "source": "Assemblée nationale — Commission des finances",
-          "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3394-tI.asp",
-          "titre": "N° 3394 tome I - Avis de M. Laurent Jacobelli sur le projet de loi de finances pour 2027 (n°3210)."
-        },
-        {
-          "source": "Assemblée nationale — Commission des finances",
-          "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3394-tII.asp",
-          "titre": "N° 3394 tome II - Avis de Mme Isabelle Rauch sur le projet de loi de finances pour 2027 (n°3210)."
-        }
-      ]
-    },
-    {
-      "id": "227dcd3eef5baebf",
-      "titre": "N° 3394 tome VIII - Avis de Mme Anne-Laure Blin sur le projet de loi de finances pour 2027 (n°3210).",
-      "source": "Assemblée nationale — Publications parlementaires",
-      "source_id": "an-documents",
-      "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3394-tVIII.asp",
-      "date": "2026-10-22",
-      "theme": "Loi de finances",
-      "resume": null,
-      "importance": 5,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-23",
-      "score": 11,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "projet de loi de finances",
-            "poids": 6
-          },
-          {
-            "mot": "loi de finances",
-            "poids": 5
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 11
-      },
-      "autres_sources": [
-        {
-          "source": "Assemblée nationale — Commission des finances",
-          "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3394-tIII.asp",
-          "titre": "N° 3394 tome III - Avis de M. Bastien Lachaud sur le projet de loi de finances pour 2027 (n°3210)."
-        },
-        {
-          "source": "Assemblée nationale — Commission des finances",
-          "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3394-tIV.asp",
-          "titre": "N° 3394 tome IV - Avis de Mme Anna Pic sur le projet de loi de finances pour 2027 (n°3210)."
-        }
-      ]
-    },
-    {
-      "id": "d2b76505e2d80935",
-      "titre": "N° 3389 rapport - Rapport de Mme Aurélie Trouvé sur la proposition de loi de Mme Aurélie Trouvé et plusieurs de ses collègues visant un contrôle réel des investissements étrangers en France (3177).",
-      "source": "Assemblée nationale — Commission des finances",
-      "source_id": "an-commission-finances",
-      "url": "https://www.assemblee-nationale.fr/17/rapports/r3389.asp",
-      "date": "2026-10-22",
-      "theme": "Économie et statistiques",
-      "resume": null,
-      "importance": 2,
-      "public": [
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-23",
-      "score": 1,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "investissement",
-            "poids": 1
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 1
-      }
-    },
-    {
-      "id": "211ed839119e870c",
-      "titre": "N° 3351 - Proposition de loi, modifiée par le Sénat, pour l'égalité d'accès aux soins des Ultramarins sur l'ensemble du territoire national",
-      "source": "Assemblée nationale — Commission des affaires sociales",
-      "source_id": "an-commission-affaires-sociales",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3351.asp",
-      "date": "2026-10-22",
-      "theme": "Sécurité sociale",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Social / paie"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-23",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "53fdd5e4be215890",
-      "titre": "Protection des enfants - texte de la commission N° 89",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/pjl26-089.html",
-      "date": "2026-10-22",
-      "theme": "Loi de finances",
-      "resume": "Projet de loi relatif à la protection des enfants : texte de la commission N° 89 déposé le 21 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-23",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "33f2d9648501ad79",
-      "titre": "Réparation des dommages résultant de dégradations commises dans l'espace public - texte de la commission N° 87",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/pjl26-087.html",
-      "date": "2026-10-22",
-      "theme": "Loi de finances",
-      "resume": "Projet de loi relatif à la réparation des dommages résultant de violences ou de dégradations commises dans l'espace public et au recouvrement des dommages et intérêts : texte de la commission N° 87 déposé le 21 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-22",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      },
-      "autres_sources": [
-        {
-          "source": "Sénat — Derniers rapports",
-          "url": "https://www.senat.fr/rap/l26-086/l26-086.html",
-          "titre": "Réparation des dommages résultant de dégradations commises dans l'espace public - rapport n° 86"
-        }
-      ]
     }
   ],
   "indicateurs": [
@@ -12328,7 +12278,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011812232",
       "date_publication": "2026-12-11",
-      "collecte_le": "2026-12-21"
+      "collecte_le": "2026-12-22"
     },
     {
       "source_id": "insee-bdm",
@@ -12338,7 +12288,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011794844",
       "date_publication": "2026-11-27",
-      "collecte_le": "2026-12-21"
+      "collecte_le": "2026-12-22"
     },
     {
       "source_id": "insee-bdm",
@@ -12348,7 +12298,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
       "date_publication": "2026-11-10",
-      "collecte_le": "2026-12-21"
+      "collecte_le": "2026-12-22"
     },
     {
       "source_id": "insee-bdm",
@@ -12358,7 +12308,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001565530",
       "date_publication": "2026-12-17",
-      "collecte_le": "2026-12-21"
+      "collecte_le": "2026-12-22"
     },
     {
       "source_id": "insee-bdm",
@@ -12368,53 +12318,53 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/010755537",
       "date_publication": "2026-12-18",
-      "collecte_le": "2026-12-21"
+      "collecte_le": "2026-12-22"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Créations d’entreprises en Ille-et-Vilaine",
       "valeur": "143 annonces",
-      "periode": "du 14/12/2026 au 20/12/2026",
+      "periode": "du 15/12/2026 au 21/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-20",
-      "collecte_le": "2026-12-21"
+      "date_publication": "2026-12-21",
+      "collecte_le": "2026-12-22"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Procédures collectives en Ille-et-Vilaine",
       "valeur": "45 annonces",
-      "periode": "du 14/12/2026 au 20/12/2026",
+      "periode": "du 15/12/2026 au 21/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-20",
-      "collecte_le": "2026-12-21"
+      "date_publication": "2026-12-21",
+      "collecte_le": "2026-12-22"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Ventes et cessions de fonds en Ille-et-Vilaine",
       "valeur": "16 annonces",
-      "periode": "du 14/12/2026 au 20/12/2026",
+      "periode": "du 15/12/2026 au 21/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-20",
-      "collecte_le": "2026-12-21"
+      "date_publication": "2026-12-21",
+      "collecte_le": "2026-12-22"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Radiations en Ille-et-Vilaine",
       "valeur": "174 annonces",
-      "periode": "du 14/12/2026 au 20/12/2026",
+      "periode": "du 15/12/2026 au 21/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-20",
-      "collecte_le": "2026-12-21"
+      "date_publication": "2026-12-21",
+      "collecte_le": "2026-12-22"
     }
   ],
   "suivi": {
     "plf": {
       "texte": "PLF 2027",
-      "etape_actuelle": "Lecture définitive à l'Assemblée nationale",
+      "etape_actuelle": "Conseil constitutionnel",
       "etapes": [
         {
           "libelle": "Dépôt à l'Assemblée nationale",
@@ -12449,12 +12399,12 @@
         {
           "libelle": "Lecture définitive à l'Assemblée nationale",
           "date": "2026-12-16",
-          "statut": "en_cours"
+          "statut": "fait"
         },
         {
           "libelle": "Conseil constitutionnel",
-          "date": null,
-          "statut": "a_venir"
+          "date": "2026-12-21",
+          "statut": "en_cours"
         },
         {
           "libelle": "Promulgation",
@@ -12463,7 +12413,7 @@
         }
       ],
       "prochaine_echeance": {
-        "libelle": "Conseil constitutionnel",
+        "libelle": "Promulgation",
         "date": null
       },
       "delais": [
@@ -12480,7 +12430,7 @@
       ],
       "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
-      "mis_a_jour_le": "2026-12-21",
+      "mis_a_jour_le": "2026-12-22",
       "mesures": {
         "libelle": "Projet de loi n° 3210 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi",
@@ -13728,7 +13678,7 @@
     },
     "plfss": {
       "texte": "PLFSS 2027",
-      "etape_actuelle": "Lecture définitive à l'Assemblée nationale",
+      "etape_actuelle": "Conseil constitutionnel",
       "etapes": [
         {
           "libelle": "Dépôt à l'Assemblée nationale",
@@ -13763,12 +13713,12 @@
         {
           "libelle": "Lecture définitive à l'Assemblée nationale",
           "date": "2026-12-16",
-          "statut": "en_cours"
+          "statut": "fait"
         },
         {
           "libelle": "Conseil constitutionnel",
-          "date": null,
-          "statut": "a_venir"
+          "date": "2026-12-21",
+          "statut": "en_cours"
         },
         {
           "libelle": "Promulgation",
@@ -13777,7 +13727,7 @@
         }
       ],
       "prochaine_echeance": {
-        "libelle": "Conseil constitutionnel",
+        "libelle": "Promulgation",
         "date": null
       },
       "delais": [
@@ -13794,7 +13744,7 @@
       ],
       "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
-      "mis_a_jour_le": "2026-12-21",
+      "mis_a_jour_le": "2026-12-22",
       "mesures": {
         "libelle": "Projet de loi n° 3211 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3211_projet-loi",
