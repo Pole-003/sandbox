@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere_le": "2026-12-23T13:36:10.626Z",
+  "genere_le": "2026-12-23T15:35:05.114Z",
   "indicateurs": [
     {
       "id": "dette",
@@ -2640,15 +2640,11 @@
         "heure": "16:15",
         "estimee": true
       },
-      "derniere_tentative": "2026-12-22T20:53:45.450Z",
+      "derniere_tentative": "2026-12-23T15:35:05.114Z",
       "derniere_reussite": "2026-12-22T20:53:45.450Z",
-      "derniere_erreur": null,
+      "derniere_erreur": "bce-eur-usd : délai dépassé (20 s)",
       "remarque": null,
       "journal": [
-        {
-          "date": "2026-11-23",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-24",
           "etat": "ok"
@@ -2724,6 +2720,10 @@
         {
           "date": "2026-12-22",
           "etat": "ok"
+        },
+        {
+          "date": "2026-12-23",
+          "etat": "erreur"
         }
       ]
     },
