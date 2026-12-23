@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere_le": "2026-12-23T15:35:05.114Z",
+  "genere_le": "2026-12-23T20:00:25.469Z",
   "indicateurs": [
     {
       "id": "dette",
@@ -2640,7 +2640,7 @@
         "heure": "16:15",
         "estimee": true
       },
-      "derniere_tentative": "2026-12-23T15:35:05.114Z",
+      "derniere_tentative": "2026-12-23T20:00:25.469Z",
       "derniere_reussite": "2026-12-22T20:53:45.450Z",
       "derniere_erreur": "bce-eur-usd : délai dépassé (20 s)",
       "remarque": null,
@@ -2734,52 +2734,32 @@
       "decimales": 2,
       "genre": "niveau",
       "nature": "quotidien, publié chaque semaine",
-      "valeur": 83.33,
-      "date_valeur": "2026-12-15",
-      "recupere_le": "2026-12-16T22:14:37.268Z",
+      "valeur": 93.05,
+      "date_valeur": "2026-12-22",
+      "recupere_le": "2026-12-23T20:00:25.469Z",
       "variations": {
         "precedente": {
-          "depuis": "2026-12-14",
-          "absolue": -0.95,
-          "relative": -1.1272
+          "depuis": "2026-12-21",
+          "absolue": 1.04,
+          "relative": 1.1303
         },
         "un_mois": {
-          "depuis": "2026-11-13",
-          "absolue": -11.84,
-          "relative": -12.4409
+          "depuis": "2026-11-20",
+          "absolue": 0.29,
+          "relative": 0.3126
         },
         "debut_annee": {
           "depuis": "2025-12-31",
-          "absolue": 21.98,
-          "relative": 35.8272
+          "absolue": 31.7,
+          "relative": 51.6707
         },
         "un_an": {
-          "depuis": "2025-12-15",
-          "absolue": 21.78,
-          "relative": 35.3859
+          "depuis": "2025-12-22",
+          "absolue": 30.83,
+          "relative": 49.55
         }
       },
       "historique": [
-        [
-          "2024-12-16",
-          74.3
-        ],
-        [
-          "2024-12-17",
-          73.16
-        ],
-        [
-          "2024-12-18",
-          74.57
-        ],
-        [
-          "2024-12-19",
-          73.75
-        ],
-        [
-          "2024-12-20",
-          73.19
-        ],
         [
           "2024-12-23",
           72.12
@@ -4783,6 +4763,26 @@
         [
           "2026-12-15",
           83.33
+        ],
+        [
+          "2026-12-16",
+          85.39
+        ],
+        [
+          "2026-12-17",
+          92.59
+        ],
+        [
+          "2026-12-18",
+          90.39
+        ],
+        [
+          "2026-12-21",
+          92.01
+        ],
+        [
+          "2026-12-22",
+          93.05
         ]
       ],
       "complements": [],
@@ -4802,19 +4802,15 @@
         "tolerance_jours_ouvres": 2
       },
       "prochaine_publication": {
-        "date": "2026-12-23",
+        "date": "2026-12-30",
         "heure": "19:00",
         "estimee": true
       },
-      "derniere_tentative": "2026-12-16T22:14:37.268Z",
-      "derniere_reussite": "2026-12-16T22:14:37.268Z",
+      "derniere_tentative": "2026-12-23T20:00:25.469Z",
+      "derniere_reussite": "2026-12-23T20:00:25.469Z",
       "derniere_erreur": null,
       "remarque": null,
       "journal": [
-        {
-          "date": "2026-11-18",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-25",
           "etat": "ok"
@@ -4829,6 +4825,10 @@
         },
         {
           "date": "2026-12-16",
+          "etat": "ok"
+        },
+        {
+          "date": "2026-12-23",
           "etat": "ok"
         }
       ]
