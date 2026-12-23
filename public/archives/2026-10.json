@@ -2,6 +2,291 @@
   "mois": "2026-10",
   "articles": [
     {
+      "id": "e9d697aa9f11a086",
+      "titre": "N° 3279 tome IV - Avis de M. Christophe Naegelen sur le projet de loi de finances pour 2027 (n°3210).",
+      "source": "Assemblée nationale — Publications parlementaires",
+      "source_id": "an-documents",
+      "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3279-tIV.asp",
+      "date": "2026-10-23",
+      "theme": "Loi de finances",
+      "resume": null,
+      "importance": 5,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-26",
+      "score": 11,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "projet de loi de finances",
+            "poids": 6
+          },
+          {
+            "mot": "loi de finances",
+            "poids": 5
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 11
+      }
+    },
+    {
+      "id": "0208da080a749d6e",
+      "titre": "Texte adopté n° 358 - Projet de loi de financement de la sécurité sociale rejeté par l'Assemblée nationale, pour 2027",
+      "source": "Assemblée nationale — Publications parlementaires",
+      "source_id": "an-documents",
+      "url": "https://www.assemblee-nationale.fr/17/ta/ta0358.asp",
+      "date": "2026-10-23",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 4,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-26",
+      "score": 8,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "financement de la sécurité sociale",
+            "poids": 6
+          },
+          {
+            "mot": "sécurité sociale",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 8
+      }
+    },
+    {
+      "id": "9de75e61d285394d",
+      "titre": "Protéger nos enfants : 25 mesures pour mettre fin aux défaillances systémiques du périscolaire - rapport d'information n° 73",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/notice-rapport/2026/r26-073-notice.html",
+      "date": "2026-10-23",
+      "theme": "Économie et statistiques",
+      "resume": "Rapport d'information n° 73 de Mme Agnès EVREN, fait au nom de la commission de la culture, de l'éducation, de la communication et du sport : Protéger nos enfants : 25 mesures pour mettre fin aux défaillances systémiques du périscolaire (14 octobre 2026)",
+      "importance": 3,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-26",
+      "score": 4,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "défaillances",
+            "poids": 4
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 4
+      }
+    },
+    {
+      "id": "03d7c6c70797b37e",
+      "titre": "Accord de protection des investissements entre l'Union européenne et le Vietnam - rapport n° 90",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-090/l26-090.html",
+      "date": "2026-10-23",
+      "theme": "Économie et statistiques",
+      "resume": "Rapport n° 90 de M. Akli MELLOULI, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République…",
+      "importance": 2,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-23",
+      "score": 1,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "investissement",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 1
+      }
+    },
+    {
+      "id": "1411f932a4fe054e",
+      "titre": "Accord France - Inde - rapport n° 81",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-081/l26-081.html",
+      "date": "2026-10-23",
+      "theme": "Loi de finances",
+      "resume": "Rapport n° 81 de Mme Nathalie GOULET, fait au nom de la commission des finances, sur le projet de loi autorisant l'approbation de l'avenant à la convention entre le Gouvernement de la République française et le Gouvernement de la République de l'Inde du 29 septembre 1992 (21 octobre 2026)",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-26",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "3a8478429b89dfab",
+      "titre": "Emplois saisonniers des jeunes dans le milieu agricole - texte N° 29",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-029.html",
+      "date": "2026-10-23",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à faciliter les emplois saisonniers des jeunes dans le milieu agricole : texte N° 29 de M. Emmanuel CAPUS, déposé au Sénat le 12 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-26",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "08bd2a8de00d04c0",
+      "titre": "Lutte contre les violences sexuelles et intrafamiliales - texte N° 46",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-046.html",
+      "date": "2026-10-23",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales : texte N° 46 transmis au Sénat le 13 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-26",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "118fe1c803d84e36",
+      "titre": "Règlement européen sur la maîtrise des coûts de l'électricité - texte N° 93",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppr26-093.html",
+      "date": "2026-10-23",
+      "theme": "Loi de finances",
+      "resume": "Proposition de résolution afin d'assurer la maîtrise anticipative des factures d'électricité dans l'Union européenne en réduisant les coûts du système et en favorisant l'électrification et la numérisation : texte N° 93 de M. Daniel GREMILLET, déposé au Sénat le 22 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-26",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "1a28226132b7dd22",
+      "titre": "Règlement européen sur la maîtrise des coûts de l'électricité : Redevances de réseau et taxation de l'électricité : concilier ambition européenne et subsidiarité - rapport d'information n° 94",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/notice-rapport/2026/r26-094-notice.html",
+      "date": "2026-10-23",
+      "theme": "Loi de finances",
+      "resume": "Rapport d'information n° 94 de M. Daniel GREMILLET, fait au nom de la commission des affaires européennes, sur la proposition de résolution afin d'assurer la maîtrise anticipative des factures d'électricité dans l'Union européenne en réduisant les coûts du système et en favorisant…",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-26",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "46993acaa850a75a",
+      "titre": "Une Corse autonome au sein de la République - rapport n° 85",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-085/l26-085.html",
+      "date": "2026-10-23",
+      "theme": "Loi de finances",
+      "resume": "Rapport n° 85 de Mme Muriel JOURDA, fait au nom de la commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d'administration générale, sur le projet de loi constitutionnelle pour une Corse autonome au sein de la République (21 octobre 2026)",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-26",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
       "id": "925558ed73ce7656",
       "titre": "N° 3394 tome VI - Avis de M. Julien Limongi sur le projet de loi de finances pour 2027 (n°3210).",
       "source": "Assemblée nationale — Publications parlementaires",

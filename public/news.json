@@ -1,7 +1,126 @@
 {
   "version": 1,
-  "genere_le": "2026-12-22T12:52:32.626Z",
+  "genere_le": "2026-12-23T12:32:34.478Z",
   "articles": [
+    {
+      "id": "3915d72b410cf1c5",
+      "titre": "N° 3674 - Proposition de résolution de M. Aurélien Saintoul tendant à la création d'une commission d'enquête sur le démantèlement de SFR et les pratiques financières du groupe Altice",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3674.asp",
+      "date": "2026-12-23",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-23",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "ab389e6a41b2517e",
+      "titre": "N° 3676 - Proposition de loi de M. Yannick Favennec-Bécot visant à créer un crédit d'impôt pour les frais engagés par les bénévoles dans le cadre de leurs activités associatives",
+      "source": "Assemblée nationale — Commission des finances",
+      "source_id": "an-commission-finances",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3676.asp",
+      "date": "2026-12-22",
+      "theme": "Fiscal et comptable",
+      "resume": null,
+      "importance": 3,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-23",
+      "score": 7,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "impôt",
+            "poids": 2
+          },
+          {
+            "mot": "crédit d'impôt",
+            "poids": 3
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 5
+      }
+    },
+    {
+      "id": "98cf770a57562b56",
+      "titre": "N° 3677 - Proposition de loi de M. Julien Brugerolles visant à appliquer le taux réduit de taxe sur la valeur ajoutée sur l'électricité et à restaurer les tarifs réglementés du gaz",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3677.asp",
+      "date": "2026-12-22",
+      "theme": "Fiscal et comptable",
+      "resume": null,
+      "importance": 3,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-23",
+      "score": 5,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "taxe sur la valeur ajoutée",
+            "poids": 3
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 3
+      }
+    },
+    {
+      "id": "6363812fd4dc1a64",
+      "titre": "N° 3684 - Proposition de loi de Mme Aurélie Trouvé visant l'interdiction des mécanismes financiers prédateurs de nos entreprises type obligations convertibles en actions avec bons de souscription d'actions",
+      "source": "Assemblée nationale — Commission des finances",
+      "source_id": "an-commission-finances",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3684.asp",
+      "date": "2026-12-22",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 2,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-23",
+      "score": 3,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "entreprises",
+            "poids": 1
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 1
+      }
+    },
     {
       "id": "8c791c744de8d9d9",
       "titre": "Élection du président de la République - texte N° 288",
@@ -29,6 +148,106 @@
       }
     },
     {
+      "id": "f54c5bc1b88f2e75",
+      "titre": "N° 3679 - Proposition de loi de M. Édouard Bénard visant à adapter le code du travail aux conséquences du dérèglement climatique en prévenant les risques liés à l'exposition des travailleurs à la chaleur",
+      "source": "Assemblée nationale — Commission des affaires sociales",
+      "source_id": "an-commission-affaires-sociales",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3679.asp",
+      "date": "2026-12-22",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-23",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "e61172f1cca512df",
+      "titre": "N° 3681 - Proposition de loi de M. Idir Boumertit visant à rendre obligatoire le permis de louer sur l'ensemble du territoire et à lutter contre les marchands de sommeil",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3681.asp",
+      "date": "2026-12-22",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-23",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "d5db753d504d72dc",
+      "titre": "N° 3683 - Proposition de loi de M. Jean-Hugues Ratenon visant à garantir l'égalité de traitement des personnes âgées dans l'attribution des aides au logement",
+      "source": "Assemblée nationale — Commission des affaires sociales",
+      "source_id": "an-commission-affaires-sociales",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3683.asp",
+      "date": "2026-12-22",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-23",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "1a156ea83c60a7a3",
+      "titre": "N° 3685 - Proposition de loi de M. François Jolivet visant à sécuriser la vente de logements à rénover et à doter les professionnels de l'immobilier d'une instance disciplinaire effective",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3685.asp",
+      "date": "2026-12-22",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-23",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
       "id": "d41acae1274ff0a5",
       "titre": "CF - Majorations, amendes et intérêts de retard applicables aux impositions supplémentaires résultant des déclarations rectificatives déposées auprès du guichet de mise en conformité fiscale - Rescrit - Publication urgente",
       "source": "BOFiP-Impôts — Actualités",
@@ -44,7 +263,7 @@
       "type": "doctrine",
       "origine": "flux",
       "collecte_le": "2026-12-22",
-      "score": 9,
+      "score": 8,
       "pourquoi": {
         "mots": [
           {
@@ -58,7 +277,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 2,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 7
       }
     },
@@ -79,12 +298,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-22",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -105,12 +324,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-21",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -131,12 +350,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-22",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -157,12 +376,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-22",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -11982,291 +12201,6 @@
         "bonus_fraicheur": 0,
         "score": 0
       }
-    },
-    {
-      "id": "e9d697aa9f11a086",
-      "titre": "N° 3279 tome IV - Avis de M. Christophe Naegelen sur le projet de loi de finances pour 2027 (n°3210).",
-      "source": "Assemblée nationale — Publications parlementaires",
-      "source_id": "an-documents",
-      "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3279-tIV.asp",
-      "date": "2026-10-23",
-      "theme": "Loi de finances",
-      "resume": null,
-      "importance": 5,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-26",
-      "score": 11,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "projet de loi de finances",
-            "poids": 6
-          },
-          {
-            "mot": "loi de finances",
-            "poids": 5
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 11
-      }
-    },
-    {
-      "id": "0208da080a749d6e",
-      "titre": "Texte adopté n° 358 - Projet de loi de financement de la sécurité sociale rejeté par l'Assemblée nationale, pour 2027",
-      "source": "Assemblée nationale — Publications parlementaires",
-      "source_id": "an-documents",
-      "url": "https://www.assemblee-nationale.fr/17/ta/ta0358.asp",
-      "date": "2026-10-23",
-      "theme": "Sécurité sociale",
-      "resume": null,
-      "importance": 4,
-      "public": [
-        "Social / paie"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-26",
-      "score": 8,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "financement de la sécurité sociale",
-            "poids": 6
-          },
-          {
-            "mot": "sécurité sociale",
-            "poids": 2
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 8
-      }
-    },
-    {
-      "id": "9de75e61d285394d",
-      "titre": "Protéger nos enfants : 25 mesures pour mettre fin aux défaillances systémiques du périscolaire - rapport d'information n° 73",
-      "source": "Sénat — Derniers rapports",
-      "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/notice-rapport/2026/r26-073-notice.html",
-      "date": "2026-10-23",
-      "theme": "Économie et statistiques",
-      "resume": "Rapport d'information n° 73 de Mme Agnès EVREN, fait au nom de la commission de la culture, de l'éducation, de la communication et du sport : Protéger nos enfants : 25 mesures pour mettre fin aux défaillances systémiques du périscolaire (14 octobre 2026)",
-      "importance": 3,
-      "public": [
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-26",
-      "score": 4,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "défaillances",
-            "poids": 4
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 4
-      }
-    },
-    {
-      "id": "03d7c6c70797b37e",
-      "titre": "Accord de protection des investissements entre l'Union européenne et le Vietnam - rapport n° 90",
-      "source": "Sénat — Derniers rapports",
-      "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/rap/l26-090/l26-090.html",
-      "date": "2026-10-23",
-      "theme": "Économie et statistiques",
-      "resume": "Rapport n° 90 de M. Akli MELLOULI, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République…",
-      "importance": 2,
-      "public": [
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-23",
-      "score": 1,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "investissement",
-            "poids": 1
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 1
-      }
-    },
-    {
-      "id": "1411f932a4fe054e",
-      "titre": "Accord France - Inde - rapport n° 81",
-      "source": "Sénat — Derniers rapports",
-      "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/rap/l26-081/l26-081.html",
-      "date": "2026-10-23",
-      "theme": "Loi de finances",
-      "resume": "Rapport n° 81 de Mme Nathalie GOULET, fait au nom de la commission des finances, sur le projet de loi autorisant l'approbation de l'avenant à la convention entre le Gouvernement de la République française et le Gouvernement de la République de l'Inde du 29 septembre 1992 (21 octobre 2026)",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-26",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "3a8478429b89dfab",
-      "titre": "Emplois saisonniers des jeunes dans le milieu agricole - texte N° 29",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-029.html",
-      "date": "2026-10-23",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi visant à faciliter les emplois saisonniers des jeunes dans le milieu agricole : texte N° 29 de M. Emmanuel CAPUS, déposé au Sénat le 12 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-26",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "08bd2a8de00d04c0",
-      "titre": "Lutte contre les violences sexuelles et intrafamiliales - texte N° 46",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-046.html",
-      "date": "2026-10-23",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales : texte N° 46 transmis au Sénat le 13 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-26",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "118fe1c803d84e36",
-      "titre": "Règlement européen sur la maîtrise des coûts de l'électricité - texte N° 93",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppr26-093.html",
-      "date": "2026-10-23",
-      "theme": "Loi de finances",
-      "resume": "Proposition de résolution afin d'assurer la maîtrise anticipative des factures d'électricité dans l'Union européenne en réduisant les coûts du système et en favorisant l'électrification et la numérisation : texte N° 93 de M. Daniel GREMILLET, déposé au Sénat le 22 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-26",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "1a28226132b7dd22",
-      "titre": "Règlement européen sur la maîtrise des coûts de l'électricité : Redevances de réseau et taxation de l'électricité : concilier ambition européenne et subsidiarité - rapport d'information n° 94",
-      "source": "Sénat — Derniers rapports",
-      "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/notice-rapport/2026/r26-094-notice.html",
-      "date": "2026-10-23",
-      "theme": "Loi de finances",
-      "resume": "Rapport d'information n° 94 de M. Daniel GREMILLET, fait au nom de la commission des affaires européennes, sur la proposition de résolution afin d'assurer la maîtrise anticipative des factures d'électricité dans l'Union européenne en réduisant les coûts du système et en favorisant…",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-26",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "46993acaa850a75a",
-      "titre": "Une Corse autonome au sein de la République - rapport n° 85",
-      "source": "Sénat — Derniers rapports",
-      "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/rap/l26-085/l26-085.html",
-      "date": "2026-10-23",
-      "theme": "Loi de finances",
-      "resume": "Rapport n° 85 de Mme Muriel JOURDA, fait au nom de la commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d'administration générale, sur le projet de loi constitutionnelle pour une Corse autonome au sein de la République (21 octobre 2026)",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-26",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
     }
   ],
   "indicateurs": [
@@ -12278,7 +12212,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011812232",
       "date_publication": "2026-12-11",
-      "collecte_le": "2026-12-22"
+      "collecte_le": "2026-12-23"
     },
     {
       "source_id": "insee-bdm",
@@ -12288,7 +12222,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011794844",
       "date_publication": "2026-11-27",
-      "collecte_le": "2026-12-22"
+      "collecte_le": "2026-12-23"
     },
     {
       "source_id": "insee-bdm",
@@ -12298,7 +12232,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
       "date_publication": "2026-11-10",
-      "collecte_le": "2026-12-22"
+      "collecte_le": "2026-12-23"
     },
     {
       "source_id": "insee-bdm",
@@ -12308,7 +12242,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001565530",
       "date_publication": "2026-12-17",
-      "collecte_le": "2026-12-22"
+      "collecte_le": "2026-12-23"
     },
     {
       "source_id": "insee-bdm",
@@ -12318,47 +12252,47 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/010755537",
       "date_publication": "2026-12-18",
-      "collecte_le": "2026-12-22"
+      "collecte_le": "2026-12-23"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Créations d’entreprises en Ille-et-Vilaine",
-      "valeur": "143 annonces",
-      "periode": "du 15/12/2026 au 21/12/2026",
+      "valeur": "196 annonces",
+      "periode": "du 16/12/2026 au 22/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-21",
-      "collecte_le": "2026-12-22"
+      "date_publication": "2026-12-22",
+      "collecte_le": "2026-12-23"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Procédures collectives en Ille-et-Vilaine",
-      "valeur": "45 annonces",
-      "periode": "du 15/12/2026 au 21/12/2026",
+      "valeur": "56 annonces",
+      "periode": "du 16/12/2026 au 22/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-21",
-      "collecte_le": "2026-12-22"
+      "date_publication": "2026-12-22",
+      "collecte_le": "2026-12-23"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Ventes et cessions de fonds en Ille-et-Vilaine",
-      "valeur": "16 annonces",
-      "periode": "du 15/12/2026 au 21/12/2026",
+      "valeur": "27 annonces",
+      "periode": "du 16/12/2026 au 22/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-21",
-      "collecte_le": "2026-12-22"
+      "date_publication": "2026-12-22",
+      "collecte_le": "2026-12-23"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Radiations en Ille-et-Vilaine",
-      "valeur": "174 annonces",
-      "periode": "du 15/12/2026 au 21/12/2026",
+      "valeur": "179 annonces",
+      "periode": "du 16/12/2026 au 22/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-21",
-      "collecte_le": "2026-12-22"
+      "date_publication": "2026-12-22",
+      "collecte_le": "2026-12-23"
     }
   ],
   "suivi": {
@@ -12428,9 +12362,9 @@
           "indicative": true
         }
       ],
-      "source": "Assemblée nationale et Sénat — dossiers législatifs",
+      "source": "Assemblée nationale — dossier législatif",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
-      "mis_a_jour_le": "2026-12-22",
+      "mis_a_jour_le": "2026-12-23",
       "mesures": {
         "libelle": "Projet de loi n° 3210 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi",
@@ -13666,7 +13600,6 @@
           "etablie_le": "2026-10-08"
         }
       },
-      "url_senat": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
       "mots_cles": [
         "projet de loi de finances",
         "loi de finances pour 2027",
@@ -13742,9 +13675,9 @@
           "indicative": true
         }
       ],
-      "source": "Assemblée nationale et Sénat — dossiers législatifs",
+      "source": "Assemblée nationale — dossier législatif",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
-      "mis_a_jour_le": "2026-12-22",
+      "mis_a_jour_le": "2026-12-23",
       "mesures": {
         "libelle": "Projet de loi n° 3211 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3211_projet-loi",
@@ -14379,7 +14312,6 @@
           "etablie_le": "2026-10-08"
         }
       },
-      "url_senat": "https://www.senat.fr/dossier-legislatif/plfss2027.html",
       "mots_cles": [
         "financement de la sécurité sociale",
         "plfss",
@@ -14492,86 +14424,6 @@
   ],
   "echeances": [
     {
-      "id": "impots-2026-12-15-047cac83",
-      "date": "2026-12-15",
-      "titre": "CFE et/ou IFER (solde) : Date limite de paiement",
-      "detail": "Date limite de paiement du solde de la CFE et/ou de l’IFER par paiement direct en ligne (télérèglement) pour les redevables non mensualisés ou n’ayant pas opté pour le prélèvement à l’échéance.",
-      "categorie": "fiscal",
-      "source": "impots.gouv.fr — calendrier fiscal",
-      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2026-12",
-      "origine": "calendrier_officiel"
-    },
-    {
-      "id": "impots-2026-12-15-b6580a26",
-      "date": "2026-12-15",
-      "titre": "Prélèvement et retenues à la source sur les RCM",
-      "detail": "Date limite de : dépôt de la déclaration de retenue à la source sur les revenus des obligations et autres titres d'emprunt négociables relative au mois de novembre 2026 (déclaration n° 2753) ; dépôt de la déclaration relative au mois de novembre 2026 concernant les prélèvements et retenues à la source sur les revenus de capitaux mobiliers (déclaration n° 2777).",
-      "categorie": "fiscal",
-      "source": "impots.gouv.fr — calendrier fiscal",
-      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2026-12",
-      "origine": "calendrier_officiel"
-    },
-    {
-      "id": "impots-2026-12-15-4a6f6f57",
-      "date": "2026-12-15",
-      "titre": "Sociétés soumises à l'IS",
-      "detail": "Date limite de télépaiement : de l'acompte de l'impôt sur les sociétés (IS), de la contribution sociale sur l'IS de 3,3 % à l'aide du relevé d'acompte n° 2571 ; du solde de l'IS et de la contribution sociale sur l'IS de 3,3 %, à l'aide du relevé de solde n° 2572, si votre exercice est clos le 31 août 2026.",
-      "categorie": "fiscal",
-      "source": "impots.gouv.fr — calendrier fiscal",
-      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2026-12",
-      "origine": "calendrier_officiel"
-    },
-    {
-      "id": "impots-2026-12-15-92267c7b",
-      "date": "2026-12-15",
-      "titre": "Taxe sur les conventions d'assurances",
-      "detail": "La taxe due doit être télédéclarée et télépayée avec le formulaire n°2787-SD au titre des primes émises, des conventions conclues et des sommes échues au cours du mois de novembre 2026.",
-      "categorie": "fiscal",
-      "source": "impots.gouv.fr — calendrier fiscal",
-      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2026-12",
-      "origine": "calendrier_officiel"
-    },
-    {
-      "id": "impots-2026-12-15-1f060480",
-      "date": "2026-12-15",
-      "titre": "Taxe sur les salaires",
-      "detail": "Date limite de télépaiement de la taxe concernant les salaires payés en novembre (redevables mensuels) à l'aide du relevé de versement provisionnel n° 2501.",
-      "categorie": "fiscal",
-      "source": "impots.gouv.fr — calendrier fiscal",
-      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2026-12",
-      "origine": "calendrier_officiel"
-    },
-    {
-      "id": "impots-2026-12-15-2181ca18",
-      "date": "2026-12-15",
-      "titre": "TVA - régime simplifié",
-      "detail": "Entre les 15 et 24 décembre 2026 : télépaiement de l'acompte semestriel RSI de décembre 2026 à la date limite figurant dans votre espace professionnel.",
-      "categorie": "fiscal",
-      "source": "impots.gouv.fr — calendrier fiscal",
-      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2026-12",
-      "origine": "calendrier_officiel"
-    },
-    {
-      "id": "impots-2026-12-15-19b81535",
-      "date": "2026-12-15",
-      "titre": "TVA régime réel normal d'imposition",
-      "detail": "Entre les 15 et 24 décembre 2026, dépôt et paiement de la déclaration mensuelle de TVA à la date figurant dans votre espace professionnel.",
-      "categorie": "fiscal",
-      "source": "impots.gouv.fr — calendrier fiscal",
-      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2026-12",
-      "origine": "calendrier_officiel"
-    },
-    {
-      "id": "impots-2026-12-15-3ffb8c65",
-      "date": "2026-12-15",
-      "titre": "Prélèvement à la source – DSN",
-      "detail": "Date limite pour la télédéclaration DSN de novembre 2026 (entreprises de moins de 50 salariés) et le télépaiement (paiement mensuel).",
-      "categorie": "social",
-      "source": "impots.gouv.fr — calendrier fiscal",
-      "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2026-12",
-      "origine": "calendrier_officiel"
-    },
-    {
       "id": "urssaf-ti-mensuel-20-2026-12-21",
       "date": "2026-12-21",
       "titre": "Travailleurs indépendants : prélèvement mensuel des cotisations (échéance du 20)",
@@ -14652,20 +14504,20 @@
       "origine": "calendrier_officiel"
     },
     {
-      "id": "impots-2027-01-13-aa90a2aa",
+      "id": "impots-2027-01-13-8fd810d8",
       "date": "2027-01-13",
       "titre": "Entreprises soumises à la TVA",
-      "detail": "Date limite de dépôt de l'état récapitulatif des clients pour les opérations intracommunautaires réalisées en décembre 2026.",
+      "detail": "Date limite de dépôt de la DES (déclaration européenne de services) pour les opérations intracommunautaires réalisées en décembre 2026.",
       "categorie": "fiscal",
       "source": "impots.gouv.fr — calendrier fiscal",
       "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01",
       "origine": "calendrier_officiel"
     },
     {
-      "id": "impots-2027-01-13-8fd810d8",
+      "id": "impots-2027-01-13-aa90a2aa",
       "date": "2027-01-13",
       "titre": "Entreprises soumises à la TVA",
-      "detail": "Date limite de dépôt de la DES (déclaration européenne de services) pour les opérations intracommunautaires réalisées en décembre 2026.",
+      "detail": "Date limite de dépôt de l'état récapitulatif des clients pour les opérations intracommunautaires réalisées en décembre 2026.",
       "categorie": "fiscal",
       "source": "impots.gouv.fr — calendrier fiscal",
       "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01",
@@ -14682,10 +14534,10 @@
       "origine": "calendrier_officiel"
     },
     {
-      "id": "impots-2027-01-15-4df2c032",
+      "id": "impots-2027-01-15-8406bc7b",
       "date": "2027-01-15",
       "titre": "Sociétés soumises à l'IS",
-      "detail": "Date limite de télépaiement du solde de l'IS, de la contribution sociale sur l'IS de 3,3 % à l'aide du relevé de solde n° 2572, si votre exercice est clos le 30 septembre 2027.",
+      "detail": "Date limite de télépaiement du solde de l'IS, de la contribution sociale sur l'IS de 3,3 % à l'aide du relevé de solde n° 2572, si votre exercice est clos le 30 septembre 2026.",
       "categorie": "fiscal",
       "source": "impots.gouv.fr — calendrier fiscal",
       "url": "https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01",
