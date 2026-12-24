@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere_le": "2026-12-23T20:46:32.227Z",
+  "genere_le": "2026-12-24T13:41:34.346Z",
   "indicateurs": [
     {
       "id": "dette",
@@ -9,36 +9,32 @@
       "decimales": 1,
       "genre": "niveau",
       "nature": "trimestriel",
-      "valeur": 3595.5,
-      "date_valeur": "2026-06-30",
-      "recupere_le": "2026-10-09T10:52:29.424Z",
+      "valeur": 3631.2,
+      "date_valeur": "2026-09-30",
+      "recupere_le": "2026-12-24T13:41:34.346Z",
       "variations": {
         "precedente": {
-          "depuis": "2026-03-31",
-          "absolue": 59.6,
-          "relative": 1.6856
+          "depuis": "2026-06-30",
+          "absolue": 37.4,
+          "relative": 1.0407
         },
         "un_mois": {
-          "depuis": "2026-03-31",
-          "absolue": 59.6,
-          "relative": 1.6856
+          "depuis": "2026-06-30",
+          "absolue": 37.4,
+          "relative": 1.0407
         },
         "debut_annee": {
           "depuis": "2025-12-31",
-          "absolue": 135.4,
-          "relative": 3.9132
+          "absolue": 171.1,
+          "relative": 4.9449
         },
         "un_an": {
-          "depuis": "2025-06-30",
-          "absolue": 178.3,
-          "relative": 5.2177
+          "depuis": "2025-09-30",
+          "absolue": 147.1,
+          "relative": 4.222
         }
       },
       "historique": [
-        [
-          "2023-09-30",
-          3095.8
-        ],
         [
           "2023-12-31",
           3103.2
@@ -81,7 +77,11 @@
         ],
         [
           "2026-06-30",
-          3595.5
+          3593.8
+        ],
+        [
+          "2026-09-30",
+          3631.2
         ]
       ],
       "complements": [
@@ -91,10 +91,6 @@
           "unite": "% du PIB",
           "decimales": 1,
           "historique": [
-            [
-              "2023-09-30",
-              110.8
-            ],
             [
               "2023-12-31",
               109.5
@@ -133,11 +129,15 @@
             ],
             [
               "2026-03-31",
-              117.5
+              117.6
             ],
             [
               "2026-06-30",
-              119
+              118.9
+            ],
+            [
+              "2026-09-30",
+              119.6
             ]
           ],
           "source": "INSEE",
@@ -149,14 +149,6 @@
           "unite": "Md€",
           "decimales": 1,
           "historique": [
-            [
-              "2023-09-30",
-              2426.768
-            ],
-            [
-              "2023-10-31",
-              2411.282
-            ],
             [
               "2023-11-30",
               2426.434
@@ -292,6 +284,14 @@
             [
               "2026-08-31",
               2923.761
+            ],
+            [
+              "2026-09-30",
+              2896.181
+            ],
+            [
+              "2026-10-31",
+              2921.147
             ]
           ],
           "source": "Agence France Trésor, via l'INSEE",
@@ -314,17 +314,17 @@
         "tolerance_jours_ouvres": 5
       },
       "prochaine_publication": {
-        "date": "2026-12-24",
+        "date": "2027-03-30",
         "heure": "08:45",
         "estimee": true
       },
-      "derniere_tentative": "2026-10-09T10:52:29.424Z",
-      "derniere_reussite": "2026-10-09T10:52:29.424Z",
+      "derniere_tentative": "2026-12-24T13:41:34.346Z",
+      "derniere_reussite": "2026-12-24T13:41:34.346Z",
       "derniere_erreur": null,
       "remarque": null,
       "journal": [
         {
-          "date": "2026-10-09",
+          "date": "2026-12-24",
           "etat": "ok"
         }
       ]
