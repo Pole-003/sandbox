@@ -2,6 +2,32 @@
   "mois": "2026-10",
   "articles": [
     {
+      "id": "0c5ab321429dc80b",
+      "titre": "Protection des enfants - rapport n° 88",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/rap/l26-088/l26-088.html",
+      "date": "2026-10-24",
+      "theme": "Loi de finances",
+      "resume": "Rapport n° 88 de Mmes Agnès CANAYER et Dominique VÉRIEN, fait au nom de la commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d'administration générale, sur le projet de loi relatif à la protection des enfants (21 octobre 2026)",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-26",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
       "id": "e9d697aa9f11a086",
       "titre": "N° 3279 tome IV - Avis de M. Christophe Naegelen sur le projet de loi de finances pour 2027 (n°3210).",
       "source": "Assemblée nationale — Publications parlementaires",

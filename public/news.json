@@ -1,7 +1,339 @@
 {
   "version": 1,
-  "genere_le": "2026-12-23T12:32:34.478Z",
+  "genere_le": "2026-12-24T12:40:49.029Z",
   "articles": [
+    {
+      "id": "b4d8cae4fbdf33c4",
+      "titre": "Indemnités de rupture du contrat de travail et de cessation de fonctions - texte N° 289",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-289.html",
+      "date": "2026-12-24",
+      "theme": "Fiscal et comptable",
+      "resume": "Proposition de loi visant à sécuriser l'application dans le temps du régime fiscal des indemnités de rupture du contrat de travail et de cessation de fonctions : texte N° 289 de Mme Marie-Claire CARRÈRE-GÉE, déposé au Sénat le 18 décembre 2026",
+      "importance": 2,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-24",
+      "score": 4,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "fiscal",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 2
+      }
+    },
+    {
+      "id": "a3f2bb17b7dfa312",
+      "titre": "TVA - Modalités de paiement de la TVA à l’importation d’un bien temporairement admis en franchise de taxe (carnets ATA) qui demeure définitivement sur le territoire français - Rescrit",
+      "source": "BOFiP-Impôts — Actualités",
+      "source_id": "bofip-actualites",
+      "url": "https://bofip.impots.gouv.fr/bofip/15238-PGP.html/ACTU-2026-00179",
+      "date": "2026-12-23",
+      "theme": "Fiscal et comptable",
+      "resume": "TVA - Modalités de paiement de la TVA à l’importation d’un bien temporairement admis en franchise de taxe (carnets ATA) qui demeure définitivement sur le territoire français - Rescrit (identifiant juridique ACTU-2026-00179; publié le 23/12/2026)",
+      "importance": 4,
+      "public": [
+        "Expertise comptable",
+        "Social / paie"
+      ],
+      "type": "doctrine",
+      "origine": "flux",
+      "collecte_le": "2026-12-24",
+      "score": 10,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "tva",
+            "poids": 3
+          },
+          {
+            "mot": "rescrit",
+            "poids": 3
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 2,
+        "bonus_fraicheur": 2,
+        "score": 8
+      }
+    },
+    {
+      "id": "7143a910b12a9f7e",
+      "titre": "TCA - Conditions d’application de l’exemption de taxe sur les déchets incinérés aux combustibles solides de récupération - Rescrit",
+      "source": "BOFiP-Impôts — Actualités",
+      "source_id": "bofip-actualites",
+      "url": "https://bofip.impots.gouv.fr/bofip/15250-PGP.html/ACTU-2026-00183",
+      "date": "2026-12-23",
+      "theme": "Fiscal et comptable",
+      "resume": "TCA - Conditions d’application de l’exemption de taxe sur les déchets incinérés aux combustibles solides de récupération - Rescrit (identifiant juridique ACTU-2026-00183; publié le 23/12/2026)",
+      "importance": 3,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "doctrine",
+      "origine": "flux",
+      "collecte_le": "2026-12-24",
+      "score": 7,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "rescrit",
+            "poids": 3
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 2,
+        "bonus_fraicheur": 2,
+        "score": 5
+      }
+    },
+    {
+      "id": "64fc881bdf22e71b",
+      "titre": "TCA - Indexation sur l’inflation pour 2027 des tarifs de la contribution sur les boissons non alcooliques contenant des sucres ajoutés et des tarifs de la contribution sur les boissons non alcooliques contenant des édulcorants de synthèse",
+      "source": "BOFiP-Impôts — Actualités",
+      "source_id": "bofip-actualites",
+      "url": "https://bofip.impots.gouv.fr/bofip/15236-PGP.html/ACTU-2026-00177",
+      "date": "2026-12-23",
+      "theme": "Économie et statistiques",
+      "resume": "TCA - Indexation sur l’inflation pour 2027 des tarifs de la contribution sur les boissons non alcooliques contenant des sucres ajoutés et des tarifs de la contribution sur les boissons non alcooliques contenant des édulcorants de synthèse (identifiant juridique ACTU-2026-00177; publié le 23/12/2026)",
+      "importance": 3,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "doctrine",
+      "origine": "flux",
+      "collecte_le": "2026-12-24",
+      "score": 7,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "inflation",
+            "poids": 3
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 2,
+        "bonus_fraicheur": 2,
+        "score": 5
+      }
+    },
+    {
+      "id": "1ee6305996c94862",
+      "titre": "Améliorer les critères d'éligibilité au prélèvement sur recettes de l'État - texte N° 129",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-129.html",
+      "date": "2026-12-23",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à améliorer les critères d'éligibilité au prélèvement sur recettes de l'État lié au fonds national de garantie individuelle des ressources : texte N° 129 de Mme Valérie BAZIN-MALGRAS, déposé au Sénat le 30 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-24",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "0fae0167da4dfe93",
+      "titre": "Améliorer les moyens d'action de l'AGRASC - Texte n° 35",
+      "source": "Sénat — Économie et finances, fiscalité",
+      "source_id": "senat-fiscalite",
+      "url": "https://www.senat.fr/leg/tas26-035.html",
+      "date": "2026-12-23",
+      "theme": "Fiscal et comptable",
+      "resume": "Texte",
+      "importance": 1,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-24",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "0dd6c0a2e6f9f643",
+      "titre": "Boisement en zone libre - texte N° 22",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-022.html",
+      "date": "2026-12-23",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi définissant la distance minimale de recul de 100 mètres à respecter pour un boisement en zone libre lorsque le fonds voisin est une habitation : texte N° 22 de M. Patrice JOLY, déposé au Sénat le 11 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-24",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "a45f2f6dbfa0a635",
+      "titre": "Communes de moins de cent habitants et passation des marchés publics - texte N° 136",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-136.html",
+      "date": "2026-12-23",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à exempter les communes de moins de cent habitants des procédures de passation des marchés publics : texte N° 136 de Mme Valérie BAZIN-MALGRAS, déposé au Sénat le 2 novembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-24",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "32f0eca5dc4a7878",
+      "titre": "Convention judiciaire d'intérêt public et domaine de la cybercriminalité - texte N° 178",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-178.html",
+      "date": "2026-12-23",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à étendre la convention judiciaire d'intérêt public au domaine de la cybercriminalité : texte N° 178 de Mme Nadège HAVET, déposé au Sénat le 17 novembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-24",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "bfd6880b6607679b",
+      "titre": "Étendre les attributions du Parquet européen - texte N° 108",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppr26-108.html",
+      "date": "2026-12-23",
+      "theme": "Loi de finances",
+      "resume": "Proposition de résolution en application de l'article 73 quinquies C du Règlement, visant à étendre les attributions du Parquet européen aux infractions graves de violation des mesures restrictives de l'Union européenne affectant plusieurs États membres : texte N° 108 de M. Raphaël DAUBET et Mme…",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-24",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "7ebb1c9e053927bd",
+      "titre": "Indemnisation des dégâts de grand gibier - texte N° 26",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-026.html",
+      "date": "2026-12-23",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à réformer et à moderniser le régime d'indemnisation des dégâts de grand gibier : texte N° 26 de M. Laurent BURGOA, déposé au Sénat le 12 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-24",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "d5f496d0306b0db1",
+      "titre": "Lutte contre les dépôts illégaux de déchets - texte N° 44",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-044.html",
+      "date": "2026-12-23",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à renforcer l'efficacité de la lutte contre les dépôts illégaux de déchets : texte N° 44 de Mme Laure DARCOS, déposé au Sénat le 13 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-24",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
     {
       "id": "3915d72b410cf1c5",
       "titre": "N° 3674 - Proposition de résolution de M. Aurélien Saintoul tendant à la création d'une commission d'enquête sur le démantèlement de SFR et les pratiques financières du groupe Altice",
@@ -28,6 +360,110 @@
       }
     },
     {
+      "id": "f3e125981af854fe",
+      "titre": "Obligation de débroussaillement débordant sur un fonds voisin - texte N° 25",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-025.html",
+      "date": "2026-12-23",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à attacher à une obligation de débroussaillement débordant sur un fonds voisin le bénéfice d'un droit de préférence en cas d'aliénation dudit fonds : texte N° 25 de M. Laurent BURGOA, déposé au Sénat le 12 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-24",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "9d0c06b1f08228d7",
+      "titre": "Remboursement des frais de transport dans les déserts médicaux - texte N° 23",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-023.html",
+      "date": "2026-12-23",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi permettant aux patients résidant dans un « désert médical » et ne parvenant pas à trouver un médecin traitant le remboursement de leurs frais de transport pour accéder à des soins éloignés de leur domicile : texte N° 23 de M. Patrice JOLY, déposé au Sénat le 11 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-24",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "9163d46a8479b3a2",
+      "titre": "Rétablir les règles d'exigibilité de la taxe d'aménagement - texte N° 130",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-130.html",
+      "date": "2026-12-23",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à rétablir les règles d'exigibilité de la taxe d'aménagement dans l'intérêt des collectivités locales : texte N° 130 de Mme Valérie BAZIN-MALGRAS, déposé au Sénat le 30 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-24",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
+      "id": "d227a97573f3b723",
+      "titre": "Revaloriser les indemnités des maires des petites communes - texte N° 135",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-135.html",
+      "date": "2026-12-23",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à compenser la perte de salaire des maires des communes de moins de 3 500 habitants et à revaloriser les indemnités des maires de petites villes : texte N° 135 de Mme Valérie BAZIN-MALGRAS, déposé au Sénat le 2 novembre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-24",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
+    {
       "id": "ab389e6a41b2517e",
       "titre": "N° 3676 - Proposition de loi de M. Yannick Favennec-Bécot visant à créer un crédit d'impôt pour les frais engagés par les bénévoles dans le cadre de leurs activités associatives",
       "source": "Assemblée nationale — Commission des finances",
@@ -43,7 +479,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-23",
-      "score": 7,
+      "score": 6,
       "pourquoi": {
         "mots": [
           {
@@ -57,7 +493,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 5
       }
     },
@@ -77,7 +513,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-23",
-      "score": 5,
+      "score": 4,
       "pourquoi": {
         "mots": [
           {
@@ -87,7 +523,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 3
       }
     },
@@ -107,7 +543,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-23",
-      "score": 3,
+      "score": 2,
       "pourquoi": {
         "mots": [
           {
@@ -117,7 +553,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 1
       }
     },
@@ -138,12 +574,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-22",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -163,12 +599,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-23",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -188,12 +624,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-23",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -213,12 +649,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-23",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -238,12 +674,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-23",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -12175,32 +12611,6 @@
         "bonus_fraicheur": 0,
         "score": 0
       }
-    },
-    {
-      "id": "0c5ab321429dc80b",
-      "titre": "Protection des enfants - rapport n° 88",
-      "source": "Sénat — Derniers rapports",
-      "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/rap/l26-088/l26-088.html",
-      "date": "2026-10-24",
-      "theme": "Loi de finances",
-      "resume": "Rapport n° 88 de Mmes Agnès CANAYER et Dominique VÉRIEN, fait au nom de la commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d'administration générale, sur le projet de loi relatif à la protection des enfants (21 octobre 2026)",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-26",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
     }
   ],
   "indicateurs": [
@@ -12212,7 +12622,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011812232",
       "date_publication": "2026-12-11",
-      "collecte_le": "2026-12-23"
+      "collecte_le": "2026-12-24"
     },
     {
       "source_id": "insee-bdm",
@@ -12222,7 +12632,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011794844",
       "date_publication": "2026-11-27",
-      "collecte_le": "2026-12-23"
+      "collecte_le": "2026-12-24"
     },
     {
       "source_id": "insee-bdm",
@@ -12232,7 +12642,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
       "date_publication": "2026-11-10",
-      "collecte_le": "2026-12-23"
+      "collecte_le": "2026-12-24"
     },
     {
       "source_id": "insee-bdm",
@@ -12242,7 +12652,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001565530",
       "date_publication": "2026-12-17",
-      "collecte_le": "2026-12-23"
+      "collecte_le": "2026-12-24"
     },
     {
       "source_id": "insee-bdm",
@@ -12252,47 +12662,47 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/010755537",
       "date_publication": "2026-12-18",
-      "collecte_le": "2026-12-23"
+      "collecte_le": "2026-12-24"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Créations d’entreprises en Ille-et-Vilaine",
-      "valeur": "196 annonces",
-      "periode": "du 16/12/2026 au 22/12/2026",
+      "valeur": "171 annonces",
+      "periode": "du 17/12/2026 au 23/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-22",
-      "collecte_le": "2026-12-23"
+      "date_publication": "2026-12-23",
+      "collecte_le": "2026-12-24"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Procédures collectives en Ille-et-Vilaine",
-      "valeur": "56 annonces",
-      "periode": "du 16/12/2026 au 22/12/2026",
+      "valeur": "61 annonces",
+      "periode": "du 17/12/2026 au 23/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-22",
-      "collecte_le": "2026-12-23"
+      "date_publication": "2026-12-23",
+      "collecte_le": "2026-12-24"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Ventes et cessions de fonds en Ille-et-Vilaine",
-      "valeur": "27 annonces",
-      "periode": "du 16/12/2026 au 22/12/2026",
+      "valeur": "23 annonces",
+      "periode": "du 17/12/2026 au 23/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-22",
-      "collecte_le": "2026-12-23"
+      "date_publication": "2026-12-23",
+      "collecte_le": "2026-12-24"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Radiations en Ille-et-Vilaine",
-      "valeur": "179 annonces",
-      "periode": "du 16/12/2026 au 22/12/2026",
+      "valeur": "215 annonces",
+      "periode": "du 17/12/2026 au 23/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-22",
-      "collecte_le": "2026-12-23"
+      "date_publication": "2026-12-23",
+      "collecte_le": "2026-12-24"
     }
   ],
   "suivi": {
@@ -12362,9 +12772,9 @@
           "indicative": true
         }
       ],
-      "source": "Assemblée nationale — dossier législatif",
+      "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
-      "mis_a_jour_le": "2026-12-23",
+      "mis_a_jour_le": "2026-12-24",
       "mesures": {
         "libelle": "Projet de loi n° 3210 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi",
@@ -13600,6 +14010,7 @@
           "etablie_le": "2026-10-08"
         }
       },
+      "url_senat": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
       "mots_cles": [
         "projet de loi de finances",
         "loi de finances pour 2027",
@@ -13675,9 +14086,9 @@
           "indicative": true
         }
       ],
-      "source": "Assemblée nationale — dossier législatif",
+      "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
-      "mis_a_jour_le": "2026-12-23",
+      "mis_a_jour_le": "2026-12-24",
       "mesures": {
         "libelle": "Projet de loi n° 3211 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3211_projet-loi",
@@ -14312,6 +14723,7 @@
           "etablie_le": "2026-10-08"
         }
       },
+      "url_senat": "https://www.senat.fr/dossier-legislatif/plfss2027.html",
       "mots_cles": [
         "financement de la sécurité sociale",
         "plfss",
