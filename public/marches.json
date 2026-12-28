@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere_le": "2026-12-24T20:42:44.652Z",
+  "genere_le": "2026-12-28T16:22:19.240Z",
   "indicateurs": [
     {
       "id": "dette",
@@ -542,8 +542,8 @@
         "libelle": "TEC 10",
         "organisme": "Banque de France",
         "mention": "Le TEC 10 (indice CNO-TEC® calculé par Euronext Paris) est publié chaque jour ouvré par la Banque de France et l'Agence France Trésor. Sa licence en interdit la redistribution : il se consulte sur le site de la Banque de France ; la carte affiche la moyenne mensuelle officielle de la BCE.",
-        "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-23",
-        "date": "2026-12-23"
+        "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-28",
+        "date": "2026-12-28"
       }
     },
     {
@@ -2644,23 +2644,11 @@
         "heure": "16:15",
         "estimee": true
       },
-      "derniere_tentative": "2026-12-24T20:42:44.652Z",
+      "derniere_tentative": "2026-12-28T16:22:19.240Z",
       "derniere_reussite": "2026-12-24T20:42:44.652Z",
-      "derniere_erreur": null,
+      "derniere_erreur": "bce-eur-usd : délai dépassé (20 s)",
       "remarque": null,
       "journal": [
-        {
-          "date": "2026-11-25",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-26",
-          "etat": "ok"
-        },
-        {
-          "date": "2026-11-27",
-          "etat": "ok"
-        },
         {
           "date": "2026-11-30",
           "etat": "ok"
@@ -2728,6 +2716,10 @@
         {
           "date": "2026-12-24",
           "etat": "ok"
+        },
+        {
+          "date": "2026-12-28",
+          "etat": "erreur"
         }
       ]
     },
