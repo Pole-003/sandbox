@@ -1,7 +1,32 @@
 {
   "version": 1,
-  "genere_le": "2026-12-25T12:27:40.488Z",
+  "genere_le": "2026-12-28T14:40:15.780Z",
   "articles": [
+    {
+      "id": "ee98aec60e36a357",
+      "titre": "N° 3672 - Proposition de loi, modifiée par le Sénat, visant à renforcer les garanties de gratuité et à encadrer les tarifs du stationnement dans les parkings des hôpitaux publics",
+      "source": "Assemblée nationale — Commission des affaires sociales",
+      "source_id": "an-commission-affaires-sociales",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3672.asp",
+      "date": "2026-12-28",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-28",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
     {
       "id": "b4d8cae4fbdf33c4",
       "titre": "Indemnités de rupture du contrat de travail et de cessation de fonctions - texte N° 289",
@@ -18,7 +43,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-24",
-      "score": 4,
+      "score": 2,
       "pourquoi": {
         "mots": [
           {
@@ -28,7 +53,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 0,
         "score": 2
       }
     },
@@ -48,12 +73,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-25",
-      "score": 2,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -74,7 +99,7 @@
       "type": "doctrine",
       "origine": "flux",
       "collecte_le": "2026-12-24",
-      "score": 9,
+      "score": 8,
       "pourquoi": {
         "mots": [
           {
@@ -88,7 +113,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 2,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 8
       }
     },
@@ -108,7 +133,7 @@
       "type": "doctrine",
       "origine": "flux",
       "collecte_le": "2026-12-24",
-      "score": 6,
+      "score": 5,
       "pourquoi": {
         "mots": [
           {
@@ -118,7 +143,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 2,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 5
       }
     },
@@ -138,7 +163,7 @@
       "type": "doctrine",
       "origine": "flux",
       "collecte_le": "2026-12-24",
-      "score": 6,
+      "score": 5,
       "pourquoi": {
         "mots": [
           {
@@ -148,7 +173,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 2,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 5
       }
     },
@@ -169,12 +194,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-24",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -194,12 +219,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-24",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -220,12 +245,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-24",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -246,12 +271,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-24",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -272,12 +297,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-24",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -298,12 +323,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-24",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -324,12 +349,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-24",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -350,12 +375,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-24",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -375,12 +400,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-23",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -401,12 +426,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-24",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -427,12 +452,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-24",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -453,12 +478,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-24",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -479,12 +504,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-24",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -504,7 +529,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-23",
-      "score": 6,
+      "score": 5,
       "pourquoi": {
         "mots": [
           {
@@ -518,7 +543,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 5
       }
     },
@@ -538,7 +563,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-23",
-      "score": 4,
+      "score": 3,
       "pourquoi": {
         "mots": [
           {
@@ -548,7 +573,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 3
       }
     },
@@ -568,7 +593,7 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-23",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [
           {
@@ -578,7 +603,7 @@
         ],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 1
       }
     },
@@ -599,12 +624,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-22",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -624,12 +649,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-23",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -649,12 +674,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-23",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -674,12 +699,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-23",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -699,12 +724,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-23",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -11856,786 +11881,6 @@
           "titre": "Valoriser la réserve communale de sécurité civile - rapport n° 120"
         }
       ]
-    },
-    {
-      "id": "777d497bc7e6623c",
-      "titre": "CF - Précision sur l’articulation des sanctions applicables en cas de non-respect des obligations permettant les échanges automatiques de renseignements",
-      "source": "BOFiP-Impôts — Actualités",
-      "source_id": "bofip-actualites",
-      "url": "https://bofip.impots.gouv.fr/bofip/15224-PGP.html/ACTU-2026-00167",
-      "date": "2026-10-28",
-      "theme": "Fiscal et comptable",
-      "resume": "CF - Précision sur l’articulation des sanctions applicables en cas de non-respect des obligations permettant les échanges automatiques de renseignements (identifiant juridique ACTU-2026-00167; publié le 28/10/2026)",
-      "importance": 2,
-      "public": [
-        "Expertise comptable"
-      ],
-      "type": "doctrine",
-      "origine": "flux",
-      "collecte_le": "2026-10-29",
-      "score": 2,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 2,
-        "bonus_fraicheur": 0,
-        "score": 2
-      }
-    },
-    {
-      "id": "fc220c12070c1954",
-      "titre": "Délits routiers - texte N° 37",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-037.html",
-      "date": "2026-10-28",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi supprimant l'excuse de minorité pour les délits routiers : texte N° 37 de M. Dany WATTEBLED, déposé au Sénat le 13 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-28",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "45c1295677a0b68a",
-      "titre": "Droit des victimes à l'information et à la compréhension des procédures - texte de la commission N° 107",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-107.html",
-      "date": "2026-10-28",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi relative au droit des victimes à l'information et à la compréhension des procédures et décisions de justice : texte de la commission N° 107 déposé le 27 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-28",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      },
-      "autres_sources": [
-        {
-          "source": "Sénat — Derniers rapports",
-          "url": "https://www.senat.fr/rap/l26-106/l26-106.html",
-          "titre": "Droit des victimes à l'information et à la compréhension des procédures - rapport n° 106"
-        }
-      ]
-    },
-    {
-      "id": "0ac846c9f1cb73b3",
-      "titre": "Engagement associatif et citoyen - texte N° 31",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-031.html",
-      "date": "2026-10-28",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi visant à mieux valoriser l'engagement associatif et citoyen tout au long de la vie : texte N° 31 de M. Dany WATTEBLED et Mme Marie-Claude LERMYTTE, déposé au Sénat le 12 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-28",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "43417ad712395614",
-      "titre": "Instaurer un moratoire sur le déremboursement des cures thermales - texte N° 99",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppr26-099.html",
-      "date": "2026-10-28",
-      "theme": "Loi de finances",
-      "resume": "Proposition de résolution en application de l'article 34-1 de la Constitution, appelant le Gouvernement à instaurer un moratoire sur le déremboursement des cures thermales : texte N° 99 de MM. Éric GOLD et Jean-Yves ROUX, déposé au Sénat le 23 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-28",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "5049c4fa78c2b29e",
-      "titre": "Loi SRU et communes accueillant un établissement pénitentiaire - texte N° 42",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-042.html",
-      "date": "2026-10-28",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi en faveur d'une application raisonnée de l'article 55 de la loi SRU dans les communes accueillant un établissement pénitentiaire : texte N° 42 de M. Dany WATTEBLED, déposé au Sénat le 13 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-28",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "6afd3e52046dffa1",
-      "titre": "N° 3398 - Proposition de loi, modifiée par le Sénat, simplifiant l'ouverture des débits de boissons en zone rurale",
-      "source": "Assemblée nationale — Commission des affaires sociales",
-      "source_id": "an-commission-affaires-sociales",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3398.asp",
-      "date": "2026-10-28",
-      "theme": "Sécurité sociale",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Social / paie"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-29",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "51a2addc8ee5f8d3",
-      "titre": "Risques d'intoxication au monoxyde de carbone - texte N° 27",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-027.html",
-      "date": "2026-10-28",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi relative à la prévention des risques d'intoxication au monoxyde de carbone : texte N° 27 de M. Dany WATTEBLED et Mme Marie-Claude LERMYTTE, déposé au Sénat le 12 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-28",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "5586456f95b76cbd",
-      "titre": "Suppression des titres de séjour territorialisés à Mayotte - texte N° 104",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-104.html",
-      "date": "2026-10-28",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi visant à la suppression des titres de séjour territorialisés à Mayotte : texte N° 104 résultat des travaux de la commission le 27 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-28",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      },
-      "autres_sources": [
-        {
-          "source": "Sénat — Derniers rapports",
-          "url": "https://www.senat.fr/rap/l26-103/l26-103.html",
-          "titre": "Suppression des titres de séjour territorialisés à Mayotte - rapport n° 103"
-        }
-      ]
-    },
-    {
-      "id": "7c0dcd522a575bc5",
-      "titre": "Victimes de violences conjugales - texte N° 30",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-030.html",
-      "date": "2026-10-28",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi créant un dispositif d'accompagnateur vigilant au bénéfice des victimes de violences conjugales : texte N° 30 de M. Dany WATTEBLED et Mme Marie-Claude LERMYTTE, déposé au Sénat le 12 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-28",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "28871c19f384fc50",
-      "titre": "Zones de protection des aires d'alimentation des captages - texte N° 36",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-036.html",
-      "date": "2026-10-28",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi visant à prendre en compte les zones de protection des aires d'alimentation des captages dans l'application de la loi SRU : texte N° 36 de M. Dany WATTEBLED, déposé au Sénat le 13 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-28",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "23c60fcfafd01621",
-      "titre": "N° 3400 rapport d'information - Rapport d'information de Mme Julie Delpech et Mme Sarah Legrain déposé par la délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes sur le projet de loi de finances pour 2027",
-      "source": "Assemblée nationale — Publications parlementaires",
-      "source_id": "an-documents",
-      "url": "https://www.assemblee-nationale.fr/17/rap-info/i3400.asp",
-      "date": "2026-10-27",
-      "theme": "Loi de finances",
-      "resume": null,
-      "importance": 5,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-30",
-      "score": 11,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "projet de loi de finances",
-            "poids": 6
-          },
-          {
-            "mot": "loi de finances",
-            "poids": 5
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 11
-      }
-    },
-    {
-      "id": "7a1f99c208b99c84",
-      "titre": "La pratique de la dépense fiscale : étude de cas européens - rapport d'information n° 80",
-      "source": "Sénat — Derniers rapports",
-      "source_id": "senat-rapports",
-      "url": "https://www.senat.fr/notice-rapport/2026/r26-080-notice.html",
-      "date": "2026-10-27",
-      "theme": "Fiscal et comptable",
-      "resume": "Rapport d'information n° 80 de M. Pascal SAVOLDELLI, fait au nom de la commission des finances : La pratique de la dépense fiscale : étude de cas européens (20 octobre 2026)",
-      "importance": 2,
-      "public": [
-        "Expertise comptable"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-27",
-      "score": 2,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "fiscal",
-            "poids": 2
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 2
-      }
-    },
-    {
-      "id": "89dbed903dda48dd",
-      "titre": "Accord France - Inde - Texte n° 20",
-      "source": "Sénat — Économie et finances, fiscalité",
-      "source_id": "senat-fiscalite",
-      "url": "https://www.senat.fr/leg/tas26-020.html",
-      "date": "2026-10-27",
-      "theme": "Fiscal et comptable",
-      "resume": "Texte",
-      "importance": 1,
-      "public": [
-        "Expertise comptable"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-28",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "a8bc0fcb8bf69f17",
-      "titre": "Accords multilatéraux concernant l'échange automatique de renseignements - Texte n° 21",
-      "source": "Sénat — Économie et finances, fiscalité",
-      "source_id": "senat-fiscalite",
-      "url": "https://www.senat.fr/leg/tas26-021.html",
-      "date": "2026-10-27",
-      "theme": "Fiscal et comptable",
-      "resume": "Texte",
-      "importance": 1,
-      "public": [
-        "Expertise comptable"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-28",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "4d1c8a57bc184752",
-      "titre": "Contributions à l'ONF et composition de son conseil d'administration - Texte n° 15",
-      "source": "Sénat — Économie et finances, fiscalité",
-      "source_id": "senat-fiscalite",
-      "url": "https://www.senat.fr/leg/tas26-015.html",
-      "date": "2026-10-27",
-      "theme": "Fiscal et comptable",
-      "resume": "Texte",
-      "importance": 1,
-      "public": [
-        "Expertise comptable"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-28",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "178d75d3fa8590a9",
-      "titre": "N° 3402 - Proposition de loi de Mme Geneviève Darrieussecq pour une meilleure prise en charge collective des obligations légales de débroussaillement",
-      "source": "Assemblée nationale — Commission des finances",
-      "source_id": "an-commission-finances",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3402.asp",
-      "date": "2026-10-27",
-      "theme": "Loi de finances",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-28",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "239fe9c109d56465",
-      "titre": "N° 3404 - Proposition de loi de M. Alexandre Allegret-Pilot tendant à renforcer la protection des salariés licenciés en cas de liquidation judiciaire de leur employeur",
-      "source": "Assemblée nationale — Commission des affaires sociales",
-      "source_id": "an-commission-affaires-sociales",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3404.asp",
-      "date": "2026-10-27",
-      "theme": "Sécurité sociale",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Social / paie"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-28",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "3a40d7ef848f1789",
-      "titre": "N° 3411 - Proposition de loi de Mme Patricia Maussion visant à encadrer l'usage du terme fermier pour les produits laitiers",
-      "source": "Assemblée nationale — Commission des affaires économiques",
-      "source_id": "an-commission-affaires-economiques",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3411.asp",
-      "date": "2026-10-27",
-      "theme": "Économie et statistiques",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-28",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "594f5eb67159f8ce",
-      "titre": "N° 3412 - Proposition de loi de M. Éric Martineau visant à faciliter le financement de la rénovation énergétique par les économies d'énergie",
-      "source": "Assemblée nationale — Commission des finances",
-      "source_id": "an-commission-finances",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3412.asp",
-      "date": "2026-10-27",
-      "theme": "Loi de finances",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-28",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "e44ef200ab0b2bfb",
-      "titre": "N° 3413 - Proposition de loi de M. Jean-Carles Grelier portant obligation de vaccination des jeunes de 11 à 26 ans contre les papillomavirus humains",
-      "source": "Assemblée nationale — Commission des affaires sociales",
-      "source_id": "an-commission-affaires-sociales",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3413.asp",
-      "date": "2026-10-27",
-      "theme": "Sécurité sociale",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Social / paie"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-28",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "79a52f05e6a55af9",
-      "titre": "N° 3418 - Proposition de loi de M. Cyrille Isaac-Sibille visant à généraliser les contrats locaux de santé en France",
-      "source": "Assemblée nationale — Commission des affaires sociales",
-      "source_id": "an-commission-affaires-sociales",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3418.asp",
-      "date": "2026-10-27",
-      "theme": "Sécurité sociale",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Social / paie"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-28",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "99a25da942787a6e",
-      "titre": "N° 3420 - Proposition de loi de M. Hubert Ott visant à préserver le potentiel viticole français et à donner de nouveaux outils aux élus locaux en matière de protection des espaces agricoles et d'aménagement du territoire",
-      "source": "Assemblée nationale — Commission des affaires économiques",
-      "source_id": "an-commission-affaires-economiques",
-      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3420.asp",
-      "date": "2026-10-27",
-      "theme": "Économie et statistiques",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-28",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "e8eaaf0af516dd95",
-      "titre": "Titre",
-      "source": "Conseil d'État — Actualités",
-      "source_id": "ce-actualites",
-      "url": "https://www.conseil-etat.fr/actualites/titre",
-      "date": "2026-10-27",
-      "theme": "Fiscal et comptable",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Expertise comptable"
-      ],
-      "type": null,
-      "origine": "flux",
-      "collecte_le": "2026-10-29",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "9dcfa75f04d807b7",
-      "titre": "N° 3337 tome IX - Avis de M. Stéphane Buchou sur le projet de loi de finances pour 2027 (n°3210).",
-      "source": "Assemblée nationale — Commission des affaires économiques",
-      "source_id": "an-commission-affaires-economiques",
-      "url": "https://www.assemblee-nationale.fr/17/budget/plf2027/a3337-tIX.asp",
-      "date": "2026-10-26",
-      "theme": "Loi de finances",
-      "resume": null,
-      "importance": 5,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-27",
-      "score": 11,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "projet de loi de finances",
-            "poids": 6
-          },
-          {
-            "mot": "loi de finances",
-            "poids": 5
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 11
-      }
-    },
-    {
-      "id": "7475c4d21baf0d47",
-      "titre": "RPPM - Modification des emplois éligibles au PEA et au PEA-PME et aménagement des modalités de fonctionnement du PEA et du PEA-PME (loi n° 2025-127 du 14 février 2025 de finances pour 2025, art. 92 et 93 ; loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 24)",
-      "source": "BOFiP-Impôts — Actualités",
-      "source_id": "bofip-actualites",
-      "url": "https://bofip.impots.gouv.fr/bofip/14721-PGP.html/ACTU-2025-00113",
-      "date": "2026-10-26",
-      "theme": "Économie et statistiques",
-      "resume": "RPPM - Modification des emplois éligibles au PEA et au PEA-PME et aménagement des modalités de fonctionnement du PEA et du PEA-PME (loi n° 2025-127 du 14 février 2025 de finances pour 2025, art. 92 et 93 ; loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 24) (identifiant juridique…",
-      "importance": 3,
-      "public": [
-        "Conseil aux dirigeants"
-      ],
-      "type": "doctrine",
-      "origine": "flux",
-      "collecte_le": "2026-10-27",
-      "score": 4,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "pme",
-            "poids": 2
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 2,
-        "bonus_fraicheur": 0,
-        "score": 4
-      }
-    },
-    {
-      "id": "96fa9b84ffeb993b",
-      "titre": "N° 3350 rapport - Rapport de M. Hadrien Clouet sur la proposition de loi de M. Hadrien Clouet et plusieurs de ses collègues visant l'augmentation des salaires et des pensions (3176).",
-      "source": "Assemblée nationale — Commission des affaires sociales",
-      "source_id": "an-commission-affaires-sociales",
-      "url": "https://www.assemblee-nationale.fr/17/rapports/r3350.asp",
-      "date": "2026-10-26",
-      "theme": "Sécurité sociale",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Social / paie"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-27",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "a1f030883a27ebce",
-      "titre": "N° 3381 rapport - Rapport de Mme Marianne Maximi sur la proposition de loi de Mme Marianne Maximi et plusieurs de ses collègues pour protéger durablement les jeunes majeurs de l'aide sociale à l'enfance et de la protection judiciaire de la jeunesse (2774).",
-      "source": "Assemblée nationale — Commission des affaires sociales",
-      "source_id": "an-commission-affaires-sociales",
-      "url": "https://www.assemblee-nationale.fr/17/rapports/r3381.asp",
-      "date": "2026-10-26",
-      "theme": "Sécurité sociale",
-      "resume": null,
-      "importance": 1,
-      "public": [
-        "Social / paie"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-27",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
-    },
-    {
-      "id": "39754c003c9831a7",
-      "titre": "Simplifier l'ouverture des débits de boissons en zone rurale - Texte n° 16",
-      "source": "Sénat — PME, commerce et artisanat",
-      "source_id": "senat-pme",
-      "url": "https://www.senat.fr/leg/tas26-016.html",
-      "date": "2026-10-26",
-      "theme": "Économie et statistiques",
-      "resume": "Texte",
-      "importance": 1,
-      "public": [
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-10-27",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
     }
   ],
   "indicateurs": [
@@ -12647,7 +11892,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011812232",
       "date_publication": "2026-12-11",
-      "collecte_le": "2026-12-25"
+      "collecte_le": "2026-12-28"
     },
     {
       "source_id": "insee-bdm",
@@ -12657,7 +11902,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011794844",
       "date_publication": "2026-11-27",
-      "collecte_le": "2026-12-25"
+      "collecte_le": "2026-12-28"
     },
     {
       "source_id": "insee-bdm",
@@ -12667,7 +11912,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
       "date_publication": "2026-11-10",
-      "collecte_le": "2026-12-25"
+      "collecte_le": "2026-12-28"
     },
     {
       "source_id": "insee-bdm",
@@ -12677,7 +11922,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001565530",
       "date_publication": "2026-12-17",
-      "collecte_le": "2026-12-25"
+      "collecte_le": "2026-12-28"
     },
     {
       "source_id": "insee-bdm",
@@ -12687,47 +11932,47 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/010755537",
       "date_publication": "2026-12-18",
-      "collecte_le": "2026-12-25"
+      "collecte_le": "2026-12-28"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Créations d’entreprises en Ille-et-Vilaine",
-      "valeur": "201 annonces",
-      "periode": "du 18/12/2026 au 24/12/2026",
+      "valeur": "140 annonces",
+      "periode": "du 21/12/2026 au 27/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-24",
-      "collecte_le": "2026-12-25"
+      "date_publication": "2026-12-27",
+      "collecte_le": "2026-12-28"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Procédures collectives en Ille-et-Vilaine",
-      "valeur": "118 annonces",
-      "periode": "du 18/12/2026 au 24/12/2026",
+      "valeur": "101 annonces",
+      "periode": "du 21/12/2026 au 27/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-24",
-      "collecte_le": "2026-12-25"
+      "date_publication": "2026-12-27",
+      "collecte_le": "2026-12-28"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Ventes et cessions de fonds en Ille-et-Vilaine",
-      "valeur": "23 annonces",
-      "periode": "du 18/12/2026 au 24/12/2026",
+      "valeur": "15 annonces",
+      "periode": "du 21/12/2026 au 27/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-24",
-      "collecte_le": "2026-12-25"
+      "date_publication": "2026-12-27",
+      "collecte_le": "2026-12-28"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Radiations en Ille-et-Vilaine",
-      "valeur": "222 annonces",
-      "periode": "du 18/12/2026 au 24/12/2026",
+      "valeur": "132 annonces",
+      "periode": "du 21/12/2026 au 27/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-24",
-      "collecte_le": "2026-12-25"
+      "date_publication": "2026-12-27",
+      "collecte_le": "2026-12-28"
     }
   ],
   "suivi": {
@@ -12799,7 +12044,7 @@
       ],
       "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
-      "mis_a_jour_le": "2026-12-25",
+      "mis_a_jour_le": "2026-12-28",
       "mesures": {
         "libelle": "Projet de loi n° 3210 (texte déposé par le Gouvernement)",
         "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi",
@@ -14113,8 +13358,641 @@
       ],
       "source": "Assemblée nationale et Sénat — dossiers législatifs",
       "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
-      "mis_a_jour_le": "2026-12-25",
-      "mesures": null,
+      "mis_a_jour_le": "2026-12-28",
+      "mesures": {
+        "libelle": "Projet de loi n° 3211 (texte déposé par le Gouvernement)",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3211_projet-loi",
+        "articles": [
+          {
+            "numero": "1er",
+            "intitule": "Rectification des tableaux d’équilibre",
+            "partie": "Dispositions relatives aux recettes et à l’équilibre financier de la sécurité sociale pour l’exercice 2026",
+            "groupe": null,
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "2",
+            "intitule": "Rectification de l’ONDAM et des sous‑objectifs ONDAM",
+            "partie": "Dispositions relatives aux recettes et à l’équilibre financier de la sécurité sociale pour l’exercice 2026",
+            "groupe": null,
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "3",
+            "intitule": "Rectification des contributions des régimes d’assurance maladie et de la 5ème branche au FMIS et de la 5ème branche au FIR des ARS",
+            "partie": "Dispositions relatives aux recettes et à l’équilibre financier de la sécurité sociale pour l’exercice 2026",
+            "groupe": null,
+            "theme": "Sécurité sociale",
+            "importance": 2,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "4",
+            "intitule": "Aide aux cotisants affectés par les incendies et le cyclone Chido et soutien aux employeurs de sapeurs‑pompiers volontaires",
+            "partie": "Dispositions relatives aux recettes et à l’équilibre financier de la sécurité sociale pour l’exercice 2027",
+            "groupe": "DISPOSITIONS RELATIVES AUX RECETTES, AU RECOUVREMENT ET À LA TRÉSORERIE",
+            "theme": "Sécurité sociale",
+            "importance": 3,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": "Social et paie"
+          },
+          {
+            "numero": "5",
+            "intitule": "Suppression des exonérations sociales applicables aux ateliers et chantiers d’insertion publics",
+            "partie": "Dispositions relatives aux recettes et à l’équilibre financier de la sécurité sociale pour l’exercice 2027",
+            "groupe": "DISPOSITIONS RELATIVES AUX RECETTES, AU RECOUVREMENT ET À LA TRÉSORERIE",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "6",
+            "intitule": "[Simplifier le régime social applicable aux indemnités de rupture du contrat de travail]",
+            "partie": "Dispositions relatives aux recettes et à l’équilibre financier de la sécurité sociale pour l’exercice 2027",
+            "groupe": "DISPOSITIONS RELATIVES AUX RECETTES, AU RECOUVREMENT ET À LA TRÉSORERIE",
+            "theme": "Sécurité sociale",
+            "importance": 5,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": "Social et paie"
+          },
+          {
+            "numero": "7",
+            "intitule": "Rationaliser l’assiette des allègements généraux de cotisations sociales",
+            "partie": "Dispositions relatives aux recettes et à l’équilibre financier de la sécurité sociale pour l’exercice 2027",
+            "groupe": "DISPOSITIONS RELATIVES AUX RECETTES, AU RECOUVREMENT ET À LA TRÉSORERIE",
+            "theme": "Sécurité sociale",
+            "importance": 5,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": "Social et paie"
+          },
+          {
+            "numero": "8",
+            "intitule": "Extension de la « taxe soda » à des produits sucrés et transformés",
+            "partie": "Dispositions relatives aux recettes et à l’équilibre financier de la sécurité sociale pour l’exercice 2027",
+            "groupe": "DISPOSITIONS RELATIVES AUX RECETTES, AU RECOUVREMENT ET À LA TRÉSORERIE",
+            "theme": "Sécurité sociale",
+            "importance": 3,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": "Secteurs d’activité"
+          },
+          {
+            "numero": "9",
+            "intitule": "Régulation macroéconomique des dispositifs médicaux",
+            "partie": "Dispositions relatives aux recettes et à l’équilibre financier de la sécurité sociale pour l’exercice 2027",
+            "groupe": "DISPOSITIONS RELATIVES AUX RECETTES, AU RECOUVREMENT ET À LA TRÉSORERIE",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "10",
+            "intitule": "Amélioration de la régulation de la chaîne de valeur de la distribution du médicament",
+            "partie": "Dispositions relatives aux recettes et à l’équilibre financier de la sécurité sociale pour l’exercice 2027",
+            "groupe": "DISPOSITIONS RELATIVES AUX RECETTES, AU RECOUVREMENT ET À LA TRÉSORERIE",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "11",
+            "intitule": "Régulation macro‑économique des produits de santé",
+            "partie": "Dispositions relatives aux recettes et à l’équilibre financier de la sécurité sociale pour l’exercice 2027",
+            "groupe": "« Contribution à la charge des groupements de pharmacies d’officine »",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "12",
+            "intitule": "Prorogation de la contribution exceptionnelle au financement du système de santé et de la couverture santé des Français les plus précaires de 2,05 % à la charge des organismes complémentaires au titre de 2027",
+            "partie": "Dispositions relatives aux recettes et à l’équilibre financier de la sécurité sociale pour l’exercice 2027",
+            "groupe": "« Contribution à la charge des groupements de pharmacies d’officine »",
+            "theme": "Sécurité sociale",
+            "importance": 3,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": "Secteurs d’activité"
+          },
+          {
+            "numero": "13",
+            "intitule": "Réforme du financement des départements pour les dépenses APA/PCH",
+            "partie": "Dispositions relatives aux recettes et à l’équilibre financier de la sécurité sociale pour l’exercice 2027",
+            "groupe": "« Contribution à la charge des groupements de pharmacies d’officine »",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "14",
+            "intitule": "Clarifier les transferts financiers au sein de la sécurité sociale",
+            "partie": "Dispositions relatives aux recettes et à l’équilibre financier de la sécurité sociale pour l’exercice 2027",
+            "groupe": "« Contribution à la charge des groupements de pharmacies d’officine »",
+            "theme": "Sécurité sociale",
+            "importance": 2,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "15",
+            "intitule": "Approbation du montant de la compensation des exonérations ciblées",
+            "partie": "Dispositions relatives aux recettes et à l’équilibre financier de la sécurité sociale pour l’exercice 2027",
+            "groupe": "CONDITIONS GÉNÉRALES DE L’ÉQUILIBRE FINANCIER DE LA SÉCURITE SOCIALE",
+            "theme": "Sécurité sociale",
+            "importance": 2,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "16",
+            "intitule": "Tableau d’équilibre 2027",
+            "partie": "Dispositions relatives aux recettes et à l’équilibre financier de la sécurité sociale pour l’exercice 2027",
+            "groupe": "CONDITIONS GÉNÉRALES DE L’ÉQUILIBRE FINANCIER DE LA SÉCURITE SOCIALE",
+            "theme": "Sécurité sociale",
+            "importance": 3,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": "Finances publiques"
+          },
+          {
+            "numero": "17",
+            "intitule": "Objectif d’amortissement de la dette sociale et prévisions sur les recettes du FRR",
+            "partie": "Dispositions relatives aux recettes et à l’équilibre financier de la sécurité sociale pour l’exercice 2027",
+            "groupe": "CONDITIONS GÉNÉRALES DE L’ÉQUILIBRE FINANCIER DE LA SÉCURITE SOCIALE",
+            "theme": "Sécurité sociale",
+            "importance": 2,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "18",
+            "intitule": "Liste et plafonds de trésorerie des régimes et organismes habilités à recourir à des ressources non permanentes",
+            "partie": "Dispositions relatives aux recettes et à l’équilibre financier de la sécurité sociale pour l’exercice 2027",
+            "groupe": "CONDITIONS GÉNÉRALES DE L’ÉQUILIBRE FINANCIER DE LA SÉCURITE SOCIALE",
+            "theme": "Sécurité sociale",
+            "importance": 2,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "19",
+            "intitule": "Approbation du rapport sur l’évolution pluriannuelle du financement de la sécurité sociale (annexe \"A\")",
+            "partie": "Dispositions relatives aux recettes et à l’équilibre financier de la sécurité sociale pour l’exercice 2027",
+            "groupe": "CONDITIONS GÉNÉRALES DE L’ÉQUILIBRE FINANCIER DE LA SÉCURITE SOCIALE",
+            "theme": "Sécurité sociale",
+            "importance": 2,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "20",
+            "intitule": "Renforcer la coordination entre le médecin traitant, le médecin du travail et le médecin conseil pour améliorer le suivi médical des personnes en arrêts de travail de longue durée et prévenir la désinsertion professionnelle",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "RENFORCER L’ACCÈS AUX SOINS",
+            "theme": "Sécurité sociale",
+            "importance": 4,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": "Social et paie"
+          },
+          {
+            "numero": "21",
+            "intitule": "Renforcer l’accès aux soins : déployer une mission de solidarité territoriale pour les médecins en soutien du réseau France Santé",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "RENFORCER L’ACCÈS AUX SOINS",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "22",
+            "intitule": "Conforter le mode de rémunération de structures d’exercice coordonné pour renforcer l’accès aux soins des personnes vulnérables",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "« Mission de solidarité territoriale",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "23",
+            "intitule": "Permettre la prise en charge des actes d’assistance à la téléconsultation pour les infirmiers salariés intervenant au domicile des patients",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "« Financement spécifique des centres de santé et des maisons de santé assurant une « démarche participative en santé",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "24",
+            "intitule": "Renforcer l’accès aux soins des enfants pris en charge par le service d’aide sociale à l’enfance",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "« Financement spécifique des centres de santé et des maisons de santé assurant une « démarche participative en santé",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "25",
+            "intitule": "MO36- Renforcer la prise en charge sanitaire des mineurs victimes de violences",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "« Financement spécifique des centres de santé et des maisons de santé assurant une « démarche participative en santé",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "26",
+            "intitule": "Mise en place de la complémentaire santé au bénéfice des agents de la fonction publique hospitalière (FPH)",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "« Financement spécifique des centres de santé et des maisons de santé assurant une « démarche participative en santé",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "27",
+            "intitule": "Favoriser l’accès à la vaccination",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "CONSOLIDER LES DISPOSITIFS DE PRÉVENTION EN SANTÉ",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "28",
+            "intitule": "Préserver l’efficacité des médicaments antibiotiques et sécuriser leur disponibilité",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "CONSOLIDER LES DISPOSITIFS DE PRÉVENTION EN SANTÉ",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "29",
+            "intitule": "Renforcer l’accessibilité aux dispositifs de prévention",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "CONSOLIDER LES DISPOSITIFS DE PRÉVENTION EN SANTÉ",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "30",
+            "intitule": "Accès aux médicaments et à l’innovation : adapter le remboursement aux progrès scientifiques et sécuriser la délivrance sans prescription",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "RENFORCER LA PERTINENCE ET L’EFFICIENCE DU SYSTÈME DE SANTÉ",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "31",
+            "intitule": "Assurer l’harmonisation et la convergence tarifaire de l’activité de radiothérapie en ville et à l’hôpital",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "RENFORCER LA PERTINENCE ET L’EFFICIENCE DU SYSTÈME DE SANTÉ",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "32",
+            "intitule": "Sécuriser les modalités de facturation à l’assurance maladie",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "RENFORCER LA PERTINENCE ET L’EFFICIENCE DU SYSTÈME DE SANTÉ",
+            "theme": "Sécurité sociale",
+            "importance": 2,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "33",
+            "intitule": "Suppression de l’ANDPC et convergence des dispositifs de développement professionnel continu et de certification périodique",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "RENFORCER LA PERTINENCE ET L’EFFICIENCE DU SYSTÈME DE SANTÉ",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Audit / CAC"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "34",
+            "intitule": "Forfaitiser et harmoniser la majoration de pension pour enfants",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "PÉRENNISER LE SYSTÈME DE RETRAITES ET LE RENDRE PLUS ÉQUITABLE",
+            "theme": "Sécurité sociale",
+            "importance": 4,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": "Retraite"
+          },
+          {
+            "numero": "35",
+            "intitule": "Dérogation exceptionnelle aux modalités de revalorisation des pensions de retraite pour 2027",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "PÉRENNISER LE SYSTÈME DE RETRAITES ET LE RENDRE PLUS ÉQUITABLE",
+            "theme": "Sécurité sociale",
+            "importance": 4,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": "Retraite"
+          },
+          {
+            "numero": "36",
+            "intitule": "Créer une allocation de remplacement bénéficiant aux non‑salariés agricoles dont un enfant est gravement malade, porteur d’un handicap ou victime d’un accident grave",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "GARANTIR L’EQUITE DES PRESTATIONS FAMILIALES",
+            "theme": "Sécurité sociale",
+            "importance": 3,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": "Secteurs d’activité"
+          },
+          {
+            "numero": "37",
+            "intitule": "Restreindre l’accès aux prestations familiales pour les étrangers extra‑UE",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "GARANTIR L’EQUITE DES PRESTATIONS FAMILIALES",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "38",
+            "intitule": "Prolongation de l’expérimentation \"fusion des sections\" (réforme du modèle de financement des EHPAD)",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "RENFORCER LA PERTINENCE DE LA PRISE EN CHARGE DE LA DEPENDANCE",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "39",
+            "intitule": "Intéressement à l’efficience des EHPAD et des services autonomie à domicile",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "RENFORCER LA PERTINENCE DE LA PRISE EN CHARGE DE LA DEPENDANCE",
+            "theme": "Sécurité sociale",
+            "importance": 3,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": "Secteurs d’activité"
+          },
+          {
+            "numero": "40",
+            "intitule": "Dotation de l’Assurance maladie au FMIS et de la CNSA aux ARS",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "DOTATIONS ET OBJECTIFS DE DEPENSES DES BRANCHES ET DES ORGANISMES CONCOURANT AU FINANCEMENT DES REGIMES OBLIGATOIRES",
+            "theme": "Sécurité sociale",
+            "importance": 2,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "41",
+            "intitule": "Dotation aux opérateurs financés par le 6ème sous‑objectif",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "DOTATIONS ET OBJECTIFS DE DEPENSES DES BRANCHES ET DES ORGANISMES CONCOURANT AU FINANCEMENT DES REGIMES OBLIGATOIRES",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "42",
+            "intitule": "Objectif de dépenses de la branche maladie, maternité, invalidité et décès",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "DOTATIONS ET OBJECTIFS DE DEPENSES DES BRANCHES ET DES ORGANISMES CONCOURANT AU FINANCEMENT DES REGIMES OBLIGATOIRES",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "43",
+            "intitule": "ONDAM et sous objectifs de l’ONDAM",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "DOTATIONS ET OBJECTIFS DE DEPENSES DES BRANCHES ET DES ORGANISMES CONCOURANT AU FINANCEMENT DES REGIMES OBLIGATOIRES",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "44",
+            "intitule": "Dotations au FIVA et au FCAATA, transfert de la compensation de sous‑déclaration ATMP et dépenses engendrées par les dispositifs de prise en compte de la pénibilité",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "DOTATIONS ET OBJECTIFS DE DEPENSES DES BRANCHES ET DES ORGANISMES CONCOURANT AU FINANCEMENT DES REGIMES OBLIGATOIRES",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Expertise comptable"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "45",
+            "intitule": "Objectif de dépenses de la branche ATMP",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "DOTATIONS ET OBJECTIFS DE DEPENSES DES BRANCHES ET DES ORGANISMES CONCOURANT AU FINANCEMENT DES REGIMES OBLIGATOIRES",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "46",
+            "intitule": "Objectif de dépenses de la branche vieillesse",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "DOTATIONS ET OBJECTIFS DE DEPENSES DES BRANCHES ET DES ORGANISMES CONCOURANT AU FINANCEMENT DES REGIMES OBLIGATOIRES",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "47",
+            "intitule": "Objectif de dépenses de la branche famille",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "DOTATIONS ET OBJECTIFS DE DEPENSES DES BRANCHES ET DES ORGANISMES CONCOURANT AU FINANCEMENT DES REGIMES OBLIGATOIRES",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          },
+          {
+            "numero": "48",
+            "intitule": "Objectif de dépenses de la branche autonomie",
+            "partie": "Dispositions relatives aux dépenses pour l’exercice 2027",
+            "groupe": "DOTATIONS ET OBJECTIFS DE DEPENSES DES BRANCHES ET DES ORGANISMES CONCOURANT AU FINANCEMENT DES REGIMES OBLIGATOIRES",
+            "theme": "Sécurité sociale",
+            "importance": 1,
+            "public": [
+              "Social / paie"
+            ],
+            "url": null,
+            "rubrique": null
+          }
+        ],
+        "hierarchie": {
+          "origine": "pole",
+          "etablie_le": "2026-10-08"
+        }
+      },
       "url_senat": "https://www.senat.fr/dossier-legislatif/plfss2027.html",
       "mots_cles": [
         "financement de la sécurité sociale",
@@ -14672,6 +14550,16 @@
       "date": "2027-03-22",
       "titre": "Travailleurs indépendants : prélèvement mensuel des cotisations (échéance du 20)",
       "detail": "Pour ceux qui ont choisi le prélèvement le 20 de chaque mois.",
+      "categorie": "social",
+      "source": "Urssaf",
+      "url": "https://www.urssaf.fr/accueil/independant/comprendre-payer-cotisations/calendrier-paiement-cotisations.html",
+      "origine": "saisie"
+    },
+    {
+      "id": "urssaf-ti-mensuel-5-2027-04-05",
+      "date": "2027-04-05",
+      "titre": "Travailleurs indépendants : prélèvement mensuel des cotisations (échéance du 5)",
+      "detail": "Prélèvement le 5 de chaque mois, de janvier à décembre (date par défaut). Montants sur l'échéancier de l'espace en ligne Urssaf.",
       "categorie": "social",
       "source": "Urssaf",
       "url": "https://www.urssaf.fr/accueil/independant/comprendre-payer-cotisations/calendrier-paiement-cotisations.html",
