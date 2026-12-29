@@ -2,6 +2,329 @@
   "mois": "2026-10",
   "articles": [
     {
+      "id": "12807b50bdb20223",
+      "titre": "Texte adopté n° 361 - Proposition de loi, adoptée, par l'Assemblée nationale, visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles",
+      "source": "Assemblée nationale — Publications parlementaires",
+      "source_id": "an-documents",
+      "url": "https://www.assemblee-nationale.fr/17/ta/ta0361.asp",
+      "date": "2026-10-29",
+      "theme": "Sécurité sociale",
+      "resume": null,
+      "importance": 2,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-30",
+      "score": 2,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "sécurité sociale",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 2
+      }
+    },
+    {
+      "id": "b6714ca43271b67c",
+      "titre": "Améliorer la gestion des biens des sections de commune - texte de la commission N° 114",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-114.html",
+      "date": "2026-10-29",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à améliorer la gestion des biens des sections de commune : texte de la commission N° 114 déposé le 28 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-29",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      },
+      "autres_sources": [
+        {
+          "source": "Sénat — Derniers rapports",
+          "url": "https://www.senat.fr/rap/l26-113/l26-113.html",
+          "titre": "Améliorer la gestion des biens des sections de commune - rapport n° 113"
+        }
+      ]
+    },
+    {
+      "id": "efac2bcbf861eb88",
+      "titre": "Créer un parc social d'un million d'automobiles électriques à loyer modéré - texte N° 95",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-095.html",
+      "date": "2026-10-29",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à créer un parc social d'un million d'automobiles électriques à loyer modéré : texte N° 95 de M. Daniel SALMON et plusieurs de ses collègues, déposé au Sénat le 22 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-29",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "4a4a419ae74c8f49",
+      "titre": "Faciliter l'emploi des étrangers dans les secteurs d'activités en tension - texte N° 118",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-118.html",
+      "date": "2026-10-29",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à faciliter l'emploi des étrangers dans les secteurs d'activités en tension : texte N° 118 résultat des travaux de la commission le 28 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-29",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      },
+      "autres_sources": [
+        {
+          "source": "Sénat — Derniers rapports",
+          "url": "https://www.senat.fr/rap/l26-117/l26-117.html",
+          "titre": "Faciliter l'emploi des étrangers dans les secteurs d'activités en tension - rapport n° 117"
+        }
+      ]
+    },
+    {
+      "id": "c65c834eb7eb1b47",
+      "titre": "Le Contrat d'objectifs et de moyens de l'Agence française de développement (AFD) - rapport d'information n° 119",
+      "source": "Sénat — Derniers rapports",
+      "source_id": "senat-rapports",
+      "url": "https://www.senat.fr/notice-rapport/2026/r26-119-notice.html",
+      "date": "2026-10-29",
+      "theme": "Loi de finances",
+      "resume": "Rapport d'information n° 119 de MM. Christian CAMBON et François REBSAMEN, fait au nom de la commission des affaires étrangères, de la défense et des forces armées : Le Contrat d'objectifs et de moyens de l'Agence française de développement (AFD) (28 octobre 2026)",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-29",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "4f52d1f5c6f05819",
+      "titre": "N° 3296 - Proposition de loi organique de M. Philippe Brun relative au régime des services votés",
+      "source": "Assemblée nationale — Commission des finances",
+      "source_id": "an-commission-finances",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3296.asp",
+      "date": "2026-10-29",
+      "theme": "Loi de finances",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-30",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "38703299042b330f",
+      "titre": "N° 3393 - Proposition de loi, modifiée par le Sénat pour retrouver la confiance et l'équilibre dans les rapports locatifs",
+      "source": "Assemblée nationale — Commission des affaires économiques",
+      "source_id": "an-commission-affaires-economiques",
+      "url": "https://www.assemblee-nationale.fr/17/propositions/pion3393.asp",
+      "date": "2026-10-29",
+      "theme": "Économie et statistiques",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-30",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "08b542731e5aab88",
+      "titre": "Prévention des conflits d’intérêts : Le Conseil d’État précise les règles et l’office de la Haute autorité pour la transparence de la vie publique",
+      "source": "Conseil d'État — Actualités",
+      "source_id": "ce-actualites",
+      "url": "https://www.conseil-etat.fr/actualites/prevention-des-conflits-d-interets-le-conseil-d-etat-precise-les-regles-et-l-office-de-la-haute-autorite-pour-la-transparence-de-la-vie-publique",
+      "date": "2026-10-29",
+      "theme": "Fiscal et comptable",
+      "resume": null,
+      "importance": 1,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": null,
+      "origine": "flux",
+      "collecte_le": "2026-11-02",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "48818e42a3831454",
+      "titre": "Protéger les demandeurs de logement contre les sollicitations sexuelles - texte de la commission N° 112",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-112.html",
+      "date": "2026-10-29",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à protéger les demandeurs de logement contre les sollicitations sexuelles abusives : texte de la commission N° 112 déposé le 28 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-29",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      },
+      "autres_sources": [
+        {
+          "source": "Sénat — Derniers rapports",
+          "url": "https://www.senat.fr/rap/l26-111/l26-111.html",
+          "titre": "Protéger les demandeurs de logement contre les sollicitations sexuelles - rapport n° 111"
+        }
+      ]
+    },
+    {
+      "id": "ff2351f1a15271a4",
+      "titre": "Résoudre le fléau des désordres fonciers outre-mer - texte de la commission N° 116",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-116.html",
+      "date": "2026-10-29",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à résoudre le fléau des désordres fonciers outre-mer : texte de la commission N° 116 déposé le 28 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-29",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      },
+      "autres_sources": [
+        {
+          "source": "Sénat — Économie et finances, fiscalité",
+          "url": "https://www.senat.fr/rap/l26-115/l26-115.html",
+          "titre": "Résoudre le fléau des désordres fonciers outre-mer - Rapport n° 115"
+        }
+      ]
+    },
+    {
+      "id": "dea2c5b5a0a22dfc",
+      "titre": "Valoriser la réserve communale de sécurité civile - texte de la commission N° 121",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-121.html",
+      "date": "2026-10-29",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à valoriser la réserve communale de sécurité civile : texte de la commission N° 121 déposé le 28 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-29",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      },
+      "autres_sources": [
+        {
+          "source": "Sénat — Derniers rapports",
+          "url": "https://www.senat.fr/rap/l26-120/l26-120.html",
+          "titre": "Valoriser la réserve communale de sécurité civile - rapport n° 120"
+        }
+      ]
+    },
+    {
       "id": "777d497bc7e6623c",
       "titre": "CF - Précision sur l’articulation des sanctions applicables en cas de non-respect des obligations permettant les échanges automatiques de renseignements",
       "source": "BOFiP-Impôts — Actualités",
