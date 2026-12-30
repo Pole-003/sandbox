@@ -2,6 +2,192 @@
   "mois": "2026-10",
   "articles": [
     {
+      "id": "f1e3f12f84ae58ad",
+      "titre": "Adaptation du code de la justice pénale des mineurs - texte N° 105",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-105.html",
+      "date": "2026-10-30",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi portant diverses mesures d'adaptation du code de la justice pénale des mineurs et visant à tirer les conséquences de diverses décisions du Conseil constitutionnel en matière pénale : texte N° 105 de MM. Louis VOGEL et Jean-Baptiste BLANC, déposé au Sénat le 27 octobre 2026",
+      "importance": 2,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-11-05",
+      "score": 2,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "conseil constitutionnel",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 2
+      }
+    },
+    {
+      "id": "160cdf485f9997af",
+      "titre": "Création d'une délégation parlementaire au numérique - texte N° 101",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-101.html",
+      "date": "2026-10-30",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à la création d'une délégation parlementaire au numériquevisant à la création d'une délégation parlementaire au numérique : texte N° 101 de Mme Nathalie GOULET, déposé au Sénat le 26 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-30",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "4c91be1d0d729769",
+      "titre": "Ouvertures de casinos - texte N° 51",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-051.html",
+      "date": "2026-10-30",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à poursuivre la réduction des inégalités territoriales pour les ouvertures de casinos : texte N° 51 de M. Jean-Luc BRAULT, déposé au Sénat le 14 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-30",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "783e90398324aac7",
+      "titre": "Prescription acquisitive dans les collectivités régies par l'article 73 - texte N° 126",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-126.html",
+      "date": "2026-10-30",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à rétablir le droit commun de la prescription acquisitive dans les Collectivités régies par l'article 73 de la Constitution ainsi qu'à Saint-Martin et Saint-Barthélemy : texte N° 126 transmis au Sénat le 29 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-11-05",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "122555a96c38e64c",
+      "titre": "Protection juridique des rédactions - texte N° 102",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-102.html",
+      "date": "2026-10-30",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi aux fins d'assurer la protection juridique des rédactions : texte N° 102 de Mme Nathalie GOULET, déposé au Sénat le 26 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-30",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "8861e78639862fda",
+      "titre": "Reconnaître le génocide du peuple yézidi commis par Daech - texte N° 100",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-100.html",
+      "date": "2026-10-30",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à reconnaître le génocide du peuple yézidi commis par Daech : texte N° 100 de Mme Nathalie GOULET, déposé au Sénat le 26 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-30",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
+      "id": "1776f13a08fa25e2",
+      "titre": "Supprimer le recours systématique à l'atténuation de responsabilité des mineurs - texte N° 97",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-097.html",
+      "date": "2026-10-30",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à supprimer le recours systématique à l'atténuation de responsabilité pour les mineurs : texte N° 97 de M. Joshua HOCHART et plusieurs de ses collègues, déposé au Sénat le 22 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-10-30",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
       "id": "12807b50bdb20223",
       "titre": "Texte adopté n° 361 - Proposition de loi, adoptée, par l'Assemblée nationale, visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles",
       "source": "Assemblée nationale — Publications parlementaires",
