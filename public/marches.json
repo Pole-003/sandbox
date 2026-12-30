@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere_le": "2026-12-30T15:51:17.365Z",
+  "genere_le": "2026-12-30T20:49:13.955Z",
   "indicateurs": [
     {
       "id": "dette",
@@ -2738,44 +2738,32 @@
       "decimales": 2,
       "genre": "niveau",
       "nature": "quotidien, publié chaque semaine",
-      "valeur": 93.05,
-      "date_valeur": "2026-12-22",
-      "recupere_le": "2026-12-23T20:00:25.469Z",
+      "valeur": 88.09,
+      "date_valeur": "2026-12-29",
+      "recupere_le": "2026-12-30T20:49:13.955Z",
       "variations": {
         "precedente": {
-          "depuis": "2026-12-21",
-          "absolue": 1.04,
-          "relative": 1.1303
+          "depuis": "2026-12-24",
+          "absolue": -2.02,
+          "relative": -2.2417
         },
         "un_mois": {
-          "depuis": "2026-11-20",
-          "absolue": 0.29,
-          "relative": 0.3126
+          "depuis": "2026-11-27",
+          "absolue": -11.82,
+          "relative": -11.8306
         },
         "debut_annee": {
           "depuis": "2025-12-31",
-          "absolue": 31.7,
-          "relative": 51.6707
+          "absolue": 26.74,
+          "relative": 43.586
         },
         "un_an": {
-          "depuis": "2025-12-22",
-          "absolue": 30.83,
-          "relative": 49.55
+          "depuis": "2025-12-29",
+          "absolue": 24.99,
+          "relative": 39.6038
         }
       },
       "historique": [
-        [
-          "2024-12-23",
-          72.12
-        ],
-        [
-          "2024-12-24",
-          73.5
-        ],
-        [
-          "2024-12-27",
-          73.77
-        ],
         [
           "2024-12-30",
           74.24
@@ -4787,6 +4775,18 @@
         [
           "2026-12-22",
           93.05
+        ],
+        [
+          "2026-12-23",
+          90.23
+        ],
+        [
+          "2026-12-24",
+          90.11
+        ],
+        [
+          "2026-12-29",
+          88.09
         ]
       ],
       "complements": [],
@@ -4806,19 +4806,15 @@
         "tolerance_jours_ouvres": 2
       },
       "prochaine_publication": {
-        "date": "2026-12-30",
+        "date": "2027-01-06",
         "heure": "19:00",
         "estimee": true
       },
-      "derniere_tentative": "2026-12-23T20:00:25.469Z",
-      "derniere_reussite": "2026-12-23T20:00:25.469Z",
+      "derniere_tentative": "2026-12-30T20:49:13.955Z",
+      "derniere_reussite": "2026-12-30T20:49:13.955Z",
       "derniere_erreur": null,
       "remarque": null,
       "journal": [
-        {
-          "date": "2026-11-25",
-          "etat": "ok"
-        },
         {
           "date": "2026-12-03",
           "etat": "ok"
@@ -4833,6 +4829,10 @@
         },
         {
           "date": "2026-12-23",
+          "etat": "ok"
+        },
+        {
+          "date": "2026-12-30",
           "etat": "ok"
         }
       ]
