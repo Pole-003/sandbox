@@ -2,6 +2,62 @@
   "mois": "2026-10",
   "articles": [
     {
+      "id": "03d8a15b16231941",
+      "titre": "Parcours de soins pour toutes les victimes de violences sexuelles - texte N° 128",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-128.html",
+      "date": "2026-10-31",
+      "theme": "Sécurité sociale",
+      "resume": "Proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles : texte N° 128 transmis au Sénat le 29 octobre 2026",
+      "importance": 2,
+      "public": [
+        "Social / paie"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-11-05",
+      "score": 2,
+      "pourquoi": {
+        "mots": [
+          {
+            "mot": "sécurité sociale",
+            "poids": 2
+          }
+        ],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 2
+      }
+    },
+    {
+      "id": "c12946e3bca1f69c",
+      "titre": "Transparence, l'équité et l'information dans l'accès à l'enseignement supérieur - texte N° 109",
+      "source": "Sénat — Derniers textes",
+      "source_id": "senat-textes",
+      "url": "https://www.senat.fr/leg/ppl26-109.html",
+      "date": "2026-10-31",
+      "theme": "Loi de finances",
+      "resume": "Proposition de loi visant à renforcer la transparence, l'équité et l'information dans l'accès à l'enseignementsupérieur : texte N° 109 de M. Ahmed LAOUEDJ, déposé au Sénat le 27 octobre 2026",
+      "importance": 1,
+      "public": [
+        "Expertise comptable",
+        "Conseil aux dirigeants"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-11-05",
+      "score": 0,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 0,
+        "score": 0
+      }
+    },
+    {
       "id": "f1e3f12f84ae58ad",
       "titre": "Adaptation du code de la justice pénale des mineurs - texte N° 105",
       "source": "Sénat — Derniers textes",

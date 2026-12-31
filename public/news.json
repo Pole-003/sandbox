@@ -1,7 +1,32 @@
 {
   "version": 1,
-  "genere_le": "2026-12-30T12:59:43.046Z",
+  "genere_le": "2026-12-31T13:19:29.969Z",
   "articles": [
+    {
+      "id": "a46b3ec7136a924d",
+      "titre": "Moderniser et rééquilibrer le fonctionnement du titre-restaurant - Texte n° 43",
+      "source": "Sénat — Économie et finances, fiscalité",
+      "source_id": "senat-fiscalite",
+      "url": "https://www.senat.fr/leg/tas26-043.html",
+      "date": "2026-12-30",
+      "theme": "Fiscal et comptable",
+      "resume": "Texte",
+      "importance": 1,
+      "public": [
+        "Expertise comptable"
+      ],
+      "type": "texte_officiel",
+      "origine": "flux",
+      "collecte_le": "2026-12-31",
+      "score": 2,
+      "pourquoi": {
+        "mots": [],
+        "coefficient": 1,
+        "bonus_source": 0,
+        "bonus_fraicheur": 2,
+        "score": 0
+      }
+    },
     {
       "id": "ee98aec60e36a357",
       "titre": "N° 3672 - Proposition de loi, modifiée par le Sénat, visant à renforcer les garanties de gratuité et à encadrer les tarifs du stationnement dans les parkings des hôpitaux publics",
@@ -11316,62 +11341,6 @@
           "titre": "PLFSS 2027 : nouvelle étape au Sénat — Conseil constitutionnel"
         }
       ]
-    },
-    {
-      "id": "03d8a15b16231941",
-      "titre": "Parcours de soins pour toutes les victimes de violences sexuelles - texte N° 128",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-128.html",
-      "date": "2026-10-31",
-      "theme": "Sécurité sociale",
-      "resume": "Proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles : texte N° 128 transmis au Sénat le 29 octobre 2026",
-      "importance": 2,
-      "public": [
-        "Social / paie"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-11-05",
-      "score": 2,
-      "pourquoi": {
-        "mots": [
-          {
-            "mot": "sécurité sociale",
-            "poids": 2
-          }
-        ],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 2
-      }
-    },
-    {
-      "id": "c12946e3bca1f69c",
-      "titre": "Transparence, l'équité et l'information dans l'accès à l'enseignement supérieur - texte N° 109",
-      "source": "Sénat — Derniers textes",
-      "source_id": "senat-textes",
-      "url": "https://www.senat.fr/leg/ppl26-109.html",
-      "date": "2026-10-31",
-      "theme": "Loi de finances",
-      "resume": "Proposition de loi visant à renforcer la transparence, l'équité et l'information dans l'accès à l'enseignementsupérieur : texte N° 109 de M. Ahmed LAOUEDJ, déposé au Sénat le 27 octobre 2026",
-      "importance": 1,
-      "public": [
-        "Expertise comptable",
-        "Conseil aux dirigeants"
-      ],
-      "type": "texte_officiel",
-      "origine": "flux",
-      "collecte_le": "2026-11-05",
-      "score": 0,
-      "pourquoi": {
-        "mots": [],
-        "coefficient": 1,
-        "bonus_source": 0,
-        "bonus_fraicheur": 0,
-        "score": 0
-      }
     }
   ],
   "indicateurs": [
@@ -11383,7 +11352,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011812232",
       "date_publication": "2026-12-11",
-      "collecte_le": "2026-12-30"
+      "collecte_le": "2026-12-31"
     },
     {
       "source_id": "insee-bdm",
@@ -11393,7 +11362,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011794844",
       "date_publication": "2026-11-27",
-      "collecte_le": "2026-12-30"
+      "collecte_le": "2026-12-31"
     },
     {
       "source_id": "insee-bdm",
@@ -11403,7 +11372,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
       "date_publication": "2026-11-10",
-      "collecte_le": "2026-12-30"
+      "collecte_le": "2026-12-31"
     },
     {
       "source_id": "insee-bdm",
@@ -11413,7 +11382,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001565530",
       "date_publication": "2026-12-17",
-      "collecte_le": "2026-12-30"
+      "collecte_le": "2026-12-31"
     },
     {
       "source_id": "insee-bdm",
@@ -11423,47 +11392,47 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/010755537",
       "date_publication": "2026-12-18",
-      "collecte_le": "2026-12-30"
+      "collecte_le": "2026-12-31"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Créations d’entreprises en Ille-et-Vilaine",
-      "valeur": "134 annonces",
-      "periode": "du 23/12/2026 au 29/12/2026",
+      "valeur": "170 annonces",
+      "periode": "du 24/12/2026 au 30/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-29",
-      "collecte_le": "2026-12-30"
+      "date_publication": "2026-12-30",
+      "collecte_le": "2026-12-31"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Procédures collectives en Ille-et-Vilaine",
-      "valeur": "102 annonces",
-      "periode": "du 23/12/2026 au 29/12/2026",
+      "valeur": "115 annonces",
+      "periode": "du 24/12/2026 au 30/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-29",
-      "collecte_le": "2026-12-30"
+      "date_publication": "2026-12-30",
+      "collecte_le": "2026-12-31"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Ventes et cessions de fonds en Ille-et-Vilaine",
-      "valeur": "13 annonces",
-      "periode": "du 23/12/2026 au 29/12/2026",
+      "valeur": "18 annonces",
+      "periode": "du 24/12/2026 au 30/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-29",
-      "collecte_le": "2026-12-30"
+      "date_publication": "2026-12-30",
+      "collecte_le": "2026-12-31"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Radiations en Ille-et-Vilaine",
-      "valeur": "111 annonces",
-      "periode": "du 23/12/2026 au 29/12/2026",
+      "valeur": "94 annonces",
+      "periode": "du 24/12/2026 au 30/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-29",
-      "collecte_le": "2026-12-30"
+      "date_publication": "2026-12-30",
+      "collecte_le": "2026-12-31"
     }
   ],
   "suivi": {
