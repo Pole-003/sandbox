@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere_le": "2026-12-31T13:19:29.969Z",
+  "genere_le": "2027-01-01T13:50:49.747Z",
   "articles": [
     {
       "id": "a46b3ec7136a924d",
@@ -18,12 +18,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-31",
-      "score": 2,
+      "score": 1,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 2,
+        "bonus_fraicheur": 1,
         "score": 0
       }
     },
@@ -43,12 +43,12 @@
       "type": "texte_officiel",
       "origine": "flux",
       "collecte_le": "2026-12-28",
-      "score": 1,
+      "score": 0,
       "pourquoi": {
         "mots": [],
         "coefficient": 1,
         "bonus_source": 0,
-        "bonus_fraicheur": 1,
+        "bonus_fraicheur": 0,
         "score": 0
       }
     },
@@ -11352,7 +11352,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011812232",
       "date_publication": "2026-12-11",
-      "collecte_le": "2026-12-31"
+      "collecte_le": "2027-01-01"
     },
     {
       "source_id": "insee-bdm",
@@ -11362,7 +11362,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/011794844",
       "date_publication": "2026-11-27",
-      "collecte_le": "2026-12-31"
+      "collecte_le": "2027-01-01"
     },
     {
       "source_id": "insee-bdm",
@@ -11372,7 +11372,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
       "date_publication": "2026-11-10",
-      "collecte_le": "2026-12-31"
+      "collecte_le": "2027-01-01"
     },
     {
       "source_id": "insee-bdm",
@@ -11382,7 +11382,7 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/001565530",
       "date_publication": "2026-12-17",
-      "collecte_le": "2026-12-31"
+      "collecte_le": "2027-01-01"
     },
     {
       "source_id": "insee-bdm",
@@ -11392,47 +11392,47 @@
       "source": "INSEE",
       "url": "https://www.insee.fr/fr/statistiques/serie/010755537",
       "date_publication": "2026-12-18",
-      "collecte_le": "2026-12-31"
+      "collecte_le": "2027-01-01"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Créations d’entreprises en Ille-et-Vilaine",
-      "valeur": "170 annonces",
-      "periode": "du 24/12/2026 au 30/12/2026",
+      "valeur": "122 annonces",
+      "periode": "du 25/12/2026 au 31/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-30",
-      "collecte_le": "2026-12-31"
+      "date_publication": "2026-12-31",
+      "collecte_le": "2027-01-01"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Procédures collectives en Ille-et-Vilaine",
-      "valeur": "115 annonces",
-      "periode": "du 24/12/2026 au 30/12/2026",
+      "valeur": "61 annonces",
+      "periode": "du 25/12/2026 au 31/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-30",
-      "collecte_le": "2026-12-31"
+      "date_publication": "2026-12-31",
+      "collecte_le": "2027-01-01"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Ventes et cessions de fonds en Ille-et-Vilaine",
-      "valeur": "18 annonces",
-      "periode": "du 24/12/2026 au 30/12/2026",
+      "valeur": "15 annonces",
+      "periode": "du 25/12/2026 au 31/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-30",
-      "collecte_le": "2026-12-31"
+      "date_publication": "2026-12-31",
+      "collecte_le": "2027-01-01"
     },
     {
       "source_id": "bodacc-35",
       "libelle": "Radiations en Ille-et-Vilaine",
-      "valeur": "94 annonces",
-      "periode": "du 24/12/2026 au 30/12/2026",
+      "valeur": "82 annonces",
+      "periode": "du 25/12/2026 au 31/12/2026",
       "source": "BODACC (DILA)",
       "url": "https://www.bodacc.fr/",
-      "date_publication": "2026-12-30",
-      "collecte_le": "2026-12-31"
+      "date_publication": "2026-12-31",
+      "collecte_le": "2027-01-01"
     }
   ],
   "suivi": {
